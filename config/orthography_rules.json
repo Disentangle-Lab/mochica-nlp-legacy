@@ -8,9 +8,9 @@
       "rules": [
         { "pattern": "qu(?=[ei])", "replace": "k", "note": "Oclusiva velar ante vocal anterior" },
         { "pattern": "gu(?=[ei])", "replace": "g", "note": "Oclusiva velar sonora ante vocal anterior" },
-        { "pattern": "cy", "replace": "tʃ", "note": "Africada palatalizada colonial (Carrera)" },
+        { "pattern": "cɥ|cy", "replace": "tʃ", "note": "Africada palatalizada colonial (Carrera <cɥ> / <cy>)" },
         { "pattern": "ch", "replace": "tʃ", "note": "Africada postalveolar" },
-        { "pattern": "tz|ts", "replace": "ts", "note": "Africada alveolar" },
+        { "pattern": "tzh|tz|ts", "replace": "ts", "note": "Africada alveolar colonial (<tzh>/<tz>/<ts>)" },
         { "pattern": "ll", "replace": "ʎ", "note": "Lateral palatal" },
         { "pattern": "rr", "replace": "r", "note": "Vibrante múltiple diagnóstica del mochica (Cerrón-Palomino 1995:118)" },
         { "pattern": "ñg|ng", "replace": "ŋ", "note": "Nasal velar" },

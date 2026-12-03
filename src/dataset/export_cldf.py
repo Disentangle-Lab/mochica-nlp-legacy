@@ -28,6 +28,7 @@ def _slugify_param(gloss: str) -> str:
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_SEED = REPO_ROOT / "data" / "raw" / "sample_mochica_seed.json"
+DEFAULT_CURATED_V02 = REPO_ROOT / "data" / "raw" / "curated_v02_corpus.json"
 DEFAULT_ELORANTA_LEX = REPO_ROOT / "data" / "interim" / "eloranta_lexicon.jsonl"
 DEFAULT_ELORANTA_IGT = REPO_ROOT / "data" / "interim" / "eloranta_igt_examples.jsonl"
 DEFAULT_CLDF_DIR = REPO_ROOT / "data" / "cldf"
@@ -59,6 +60,25 @@ def export_seed_to_cldf(
                 folio_page=item.get("folio_page", ""),
             )
         )
+
+    if include_eloranta and DEFAULT_CURATED_V02.exists():
+        v02 = json.loads(DEFAULT_CURATED_V02.read_text(encoding="utf-8"))
+        for item in v02.get("lexicon_attestations", []):
+            norm = normalizer.normalize_sentence(
+                item["raw_form"],
+                system=item.get("orthography_system", "carrera_1644"),
+            )
+            attestations.append(
+                LexicalAttestation(
+                    attestation_id=item["id"],
+                    source_id=item["source_id"],
+                    orthography_system=norm.system,
+                    raw_form=norm.text_diplomatic,
+                    ipa_form=norm.text_normalized,
+                    gloss_es=item["gloss_es"],
+                    folio_page=item.get("folio_page", ""),
+                )
+            )
 
     if include_eloranta and DEFAULT_ELORANTA_LEX.exists():
         for line in DEFAULT_ELORANTA_LEX.read_text(encoding="utf-8").splitlines():
@@ -167,6 +187,13 @@ def export_seed_to_cldf(
     # 3. corpus.csv (CLDF ExampleTable)
     corpus_path = cldf_dir / "corpus.csv"
     verses = list(payload.get("parallel_verses", []))
+    curated_igts: list[dict[str, object]] = []
+    if include_eloranta and DEFAULT_CURATED_V02.exists():
+        curated_igts = list(
+            json.loads(DEFAULT_CURATED_V02.read_text(encoding="utf-8")).get(
+                "spanish_igt_examples", []
+            )
+        )
     eloranta_igts: list[dict[str, object]] = []
     if include_eloranta and DEFAULT_ELORANTA_IGT.exists():
         eloranta_igts = [
@@ -208,6 +235,21 @@ def export_seed_to_cldf(
                     "Folio_Page": v["page"],
                 }
             )
+        for ex in curated_igts:
+            writer.writerow(
+                {
+                    "ID": ex["source_id"],
+                    "Prayer_Section": "Curated_Spanish_IGT_v02",
+                    "Language_ID": "mochica",
+                    "Primary_Text": ex["text_diplomatic"],
+                    "Analyzed_Word": "\t".join(str(ex["morpheme_segmentation"]).split()),
+                    "Gloss": "\t".join(str(ex["gloss_es"]).split()),
+                    "Translated_Text_ES": ex["translation_es"],
+                    "Parallel_Alignment_ID": "",
+                    "Source_ID": ex["primary_source_id"],
+                    "Folio_Page": ex["citation"],
+                }
+            )
         for ex in eloranta_igts:
             writer.writerow(
                 {
@@ -228,7 +270,7 @@ def export_seed_to_cldf(
     return {
         "attestations": len(resolved),
         "unique_lexemes": unique_lexemes,
-        "corpus_verses": len(verses) + len(eloranta_igts),
+        "corpus_verses": len(verses) + len(curated_igts) + len(eloranta_igts),
     }
 
 

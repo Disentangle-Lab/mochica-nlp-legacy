@@ -14,13 +14,18 @@ adult,adult
 agua,agua
 all,all
 always,always
+amigdalas,amígdalas
 among,among
 animal,animal
+ano,ano
+apartate,apártate
 armpit,armpit
 as,as
 ascended,ascended
 at,at
 bad,bad
+barba,barba
+barriga,barriga
 been,been
 behind,behind
 being,being
@@ -30,43 +35,74 @@ bird,bird
 bladder,bladder
 blanket,blanket
 blood,blood
+boca,boca
+bofes_pulmon,"bofes, pulmón"
 boy,boy
 boy_or_girl,boy or girl
+brazo,brazo
 bread,bread
 bringing,bringing
 brother,brother
+buche_estomago,buche / estómago
 bula,Bula
 by,by
+cabello,cabello
+cabeza,cabeza
 cacique,cacique
+cadera,cadera
+calva,calva
+campanilla_uvula,campanilla (úvula)
+canas,canas
+cara,cara
+carne_humana,carne humana
 carob_tree,carob tree
 carob_tree_193,carob tree 193
+ceja,ceja
 chair,chair
 chiclayo,Chiclayo
 child,child
 children,children
 chili_pepper,chili pepper
+choquezuela_rotula,choquezuela (rótula)
 christening,christening
+cien_centena,cien / centena
+cinco,cinco
 clay_jug,clay jug
 cloud,cloud
 coarse,coarse
 coccyx,coccyx
+codo,codo
 come,come
 coming_arrival,"coming, arrival"
+corazon,corazón
+corvas,corvas
+costilla,costilla
 cousin,cousin
 creation,creation
 creator,creator
+cuatro,cuatro
+cuatro_forma_ligada,cuatro (forma ligada)
 cultivating_field,cultivating field
 cultivation_field,cultivation field
 cup,cup
 day,day
 death,death
 debt,debt
+dedo_indice,dedo índice
+dedo_pulgar,dedo pulgar
+dedos,dedos
+dejalo,déjalo
 descended,descended
 desire,desire
+dientes,dientes
+diez_cuerda_clasificador_monedas_y_dias,diez / cuerda (clasificador monedas y días)
+diez_decena_clasificador,diez / decena (clasificador)
 do_not,do not
 dog,dog
 domestic_servant,domestic servant
 done,done
+dos,dos
+dos_forma_ligada,dos (forma ligada)
 dove,dove
 downwards,downwards
 dream,dream
@@ -79,11 +115,16 @@ eaten,eaten
 eating,eating
 egg,egg
 enemy,enemy
+esofago,esófago
 esophagus,esophagus
+espalda,espalda
+espinazo,espinazo
+espinilla,espinilla
 event_nominalizer,event nominalizer
 everything,everything
 evil,evil
 excrement,excrement
+excremento_humano,excremento humano
 existence,existence
 eye,eye
 eyelid,eyelid
@@ -109,9 +150,12 @@ for_the_purpose_of,for the purpose of
 for_to_the_boy,"for, to the boy"
 forehead,forehead
 four,four
+frente,frente
 from,from
 from_here,from here
 from_somewhere_else,from somewhere else
+garganta,garganta
+genital_varonil,genital varonil
 gentleman,gentleman
 girl,girl
 good,good
@@ -129,9 +173,13 @@ heaven,heaven
 hen,hen
 herd_troop,"herd, troop"
 here,here
+hiel,hiel
+higado,hígado
 highlands,highlands
 his,his
+hombro,hombro
 horse,horse
+hueso,hueso
 human_being,human being
 hundred,hundred
 husband,husband
@@ -142,42 +190,61 @@ idol,idol
 in_front_of,in front of
 in_the_eyes,in the eyes
 in_the_same_place,in the same place
+ingle,ingle
 inmense,inmense
 inn,inn
 inside,inside
+intestino_delgado,intestino delgado
+intestino_grueso,intestino grueso
+joroba,joroba
 killed,killed
 knee,knee
 lacrimal,lacrimal
+lagrimal,lagrimal
 lambayeque,Lambayeque
+lengua,lengua
 lie,lie
 lied,lied
 lima_bean,lima bean
 little,little
 liver,liver
 llama,llama
+lunar,lunar
 lung,lung
 madre,madre
 male,male
 male_horse_stallion,"male horse, stallion"
 man,man
 manioc,manioc
+mano,mano
 many,many
 market,market
 marriageable_woman,marriageable woman
 master,master
 may_be,may be
+mejilla,mejilla
+menique,meñique
+mil_millar,mil / millar
 mine,mine
+moco,moco
+mollera,mollera
 money,money
 more,more
 mother,mother
 mothers,mothers
 mouth,mouth
 mucus,mucus
+muelas,muelas
 mummy_ancestor,mummy ancestor
+muslo,muslo
 my_creator,my creator
 my_provider,my provider
 nailed,nailed
+nalgas,nalgas
 name,name
+nariz,nariz
+nervio,nervio
+ninas_de_los_ojos,niñas de los ojos
 nine,nine
 no,no
 nose,nose
@@ -189,12 +256,16 @@ of_the_woman,of the woman
 of_the_youngster,of the youngster
 of_this,of this
 of_what,of what
+ojos,ojos
+ombligo,ombligo
 on_the_foot,on the foot
 on_the_forehead,on the forehead
 on_the_horse,on the horse
 on_the_nose,on the nose
 on_top,on top
 one,one
+oreja,oreja
+orina,orina
 orion,Orion
 osprey,osprey
 other,other
@@ -203,28 +274,54 @@ out_of,out of
 outside,outside
 over_there,over there
 padre,padre
+paladar,paladar
+palma_de_mano,palma de mano
+pantorrilla,pantorrilla
 paper,paper
+par_clasificador_de_aves_y_potos,par (clasificador de aves y potos)
+par_clasificador_de_platos_y_frutas,par (clasificador de platos y frutas)
+parpado,párpado
+pecho,pecho
+pellejo,pellejo
+pelo_gris,pelo gris
 person,person
+pescuezo,pescuezo
+pestana,pestaña
+pie,pie
+pierna,pierna
 pinkie,pinkie
 place,place
+planta_del_pie,planta del pie
 played,played
 puma,puma
+quedate,quédate
 quiet,quiet
+quijada,quijada
+rabadilla,rabadilla
 reciting,reciting
+regueldo_eructar,regüeldo (eructar)
+remolino_coronilla,"remolino, coronilla"
+resuello_aliento,resuello (aliento)
 ribs,ribs
+rinones,riñones
+rodilla,rodilla
 roof,roof
 rope_cord,"rope, cord"
 said,said
 saliva,saliva
 salt,salt
+sangre,sangre
 sea_lion,sea lion
 seaweed,seaweed
 seeing,seeing
+semen_humano,semen humano
 servant,servant
+seso,seso
 she_he_may_be,she/he may be
 she_he_may_bring,she/he may bring
 shoulder,shoulder
 sickness,sickness
+sien,sien
 sign,sign
 sin,sin
 single_woman,single woman
@@ -232,6 +329,7 @@ sister,sister
 small,small
 smiling,smiling
 smoke,smoke
+sobaco,sobaco
 sol,sol
 son,son
 soothsayer_bird,soothsayer-bird
@@ -240,15 +338,20 @@ stomach,stomach
 stone,stone
 strength,strength
 suddenly,suddenly
+sudor,sudor
 sunset,sunset
 sweet_potato,sweet potato
 tablecloth,tablecloth
 tail,tail
 taken_away,taken (away)
+talon,talón
 teaching,teaching
 ten,ten
 ten_and_one,ten and one
 testicles,testicles
+testiculos,testículos
+tetas,tetas
+tetilla_redano,"tetilla, redaño"
 that,that
 that_you_are,that you are
 the_boy,the boy
@@ -293,7 +396,9 @@ to_lambayeque,to Lambayeque
 to_run,to run
 to_sit,to sit
 to_talk,to talk
+tobillo,tobillo
 today,today
+toma,toma
 tomb,tomb
 tongue,tongue
 totora_reef,totora reef
@@ -301,17 +406,31 @@ toward,toward
 towards,towards
 toy,toy
 trachea,trachea
+traquea,tráquea
 tree,tree
+tres,tres
+tres_forma_ligada,tres (forma ligada)
+tripa,tripa
 truth,truth
 two,two
+una,uña
 under,under
+uno,uno
+uno_forma_ligada,uno (forma ligada)
 upwards,upwards
 urine,urine
 us,us
+utero,útero
 uterus_womb,"uterus, womb"
 uvula,uvula
+vagina,vagina
+vamos,vamos
 vassal,vassal
+ve,ve
+vejiga,vejiga
+vello,vello
 very_big,(very) big
+voy,voy
 water,water
 we_may_be,we may be
 we_may_bring,we may bring

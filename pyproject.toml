@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mochica-nlp-legacy"
-version = "0.1.0"
+version = "0.2.0"
 description = "Reproducible NLP pipeline, multi-source historical orthography normalizer, CLDF & Leipzig IGT corpus, Puquina-Mochica parallel bridge, and persistent KV-caching grammar engine for Mochica / Muchik (ISO 639-3: omc, Glottocode: moch1259)."
 readme = "README.md"
 requires-python = ">=3.11"

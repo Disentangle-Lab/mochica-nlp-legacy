@@ -40,10 +40,12 @@ def test_multi_source_orthography_normalization() -> None:
     assert norm.normalize_word("xllang", system="carrera_1644").text_normalized.startswith("ʃ")
     assert norm.normalize_word("schlang", system="middendorf_1892").text_normalized.startswith("ʃ")
 
-    # Middendorf impure diphthongs (<ů>, <ä>) & Carrera bilabial fricative (<f> -> /ɸ/)
+    # Middendorf impure diphthongs (<ů>, <ä>), Carrera bilabial fricative (<f> -> /ɸ/) & <cɥ>/<tzh>
     assert norm.normalize_word("äp", system="middendorf_1892").text_normalized == "ɨp"
     assert norm.normalize_word("ůp", system="middendorf_1892").text_normalized == "ɨp"
     assert norm.normalize_word("ef", system="carrera_1644").text_normalized == "eɸ"
+    assert norm.normalize_word("Mæcɥa", system="carrera_1644").text_normalized == "mɨtʃa"
+    assert norm.normalize_word("Tzhipa", system="carrera_1644").text_normalized == "tsipa"
 
 
 def test_entity_resolution_clusters_cross_source_lexemes() -> None:

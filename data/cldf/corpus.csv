@@ -1,5 +1,28 @@
 ID,Prayer_Section,Language_ID,Primary_Text,Analyzed_Word,Gloss,Translated_Text_ES,Parallel_Alignment_ID,Source_ID,Folio_Page
 ORE1607-OMC-PN-001,Pater Noster,mochica,Mœich ef acaz loc cuçia nic,mɨjtʃ	ef	a-kas	lok	kusia	nik,1PL.POS	padre	REL-2SG	estar	cielo	LOC,Padre nuestro que estas en los cielos,ore_1607_pater_noster_001,ORE1607-OMC-PN-001,p. 406
+ELO-IND2020-001,Curated_Spanish_IGT_v02,mochica,mæiñef,mæiñ	ef,1SG.GEN	padre,mi padre,,carrera1644,Carrera 1644: 8 (Eloranta 2020: 105)
+ELO-IND2020-002,Curated_Spanish_IGT_v02,mochica,mæiñ falpeng,mæiñ	falp-eng,1SG.GEN	cabeza-REL,mi cabeza,,carrera1644,Carrera 1644: 6 (Eloranta 2020: 106)
+ELO-IND2020-003,Curated_Spanish_IGT_v02,mochica,Maich çiec Iesu Christong choquiçær,mæich	çiec	Iesu-Christo-ng	choqui-çær,1PL.GEN	señor	Jesucristo-GEN	levantar-NMLZ.POSS,la Resurrección de nuestro Señor Jesucristo,,carrera1644,Carrera 1644: 226-227 (Eloranta 2020: 106)
+ELO-IND2020-004,Curated_Spanish_IGT_v02,mochica,mæiñ cɥilpiss,mæiñ	cɥilpi-ss,1SG.GEN	manta-REL,mi manta,,carrera1644,Carrera 1644: 6 (Eloranta 2020: 106)
+ELO-IND2020-005,Curated_Spanish_IGT_v02,mochica,Heuãg eizæn,Heua-ng	eiz-æn,Eva-GEN	hijo-PL,los hijos de Eva,,carrera1644,Carrera 1644: 210 (Eloranta 2020: 107)
+ELO-IND2020-006,Curated_Spanish_IGT_v02,mochica,tzhæng eiz,tzhæng	eiz,2SG.GEN	hijo,tu hijo,,carrera1644,Carrera 1644: 205 (Eloranta 2020: 107)
+ELO-IND2020-007,Curated_Spanish_IGT_v02,mochica,Pedrong colæd,Pedro-ng	col-æd,Pedro-GEN	llama-REL,el caballo/llama de Pedro,,carrera1644,Carrera 1644: 6 (Eloranta 2020: 107)
+ELO-IND2020-008,Curated_Spanish_IGT_v02,mochica,mæich xllon,mæich	xllon,1PL.GEN	comida/pan,nuestro pan,,carrera1644,Carrera 1644: 202 (Eloranta 2020: 111)
+ELO-IND2020-009,Curated_Spanish_IGT_v02,mochica,xllonquic,xllon-quic,pan-DEREL,el/este pan,,carrera1644,Carrera 1644: 104 (Eloranta 2020: 111)
+ELO-IND2020-010,Curated_Spanish_IGT_v02,mochica,mæich ærqueng,mæich	ærqu-eng,1PL.GEN	carne-REL,nuestra carne,,carrera1644,Carrera 1644: 204 (Eloranta 2020: 113)
+ELO-IND2020-011,Curated_Spanish_IGT_v02,mochica,Espiritu Santong ssap e fænæc,Espiritu-Santo-ng	ssap-e	fæn-æc,Espíritu.Santo-GEN	boca-GEN	nariz-LOC,Según la palabra del Espíritu Santo,,carrera1644,Carrera 1644: 213 (Eloranta 2020: 118)
+ELO-IND2020-012,Curated_Spanish_IGT_v02,mochica,chiçæc,chi-çæc,ser-NMLZ.EVENT,"gracia, entendimiento",,carrera1644,Carrera 1644: 5 (Eloranta 2020: 119)
+ELO-IND2020-013,Curated_Spanish_IGT_v02,mochica,caxlltæc,caxll-tæc,orinar-NMLZ.LOC,vejiga,,carrera1644,Carrera 1644: 180 (Eloranta 2020: 120)
+ELO-IND2020-014,Curated_Spanish_IGT_v02,mochica,chicopæc,chi-co-pæc,ser-CAUS-NMLZ.AG,el creador,,carrera1644,Carrera 1644: 5 (Eloranta 2020: 120)
+ELO-IND2020-015,Curated_Spanish_IGT_v02,mochica,mæich peñæss,mæich	peñ-æss,1PL.GEN	bueno-NMLZ.DEADJ,nuestro bien,,carrera1644,Carrera 1644: 200 (Eloranta 2020: 120)
+ELO-LEX2019-001,Curated_Spanish_IGT_v02,mochica,cɥumepeiñ,cɥum-ep=eiñ,emborrachar-PASS=1SG,yo me emborracho,,carrera1644,Carrera 1644: 66 (Eloranta 2019: 126)
+ELO-LEX2019-002,Curated_Spanish_IGT_v02,mochica,paxll con mæich totna aio chang ñicopæco locɥ,paxll-c-on	mæich	totna	aio	chang	ñico-pæco	locɥ,volver-BEN-IMP	1PL	hacia	DEM.DIST	2SG.POS	hacer.bien-NMLZ.AG	ojo,Vuelve a nosotros esos tus ojos misericordiosos,,carrera1644,"Carrera 1644: 210 (Eloranta 2019: 130, Salve Regina)"
+ELO-LEX2019-003,Curated_Spanish_IGT_v02,mochica,pac ñofæn là,pac	ñofæn	là,dos.NUM.LIG	CLF.MENS	agua,dos estados de agua,,carrera1644,Carrera 1644: 186 (Eloranta 2019: 146)
+ELO-LEX2019-004,Curated_Spanish_IGT_v02,mochica,na col mang,na	col	mang,uno.NUM.LIG	CLF.MENS	maíz,un caballo de maíz,,carrera1644,Carrera 1644: 186 (Eloranta 2019: 146)
+ELO-LEX2019-005,Curated_Spanish_IGT_v02,mochica,na cɥo quixll,na	cɥo	quixll,uno.NUM.LIG	diez	fruta,diez frutos/frutas,,carrera1644,Carrera 1644: 186 (Eloranta 2019: 149)
+SAL2008-IGT-001,Curated_Spanish_IGT_v02,mochica,çoc ssop allô çoc fær,çoc	ssop	allô	çoc	fær,tres.NUM.LIG	decena.CLF	CONJ	tres.NUM.LIG	año,Treinta y tres años,,carrera1644,Carrera 1644: 258 (Salas 2008: 150)
+SAL2008-IGT-002,Curated_Spanish_IGT_v02,mochica,pac cunô allo na palæc allo aput,pac	cunô	allo	na	palæc	allo	aput,dos.NUM.LIG	millar	CONJ	uno.NUM.LIG	centena	CONJ	dos,dos mil ciento dos (2102),,carrera1644,Carrera 1644: 184 (Salas 2008: 148)
+SAL2008-IGT-003,Curated_Spanish_IGT_v02,mochica,onæc na Dios,onæc	na	Dios,uno	solo	Dios,un solo Dios,,carrera1644,Carrera 1644: 192 (Salas 2008: 156)
 ELO2020-IGT-001,Eloranta_2020_Grammar,mochica,chizoer tañeiñ,chi-zoer	ta=ñeiñ,be-EVENT.NMLZ.REL	GO=1SG,welcome,,eloranta2020,Eloranta 2020: pdf p.98
 ELO2020-IGT-002,Eloranta_2020_Grammar,mochica,ayen tesäkedo,ayen	t-esäk-edo,well	go-EVENT.NMLZ-PTCP,welcome,,eloranta2020,Eloranta 2020: pdf p.98
 ELO2020-IGT-003,Eloranta_2020_Grammar,mochica,ayentaado,ayen-ta-a-ado,well-come-a-PTCP,welcome,,eloranta2020,Eloranta 2020: pdf p.99

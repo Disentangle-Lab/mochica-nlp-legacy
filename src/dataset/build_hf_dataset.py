@@ -19,8 +19,11 @@ from typing import Any
 import pyarrow as pa
 import pyarrow.parquet as pq
 
+from src.normalize.orthography import MochicaOrthographyNormalizer
+
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_CLDF_DIR = REPO_ROOT / "data" / "cldf"
+DEFAULT_CURATED_V02 = REPO_ROOT / "data" / "raw" / "curated_v02_corpus.json"
 DEFAULT_ELORANTA_IGT = REPO_ROOT / "data" / "interim" / "eloranta_igt_examples.jsonl"
 DEFAULT_PARALLEL = REPO_ROOT / "data" / "processed" / "puquina_mochica_parallel.jsonl"
 DEFAULT_SKETCH = REPO_ROOT / "data" / "interim" / "mochica_grammar_sketch.md"
@@ -72,6 +75,33 @@ def build_hf_repo(
             split = _assign_igt_split(int(rec["example_number"]))
             rec["split"] = split
             igt_splits[split].append(rec)
+
+    if DEFAULT_CURATED_V02.exists():
+        normalizer = MochicaOrthographyNormalizer()
+        v02 = json.loads(DEFAULT_CURATED_V02.read_text(encoding="utf-8"))
+        for idx, ex in enumerate(v02.get("spanish_igt_examples", []), start=1):
+            norm = normalizer.normalize_sentence(ex["text_diplomatic"], system="carrera_1644")
+            m_toks = ex["morpheme_segmentation"].split()
+            g_toks = ex["gloss_es"].split()
+            igt_splits["train"].append(
+                {
+                    "source_id": ex["source_id"],
+                    "example_number": 900 + idx,
+                    "primary_source_id": ex["primary_source_id"],
+                    "citation": ex["citation"],
+                    "orthography_system": "carrera_1644",
+                    "eloranta_pdf_page": 0,
+                    "text_diplomatic": norm.text_diplomatic,
+                    "text_normalized_ipa": norm.text_normalized,
+                    "morpheme_segmentation": ex["morpheme_segmentation"],
+                    "gloss_en": ex["gloss_es"],
+                    "translation_en": ex["translation_es"],
+                    "token_count_morph": len(m_toks),
+                    "token_count_gloss": len(g_toks),
+                    "exact_word_alignment": len(m_toks) == len(g_toks),
+                    "split": "train",
+                }
+            )
 
     for split_name, rows in igt_splits.items():
         if rows:
@@ -172,6 +202,8 @@ configs:
 ---
 
 # Mochica NLP Legacy (`omc` / `moch1259`)
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24770362.svg)](https://doi.org/10.5281/zenodo.24770362)
 
 Open, reproducible computational linguistics dataset for **Mochica / Muchik** (ISO 639-3: `omc`, Glottocode: `moch1259`), built in companion architecture with [`makitty/puquina-nlp-legacy`](https://huggingface.co/datasets/makitty/puquina-nlp-legacy).
 

@@ -54,8 +54,8 @@ configs:
 Open, reproducible computational linguistics dataset for **Mochica / Muchik** (ISO 639-3: `omc`, Glottocode: `moch1259`), built in companion architecture with [`makitty/puquina-nlp-legacy`](https://huggingface.co/datasets/makitty/puquina-nlp-legacy).
 
 ## Corpus Statistics
-- **`igt_glossed`:** 187 Leipzig IGT examples (135 exact 1:1 word-aligned) — splits: `train` (149), `validation` (20), `test` (18).
-- **`lexicon`:** 468 historical attestations clustered via phonetic Levenshtein (IPA) + gloss similarity into **403** canonical `lexeme_id`s (`OMC-LEX-XXXX`).
+- **`igt_glossed`:** 210 Leipzig IGT examples (158 exact 1:1 word-aligned) — splits: `train` (172), `validation` (20), `test` (18).
+- **`lexicon`:** 590 historical attestations clustered via phonetic Levenshtein (IPA) + gloss similarity into **521** canonical `lexeme_id`s (`OMC-LEX-XXXX`).
 - **`puquina_mochica_parallel`:** 1 aligned 5-language Andean parallel record(s) bridging Mochica (`omc`) with Puquina (`puq`), Quechua (`qu`), Aimara (`ay`), and Spanish (`es`).
 
 ## Primary & Secondary Sources
