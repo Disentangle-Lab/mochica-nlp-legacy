@@ -49,6 +49,8 @@ configs:
 
 # Mochica NLP Legacy (`omc` / `moch1259`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24770362.svg)](https://doi.org/10.5281/zenodo.24770362)
+
 Open, reproducible computational linguistics dataset for **Mochica / Muchik** (ISO 639-3: `omc`, Glottocode: `moch1259`), built in companion architecture with [`makitty/puquina-nlp-legacy`](https://huggingface.co/datasets/makitty/puquina-nlp-legacy).
 
 ## Corpus Statistics

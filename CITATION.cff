@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "If you use this dataset or pipeline, please cite it as below."
 title: "Mochica NLP Legacy (omc / moch1259)"
 type: dataset
+doi: "10.5281/zenodo.24770362"
+url: "https://github.com/Disentangle-Lab/mochica-nlp-legacy"
 authors:
   - name: "Disentangle Lab"
 license: "CC-BY-SA-4.0"

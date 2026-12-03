@@ -1,6 +1,14 @@
 # Mochica NLP Legacy (`omc` / `moch1259`)
 
-Reproducible computational linguistics pipeline, multi-source historical orthography normalizer, **CLDF + Hugging Face** corpus, **Puquina ↔ Mochica parallel bridge**, and **persistent KV-Caching grammar engine** for **Mochica / Muchik** (ISO 639-3: `omc`, Glottocode: `moch1259`).
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24770362.svg)](https://doi.org/10.5281/zenodo.24770362)
+[![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-makitty%2Fmochica--nlp--legacy-yellow)](https://huggingface.co/datasets/makitty/mochica-nlp-legacy)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
+[![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+
+Reproducible computational linguistics pipeline, multi-source historical orthography normalizer, **CLDF + SQLite + Hugging Face** corpus, **Puquina ↔ Mochica parallel bridge**, and **persistent KV-Caching grammar engine** for **Mochica / Muchik** (ISO 639-3: `omc`, Glottocode: `moch1259`).
+
+**Published Dataset Hub:** https://huggingface.co/datasets/makitty/mochica-nlp-legacy  
+**Permanent Zenodo Archive:** https://doi.org/10.5281/zenodo.24770362
 
 Arquitectura migrada y extendida a partir de [`Disentangle-Lab/puquina-nlp-legacy`](https://github.com/Disentangle-Lab/puquina-nlp-legacy).
 
