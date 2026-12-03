@@ -17,6 +17,103 @@ from pathlib import Path
 
 DEFAULT_RULES_PATH = Path(__file__).resolve().parents[2] / "config" / "orthography_rules.json"
 
+# Spanish/Latin colonial liturgical & doctrinal words (and roots) that must NOT
+# undergo Mochica-specific bilabial fricative (f -> ɸ) or sibilant rules.
+SPANISH_LATIN_EXACT: frozenset[str] = frozenset(
+    {
+        "fiesta",
+        "fe",
+        "confession",
+        "confesar",
+        "confessar",
+        "confirmacion",
+        "confirmaçion",
+        "infierno",
+        "ynfierno",
+        "fortaleza",
+        "sancta",
+        "sancto",
+        "sanctos",
+        "sant",
+        "san",
+        "christo",
+        "cristo",
+        "iesu",
+        "iesus",
+        "dios",
+        "yglesia",
+        "iglesia",
+        "padre",
+        "madre",
+        "espiritu",
+        "spiritu",
+        "virgen",
+        "maria",
+        "miguel",
+        "archangel",
+        "pedro",
+        "pablo",
+        "roma",
+        "mundo",
+        "demonio",
+        "diablo",
+        "carne",
+        "matrimonio",
+        "baptismo",
+        "communion",
+        "comulgar",
+        "penitencia",
+        "orden",
+        "extrema",
+        "uncion",
+        "vnçion",
+        "vncion",
+        "virtudes",
+        "pecados",
+        "peccados",
+        "capitales",
+        "obras",
+        "misericordia",
+        "esperança",
+        "esperanza",
+        "charidad",
+        "prudencia",
+        "prudençia",
+        "avaricia",
+        "auaricia",
+        "luxuria",
+        "soveruia",
+        "sobueruia",
+        "pregunta",
+        "respuesta",
+        "domingo",
+        "de",
+        "la",
+        "los",
+        "las",
+        "el",
+        "y",
+        "en",
+        "por",
+        "para",
+        "con",
+        "su",
+        "del",
+        "al",
+        "p",
+        "r",
+    }
+)
+_SPANISH_F_STEMS: tuple[str, ...] = (
+    "fiesta",
+    "confess",
+    "confes",
+    "confirm",
+    "infiern",
+    "ynfiern",
+    "fortalez",
+)
+
 
 @dataclass(frozen=True, slots=True)
 class OrthographyRule:
@@ -84,7 +181,21 @@ class MochicaOrthographyNormalizer:
         current = diplomatic.casefold()
         applied: list[str] = []
 
+        # Preserve unmodified Spanish/Latin liturgical & doctrinal tokens
+        bare = re.sub(r"^[^\w]+|[^\w]+$", "", current, flags=re.UNICODE)
+        if bare in SPANISH_LATIN_EXACT:
+            return NormalizationResult(
+                text_diplomatic=diplomatic,
+                text_normalized=current,
+                system=system,
+                applied_rules=(),
+            )
+
+        skip_f_rule = any(bare.startswith(stem) for stem in _SPANISH_F_STEMS)
+
         for rule in self._systems[system]:
+            if skip_f_rule and rule.pattern.pattern == "f" and rule.replacement == "ɸ":
+                continue
             updated = rule.pattern.sub(rule.replacement, current)
             if updated != current:
                 applied.append(rule.pattern.pattern)

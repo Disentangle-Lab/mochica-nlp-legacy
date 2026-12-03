@@ -212,3 +212,38 @@ def test_cldf_validation_sqlite_hf_and_full_kv_cache(tmp_path: Path) -> None:
     assert art1.prefix_sha256 == art2.prefix_sha256
     assert art1.lexicon_entries >= 400
     assert art1.record_count >= 130
+
+
+def test_hf_dataset_hygiene_no_cyrillic_no_null_no_guarani() -> None:
+    import unicodedata
+
+    import pyarrow as pa
+    import pyarrow.parquet as pq
+
+    hf_dir = Path(__file__).resolve().parents[1] / "data" / "processed" / "hf_repo"
+    norm = MochicaOrthographyNormalizer()
+
+    # 1. Spanish loanword guard: fiesta must NOT become ɸiesta
+    assert norm.normalize_word("fiesta", system="ore_1607").text_normalized == "fiesta"
+    assert norm.normalize_word("fiestangnic", system="ore_1607").text_normalized == "fiestaŋnik"
+    assert norm.normalize_word("çiofemux", system="ore_1607").text_normalized == "sioɸemuʃ"
+
+    # 2. All Parquet files: zero null-typed columns & zero Cyrillic homoglyphs
+    for pq_path in sorted(hf_dir.rglob("*.parquet")):
+        tbl = pq.read_table(pq_path)
+        for field in tbl.schema:
+            assert not pa.types.is_null(field.type), f"Null column {field.name} in {pq_path.name}"
+            if pa.types.is_string(field.type):
+                for val in tbl[field.name].to_pylist():
+                    if not val:
+                        continue
+                    bad = [c for c in val if "CYRILLIC" in unicodedata.name(c, "")]
+                    assert not bad, f"Cyrillic {bad} in {pq_path.name}:{field.name}"
+
+    # 3. Oré 1607 subset: zero Guaraní blocks and p.128 printed_page == "408"
+    ore_tbl = pq.read_table(hf_dir / "diplomatic_1607_ore" / "train.parquet")
+    for row in ore_tbl.to_pylist():
+        assert row["language_tag"] != "gn"
+        assert "guaran" not in row["text_diplomatic"].casefold()
+        if row["pdf_page"] == 128:
+            assert row["printed_page"] == "408"

@@ -1,12 +1,12 @@
 {
   "corpus_coverage": {
-    "ore_1607_tokens": 2135,
-    "ore_1607_types": 1099,
+    "ore_1607_tokens": 2033,
+    "ore_1607_types": 1024,
     "carrera_1644_tokens": 4640,
-    "carrera_1644_types": 1421,
+    "carrera_1644_types": 1419,
     "villarreal_1921_eten_entries": 75,
     "villarreal_1921_explicit_1644_pairs": 48,
-    "shared_exact_types_1607_1644": 205,
+    "shared_exact_types_1607_1644": 202,
     "cldf_carrera_middendorf_shared_lexemes": 4
   },
   "diagnostic_1607_to_1644": [
@@ -1034,21 +1034,8 @@
       "substitutions": [
         "c->-"
       ],
-      "ore_1607_count": 15,
+      "ore_1607_count": 14,
       "carrera_1644_count": 18,
-      "ipa_similarity": 0.8333
-    },
-    {
-      "form_early": "sancto",
-      "form_late": "santo",
-      "aligned_early": "sancto",
-      "aligned_late": "san-to",
-      "lingpy_score": 4.0,
-      "substitutions": [
-        "c->-"
-      ],
-      "ore_1607_count": 9,
-      "carrera_1644_count": 12,
       "ipa_similarity": 0.8333
     },
     {
@@ -1063,6 +1050,19 @@
       "ore_1607_count": 9,
       "carrera_1644_count": 11,
       "ipa_similarity": 0.875
+    },
+    {
+      "form_early": "sancto",
+      "form_late": "santo",
+      "aligned_early": "sancto",
+      "aligned_late": "san-to",
+      "lingpy_score": 4.0,
+      "substitutions": [
+        "c->-"
+      ],
+      "ore_1607_count": 8,
+      "carrera_1644_count": 12,
+      "ipa_similarity": 0.8333
     },
     {
       "form_early": "sant",
@@ -1181,19 +1181,6 @@
       "ore_1607_count": 3,
       "carrera_1644_count": 4,
       "ipa_similarity": 0.8571
-    },
-    {
-      "form_early": "archangel",
-      "form_late": "arcangel",
-      "aligned_early": "archangel",
-      "aligned_late": "arc-angel",
-      "lingpy_score": 7.0,
-      "substitutions": [
-        "h->-"
-      ],
-      "ore_1607_count": 3,
-      "carrera_1644_count": 2,
-      "ipa_similarity": 0.75
     },
     {
       "form_early": "pablo",
@@ -1379,7 +1366,7 @@
       ],
       "ore_1607_count": 2,
       "carrera_1644_count": 3,
-      "ipa_similarity": 0.8889
+      "ipa_similarity": 0.7778
     },
     {
       "form_early": "cruçer",
@@ -1540,6 +1527,19 @@
       "ore_1607_count": 2,
       "carrera_1644_count": 3,
       "ipa_similarity": 0.8571
+    },
+    {
+      "form_early": "nasop",
+      "form_late": "nassop",
+      "aligned_early": "na-sop",
+      "aligned_late": "nassop",
+      "lingpy_score": 4.0,
+      "substitutions": [
+        "-->s"
+      ],
+      "ore_1607_count": 2,
+      "carrera_1644_count": 3,
+      "ipa_similarity": 1.0
     }
   ],
   "top_1607_to_1644_substitutions": [
@@ -1596,10 +1596,6 @@
       1
     ],
     [
-      "h->-",
-      1
-    ],
-    [
       "b->v",
       1
     ],
@@ -1621,6 +1617,10 @@
     ],
     [
       "h->y",
+      1
+    ],
+    [
+      "u->o",
       1
     ]
   ],

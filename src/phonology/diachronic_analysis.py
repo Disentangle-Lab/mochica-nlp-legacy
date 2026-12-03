@@ -78,7 +78,7 @@ def _extract_ore_1607_tokens(path: Path = DEFAULT_ORE_1607) -> Counter[str]:
         # Stop at Guarani section header on p. 408
         for blk in pg.get("blocks", []):
             txt = blk.get("diplomatic_text", "")
-            if "guarani" in txt.casefold() or "guaraní" in txt.casefold():
+            if blk.get("language_tag") == "gn" or "guaran" in txt.casefold():
                 break
             if blk.get("language_tag") in ("omc", "mixed") and blk.get("block_type") != "header":
                 for tok in txt.split():

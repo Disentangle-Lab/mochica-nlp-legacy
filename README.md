@@ -12,9 +12,9 @@ Reproducible computational linguistics pipeline, multi-source historical orthogr
 
 Arquitectura migrada y extendida a partir de [`Disentangle-Lab/puquina-nlp-legacy`](https://github.com/Disentangle-Lab/puquina-nlp-legacy).
 
-## Estado del corpus (`v0.6.0`)
+## Estado del corpus (`v0.6.1`)
 
-- **Corpus diplomático Oré (1607):** `90` bloques diplomáticos (`2,135` tokens / `1,099` tipos) de `4000003618-Parte3.pdf` (pp. 122–128, fols. 402–408).
+- **Corpus diplomático Oré (1607):** `83` bloques diplomáticos puros de Mochica (`2,033` tokens / `1,024` tipos) de `4000003618-Parte3.pdf` (pp. 122–128, fols. 402–408; sección Guaraní excluida).
 - **Corpus diplomático Carrera (1644):** `359` bloques `P.`/`R.` (`4,640` tokens / `1,421` tipos, pp. 256–293) + `37` cláusulas de oraciones paralelas (pp. 201–210).
 - **Listas de Eten Villarreal (1921):** `75` entradas diplomáticas manuscritas de BNP MS `2000027113.pdf` (pp. 115–128), con `48` pares cognados explícitos `1644 → 1921`.
 - **CLDF + SQLite (`pycldf.Dataset.validate() == True`):** `590` atestaciones → `521` lexemas canónicos (`OMC-LEX-XXXX`), `463` parámetros y `576` entradas de corpus (`210` Leipzig IGT, `158` alineadas 1:1).
