@@ -10,14 +10,18 @@ Migrated from `puquina-nlp-legacy`'s 2-phase VLM architecture:
 
 from __future__ import annotations
 
+import base64
+import io
 import json
 import os
+import time
 from enum import StrEnum
 from pathlib import Path
-from typing import Literal
+from typing import Any, Literal
 
 import pymupdf
 import typer
+from PIL import Image
 from pydantic import BaseModel, Field
 
 app = typer.Typer(
@@ -60,6 +64,48 @@ class DiplomaticBlock(BaseModel):
     language_tag: LanguageTag
     diplomatic_text: str = Field(..., min_length=1)
     notes: str = Field(default="")
+
+
+class CarreraDialogueBlock(BaseModel):
+    """Single structured block from Carrera (1644) Doctrina / Confesonario P./R. pages."""
+
+    block_type: Literal["header", "question_P", "answer_R", "prose"]
+    language_tag: Literal["omc", "es", "la", "mixed"]
+    diplomatic_text: str = Field(..., min_length=1)
+    notes: str = Field(default="")
+
+
+class CarreraPageTranscription(BaseModel):
+    """Structured diplomatic transcription for one page of Carrera (1644)."""
+
+    pdf_page: int = Field(..., ge=1)
+    printed_page: str = Field(default="")
+    section_header: str = Field(default="")
+    blocks: list[CarreraDialogueBlock]
+
+
+def _load_dotenv_if_needed() -> None:
+    """Load key=value pairs from local .env or sibling puquina-nlp-legacy/.env without printing."""
+    for env_path in (REPO_ROOT / ".env", REPO_ROOT.parent / "puquina-nlp-legacy" / ".env"):
+        if not env_path.exists():
+            continue
+        for raw_line in env_path.read_text(encoding="utf-8").splitlines():
+            line = raw_line.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            k, v = line.split("=", 1)
+            k = k.strip()
+            v = v.strip().strip('"').strip("'")
+            if k and v and not os.environ.get(k):
+                os.environ[k] = v
+
+
+def _render_page_jpeg_b64(page: pymupdf.Page, dpi: int = 220) -> str:
+    pix = page.get_pixmap(dpi=dpi)
+    img = Image.open(io.BytesIO(pix.tobytes("png"))).convert("RGB")
+    buf = io.BytesIO()
+    img.save(buf, format="JPEG", quality=90)
+    return base64.b64encode(buf.getvalue()).decode("ascii")
 
 
 MOCHICA_PALEOGRAPHY_PROMPT = """\
@@ -181,6 +227,122 @@ def extract_modern(
             doc.close()
 
     typer.echo(f"Saved extracted pages -> {output}")
+
+
+@app.command("scan-carrera")
+def scan_carrera(
+    pdf_path: Path = typer.Option(
+        REPO_ROOT / "data" / "raw" / "pdfs" / "1000009241.pdf",
+        help="Path to Carrera (1644) BNP scan.",
+    ),
+    output: Path = typer.Option(
+        REPO_ROOT / "data" / "raw" / "carrera_1644_doctrina_pr.jsonl",
+        help="Destination JSONL for strict diplomatic P./R. blocks.",
+    ),
+    start_page: int = typer.Option(256, help="1-based start PDF page (default 256)."),
+    end_page: int = typer.Option(293, help="1-based end PDF page inclusive (default 293)."),
+    model: str = typer.Option("claude-sonnet-4-6", help="Anthropic VLM model."),
+    dpi: int = typer.Option(220, help="Render DPI for colonial print."),
+    resume: bool = typer.Option(True, "--resume/--no-resume", help="Skip already-transcribed pages."),
+) -> None:
+    """Diplomatically transcribe Carrera (1644) Doctrina / Confesonario P./R. pages via Anthropic VLM."""
+    _load_dotenv_if_needed()
+    api_key = os.environ.get("ANTHROPIC_API_KEY", "").strip()
+    if not api_key:
+        typer.echo("ANTHROPIC_API_KEY not found in environment or .env.", err=True)
+        raise typer.Exit(code=2)
+    if not pdf_path.exists():
+        typer.echo(f"Carrera (1644) PDF not found: {pdf_path}", err=True)
+        raise typer.Exit(code=1)
+
+    import anthropic
+
+    client = anthropic.Anthropic(api_key=api_key)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    done_pages: set[int] = set()
+    if resume and output.exists():
+        for line in output.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                done_pages.add(int(json.loads(line)["pdf_page"]))
+
+    schema = CarreraPageTranscription.model_json_schema()
+    tool_def: dict[str, Any] = {
+        "name": "record_carrera_page",
+        "description": "Record strict 1644 diplomatic transcription of one Carrera Doctrina page.",
+        "input_schema": schema,
+    }
+    sys_prompt = (
+        MOCHICA_PALEOGRAPHY_PROMPT
+        + "\nADDITIONAL CARRERA (1644) DOCTRINA RULES:\n"
+        "- Preserve `æ`, `cɥ` (inverted h), `ç`, `x`, `ñg`, `ss`, `tzh`, accents, and punctuation verbatim.\n"
+        "- Separate each `P.` (question_P), `R.` (answer_R), and section `header` into its own block.\n"
+        "- Do NOT translate or modernize Mochica text; transcribe exactly what is printed.\n"
+        "- If a page is blank, return an empty `blocks` list.\n"
+    )
+
+    doc = pymupdf.open(pdf_path)
+    pending = [p for p in range(start_page, min(end_page, len(doc)) + 1) if p not in done_pages]
+    typer.echo(f"Scanning Carrera (1644) pages {start_page}-{end_page}: {len(pending)} pending (already done: {len(done_pages)}).")
+
+    with output.open("a", encoding="utf-8") as fout:
+        for pg in pending:
+            b64 = _render_page_jpeg_b64(doc[pg - 1], dpi=dpi)
+            for attempt in range(3):
+                try:
+                    resp = client.messages.create(
+                        model=model,
+                        max_tokens=4096,
+                        system=[
+                            {
+                                "type": "text",
+                                "text": sys_prompt,
+                                "cache_control": {"type": "ephemeral"},
+                            }
+                        ],
+                        tools=[tool_def],
+                        tool_choice={"type": "tool", "name": "record_carrera_page"},
+                        messages=[
+                            {
+                                "role": "user",
+                                "content": [
+                                    {
+                                        "type": "image",
+                                        "source": {
+                                            "type": "base64",
+                                            "media_type": "image/jpeg",
+                                            "data": b64,
+                                        },
+                                    },
+                                    {
+                                        "type": "text",
+                                        "text": f"Transcribe PDF page {pg} of Carrera (1644) strictly diplomatically.",
+                                    },
+                                ],
+                            }
+                        ],
+                    )
+                    parsed: CarreraPageTranscription | None = None
+                    for blk in resp.content:
+                        if getattr(blk, "type", None) == "tool_use" and getattr(blk, "name", None) == "record_carrera_page":
+                            parsed = CarreraPageTranscription.model_validate(blk.input)
+                            break
+                    if parsed is None:
+                        raise RuntimeError("Missing tool_use in Anthropic response.")
+                    parsed.pdf_page = pg
+                    fout.write(parsed.model_dump_json() + "\n")
+                    fout.flush()
+                    typer.echo(
+                        f"  p.{pg} (printed={parsed.printed_page or '?'}) -> {len(parsed.blocks)} blocks"
+                    )
+                    break
+                except Exception as exc:
+                    if attempt == 2:
+                        raise
+                    typer.echo(f"  p.{pg} retry {attempt + 1} after error: {exc}", err=True)
+                    time.sleep(2 * (attempt + 1))
+
+    doc.close()
+    typer.echo(f"Saved Carrera (1644) diplomatic transcription -> {output}")
 
 
 if __name__ == "__main__":

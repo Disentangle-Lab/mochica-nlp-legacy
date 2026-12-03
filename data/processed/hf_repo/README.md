@@ -45,6 +45,10 @@ configs:
     data_files:
       - split: train
         path: puquina_mochica_parallel/train.parquet
+  - config_name: diplomatic_1644
+    data_files:
+      - split: train
+        path: diplomatic_1644/train.parquet
 ---
 
 # Mochica NLP Legacy (`omc` / `moch1259`)
@@ -57,6 +61,7 @@ Open, reproducible computational linguistics dataset for **Mochica / Muchik** (I
 - **`igt_glossed`:** 210 Leipzig IGT examples (158 exact 1:1 word-aligned) — splits: `train` (172), `validation` (20), `test` (18).
 - **`lexicon`:** 590 historical attestations clustered via phonetic Levenshtein (IPA) + gloss similarity into **521** canonical `lexeme_id`s (`OMC-LEX-XXXX`).
 - **`puquina_mochica_parallel`:** 37 aligned 5-language Andean parallel record(s) bridging Mochica (`omc`) with Puquina (`puq`), Quechua (`qu`), Aimara (`ay`), and Spanish (`es`).
+- **`diplomatic_1644`:** 359 strict diplomatic blocks transcribed from Carrera (1644, BNP `1000009241.pdf`, pp. 256–293 Doctrina & Confesonario `P.`/`R.` dialogues).
 
 ## Primary & Secondary Sources
 - Luis Jerónimo de Oré (1607), *Rituale seu Manuale Peruanum*.

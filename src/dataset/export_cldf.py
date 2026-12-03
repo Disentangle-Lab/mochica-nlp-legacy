@@ -30,6 +30,7 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_SEED = REPO_ROOT / "data" / "raw" / "sample_mochica_seed.json"
 DEFAULT_CURATED_V02 = REPO_ROOT / "data" / "raw" / "curated_v02_corpus.json"
 DEFAULT_CARRERA_ORACIONES = REPO_ROOT / "data" / "raw" / "carrera_1644_oraciones.json"
+DEFAULT_CARRERA_DOCTRINA = REPO_ROOT / "data" / "raw" / "carrera_1644_doctrina_pr.jsonl"
 DEFAULT_ELORANTA_LEX = REPO_ROOT / "data" / "interim" / "eloranta_lexicon.jsonl"
 DEFAULT_ELORANTA_IGT = REPO_ROOT / "data" / "interim" / "eloranta_igt_examples.jsonl"
 DEFAULT_CLDF_DIR = REPO_ROOT / "data" / "cldf"
@@ -200,6 +201,22 @@ def export_seed_to_cldf(
         carrera_clauses = list(
             json.loads(DEFAULT_CARRERA_ORACIONES.read_text(encoding="utf-8")).get("clauses", [])
         )
+    carrera_doctrina_blocks: list[dict[str, object]] = []
+    if include_eloranta and DEFAULT_CARRERA_DOCTRINA.exists():
+        for line in DEFAULT_CARRERA_DOCTRINA.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            pg = json.loads(line)
+            for b_idx, blk in enumerate(pg.get("blocks", []), start=1):
+                if blk.get("language_tag") in ("omc", "mixed") and blk.get("block_type") != "header":
+                    carrera_doctrina_blocks.append(
+                        {
+                            "id": f"CAR1644-DOC-p{pg['pdf_page']:03d}-b{b_idx:02d}",
+                            "section": pg.get("section_header") or "Doctrina_Confesonario_1644",
+                            "text": blk["diplomatic_text"],
+                            "folio": f"p. {pg.get('printed_page', '?')} (BNP PDF p.{pg['pdf_page']})",
+                        }
+                    )
     eloranta_igts: list[dict[str, object]] = []
     if include_eloranta and DEFAULT_ELORANTA_IGT.exists():
         eloranta_igts = [
@@ -271,6 +288,21 @@ def export_seed_to_cldf(
                     "Folio_Page": f"{cl['printed_page']} (BNP PDF p.{cl['pdf_page']})",
                 }
             )
+        for doc_blk in carrera_doctrina_blocks:
+            writer.writerow(
+                {
+                    "ID": doc_blk["id"],
+                    "Prayer_Section": doc_blk["section"],
+                    "Language_ID": "mochica",
+                    "Primary_Text": doc_blk["text"],
+                    "Analyzed_Word": "",
+                    "Gloss": "",
+                    "Translated_Text_ES": "",
+                    "Parallel_Alignment_ID": "",
+                    "Source_ID": "carrera1644",
+                    "Folio_Page": doc_blk["folio"],
+                }
+            )
         for ex in eloranta_igts:
             writer.writerow(
                 {
@@ -291,7 +323,13 @@ def export_seed_to_cldf(
     return {
         "attestations": len(resolved),
         "unique_lexemes": unique_lexemes,
-        "corpus_verses": len(verses) + len(curated_igts) + len(carrera_clauses) + len(eloranta_igts),
+        "corpus_verses": (
+            len(verses)
+            + len(curated_igts)
+            + len(carrera_clauses)
+            + len(carrera_doctrina_blocks)
+            + len(eloranta_igts)
+        ),
     }
 
 

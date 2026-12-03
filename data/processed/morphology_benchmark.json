@@ -1,0 +1,25 @@
+{
+  "gold_eval_words": 361,
+  "gold_multimorphemic_words": 148,
+  "unsupervised_train_tokens": 4640,
+  "unsupervised_train_types": 1421,
+  "prpe_mochica_rules": {
+    "words": 361,
+    "exact_morph_acc": 0.6177,
+    "boundary_precision": 0.5215,
+    "boundary_recall": 0.5079,
+    "boundary_f1": 0.5146
+  },
+  "morfessor_baseline": {
+    "available": true,
+    "train_tokens": 4640,
+    "train_types": 1421,
+    "metrics": {
+      "words": 361,
+      "exact_morph_acc": 0.4875,
+      "boundary_precision": 0.3065,
+      "boundary_recall": 0.4974,
+      "boundary_f1": 0.3792
+    }
+  }
+}

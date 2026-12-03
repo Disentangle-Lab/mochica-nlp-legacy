@@ -24,6 +24,7 @@ from src.normalize.orthography import MochicaOrthographyNormalizer
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_CLDF_DIR = REPO_ROOT / "data" / "cldf"
 DEFAULT_CURATED_V02 = REPO_ROOT / "data" / "raw" / "curated_v02_corpus.json"
+DEFAULT_CARRERA_DOCTRINA = REPO_ROOT / "data" / "raw" / "carrera_1644_doctrina_pr.jsonl"
 DEFAULT_ELORANTA_IGT = REPO_ROOT / "data" / "interim" / "eloranta_igt_examples.jsonl"
 DEFAULT_PARALLEL = REPO_ROOT / "data" / "processed" / "puquina_mochica_parallel.jsonl"
 DEFAULT_SKETCH = REPO_ROOT / "data" / "interim" / "mochica_grammar_sketch.md"
@@ -139,6 +140,38 @@ def build_hf_repo(
         ]
     _write_jsonl_and_parquet(parallel_rows, hf_dir / "puquina_mochica_parallel" / "train")
 
+    # 3b. diplomatic_1644 (Carrera 1644 BNP Doctrina & Confesonario P./R. blocks)
+    dipl_rows: list[dict[str, Any]] = []
+    if DEFAULT_CARRERA_DOCTRINA.exists():
+        norm_1644 = MochicaOrthographyNormalizer()
+        for line in DEFAULT_CARRERA_DOCTRINA.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            pg = json.loads(line)
+            for b_idx, blk in enumerate(pg.get("blocks", []), start=1):
+                txt = blk["diplomatic_text"]
+                ipa = (
+                    norm_1644.normalize_sentence(txt, system="carrera_1644").text_normalized
+                    if blk.get("language_tag") in ("omc", "mixed")
+                    else ""
+                )
+                dipl_rows.append(
+                    {
+                        "source_id": f"CAR1644-DOC-p{pg['pdf_page']:03d}-b{b_idx:02d}",
+                        "source_pdf": "1000009241.pdf",
+                        "pdf_page": int(pg["pdf_page"]),
+                        "printed_page": str(pg.get("printed_page", "")),
+                        "section_header": str(pg.get("section_header", "")),
+                        "block_type": str(blk["block_type"]),
+                        "language_tag": str(blk["language_tag"]),
+                        "text_diplomatic": txt,
+                        "text_normalized_ipa": ipa,
+                        "paleographic_notes": str(blk.get("notes", "")),
+                    }
+                )
+    if dipl_rows:
+        _write_jsonl_and_parquet(dipl_rows, hf_dir / "diplomatic_1644" / "train")
+
     # 4. grammar_sketch
     if sketch_path.exists():
         sketch_dest = hf_dir / "grammar_sketch" / "mochica_grammar_sketch.md"
@@ -199,6 +232,10 @@ configs:
     data_files:
       - split: train
         path: puquina_mochica_parallel/train.parquet
+  - config_name: diplomatic_1644
+    data_files:
+      - split: train
+        path: diplomatic_1644/train.parquet
 ---
 
 # Mochica NLP Legacy (`omc` / `moch1259`)
@@ -211,6 +248,7 @@ Open, reproducible computational linguistics dataset for **Mochica / Muchik** (I
 - **`igt_glossed`:** {total_igt} Leipzig IGT examples ({exact_igt} exact 1:1 word-aligned) — splits: `train` ({len(igt_splits['train'])}), `validation` ({len(igt_splits['validation'])}), `test` ({len(igt_splits['test'])}).
 - **`lexicon`:** {len(lexicon_rows)} historical attestations clustered via phonetic Levenshtein (IPA) + gloss similarity into **{unique_lexemes}** canonical `lexeme_id`s (`OMC-LEX-XXXX`).
 - **`puquina_mochica_parallel`:** {len(parallel_rows)} aligned 5-language Andean parallel record(s) bridging Mochica (`omc`) with Puquina (`puq`), Quechua (`qu`), Aimara (`ay`), and Spanish (`es`).
+- **`diplomatic_1644`:** {len(dipl_rows)} strict diplomatic blocks transcribed from Carrera (1644, BNP `1000009241.pdf`, pp. 256–293 Doctrina & Confesonario `P.`/`R.` dialogues).
 
 ## Primary & Secondary Sources
 - Luis Jerónimo de Oré (1607), *Rituale seu Manuale Peruanum*.
@@ -229,6 +267,7 @@ Open, reproducible computational linguistics dataset for **Mochica / Muchik** (I
         "lexicon_attestations": len(lexicon_rows),
         "unique_lexemes": unique_lexemes,
         "parallel_records": len(parallel_rows),
+        "diplomatic_1644_blocks": len(dipl_rows),
     }
 
 
