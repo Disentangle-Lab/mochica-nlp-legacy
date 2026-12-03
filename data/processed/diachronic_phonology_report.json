@@ -4,6 +4,8 @@
     "ore_1607_types": 1099,
     "carrera_1644_tokens": 4640,
     "carrera_1644_types": 1421,
+    "villarreal_1921_eten_entries": 75,
+    "villarreal_1921_explicit_1644_pairs": 48,
     "shared_exact_types_1607_1644": 205,
     "cldf_carrera_middendorf_shared_lexemes": 4
   },
@@ -242,6 +244,772 @@
       "phenomenon": "sixth_vowel_ae_to_ä"
     }
   ],
+  "villarreal_1644_to_1921_pairs": [
+    {
+      "form_early": "aput",
+      "form_late": "apud",
+      "aligned_early": "aput",
+      "aligned_late": "apud",
+      "lingpy_score": 2.0,
+      "substitutions": [
+        "t->d"
+      ],
+      "gloss_es": "dos",
+      "pdf_page": 115,
+      "letter_section": "A"
+    },
+    {
+      "form_early": "uir nic",
+      "form_late": "amoche niste nique",
+      "aligned_early": "-------ui--r ni--c",
+      "aligned_late": "amoche niste nique",
+      "lingpy_score": -5.5,
+      "substitutions": [
+        "-->a",
+        "-->m",
+        "-->o",
+        "-->c",
+        "-->h",
+        "-->e",
+        "--> ",
+        "u->n",
+        "-->s",
+        "-->t",
+        "r->e",
+        "-->q",
+        "-->u",
+        "c->e"
+      ],
+      "gloss_es": "vamos a la chacra,",
+      "pdf_page": 115,
+      "letter_section": "A"
+    },
+    {
+      "form_early": "pac pong",
+      "form_late": "apud pun",
+      "aligned_early": "-pac pong",
+      "aligned_late": "apud pun-",
+      "lingpy_score": -0.5,
+      "substitutions": [
+        "-->a",
+        "a->u",
+        "c->d",
+        "o->u",
+        "g->-"
+      ],
+      "gloss_es": "veinte soles",
+      "pdf_page": 115,
+      "letter_section": "A"
+    },
+    {
+      "form_early": "cæncyo",
+      "form_late": "concho",
+      "aligned_early": "cæncyo",
+      "aligned_late": "concho",
+      "lingpy_score": 2.0,
+      "substitutions": [
+        "æ->o",
+        "y->h"
+      ],
+      "gloss_es": "carne",
+      "pdf_page": 116,
+      "letter_section": "C"
+    },
+    {
+      "form_early": "æp",
+      "form_late": "cup",
+      "aligned_early": "-æp",
+      "aligned_late": "cup",
+      "lingpy_score": -0.5,
+      "substitutions": [
+        "-->c",
+        "æ->u"
+      ],
+      "gloss_es": "sal",
+      "pdf_page": 116,
+      "letter_section": "C"
+    },
+    {
+      "form_early": "curzhio z",
+      "form_late": "cochi",
+      "aligned_early": "curzhio z",
+      "aligned_late": "c-ochi---",
+      "lingpy_score": -2.0,
+      "substitutions": [
+        "u->-",
+        "r->o",
+        "z->c",
+        "o->-",
+        " ->-",
+        "z->-"
+      ],
+      "gloss_es": "chicha",
+      "pdf_page": 116,
+      "letter_section": "C"
+    },
+    {
+      "form_early": "cxllmætzh",
+      "form_late": "cesmen",
+      "aligned_early": "cxllmætzh",
+      "aligned_late": "c-esm--en",
+      "lingpy_score": -4.5,
+      "substitutions": [
+        "x->-",
+        "l->e",
+        "l->s",
+        "æ->-",
+        "t->-",
+        "z->e",
+        "h->n"
+      ],
+      "gloss_es": "cinco",
+      "pdf_page": 116,
+      "letter_section": "C"
+    },
+    {
+      "form_early": "cumó",
+      "form_late": "coma",
+      "aligned_early": "cumó",
+      "aligned_late": "coma",
+      "lingpy_score": 0.0,
+      "substitutions": [
+        "u->o",
+        "ó->a"
+      ],
+      "gloss_es": "caña",
+      "pdf_page": 116,
+      "letter_section": "C"
+    },
+    {
+      "form_early": "cyiclaiæp",
+      "form_late": "chijarpe",
+      "aligned_early": "cyiclaiæp-",
+      "aligned_late": "chi-ja-rpe",
+      "lingpy_score": -2.0,
+      "substitutions": [
+        "y->h",
+        "c->-",
+        "l->j",
+        "i->-",
+        "æ->r",
+        "-->e"
+      ],
+      "gloss_es": "Chiclayo",
+      "pdf_page": 117,
+      "letter_section": "Ch"
+    },
+    {
+      "form_early": "cyuma pac",
+      "form_late": "chuma llanchi",
+      "aligned_early": "cyuma -pa-c--",
+      "aligned_late": "chuma llanchi",
+      "lingpy_score": 1.5,
+      "substitutions": [
+        "y->h",
+        "-->l",
+        "p->l",
+        "-->n",
+        "-->h",
+        "-->i"
+      ],
+      "gloss_es": "esta borracho",
+      "pdf_page": 117,
+      "letter_section": "Ch"
+    },
+    {
+      "form_early": "ef",
+      "form_late": "ep",
+      "aligned_early": "ef",
+      "aligned_late": "ep",
+      "lingpy_score": 0.0,
+      "substitutions": [
+        "f->p"
+      ],
+      "gloss_es": "padre",
+      "pdf_page": 118,
+      "letter_section": "E"
+    },
+    {
+      "form_early": "eng",
+      "form_late": "en",
+      "aligned_early": "eng",
+      "aligned_late": "en-",
+      "lingpy_score": 1.0,
+      "substitutions": [
+        "g->-"
+      ],
+      "gloss_es": "madre",
+      "pdf_page": 118,
+      "letter_section": "E"
+    },
+    {
+      "form_early": "æcyang",
+      "form_late": "ercheguie",
+      "aligned_early": "-æcyang---",
+      "aligned_late": "erc-heguie",
+      "lingpy_score": -4.5,
+      "substitutions": [
+        "-->e",
+        "æ->r",
+        "y->-",
+        "a->h",
+        "n->e",
+        "-->u",
+        "-->i",
+        "-->e"
+      ],
+      "gloss_es": "dientes muelas",
+      "pdf_page": 118,
+      "letter_section": "E"
+    },
+    {
+      "form_early": "fanu",
+      "form_late": "fauk",
+      "aligned_early": "fanu-",
+      "aligned_late": "fa-uk",
+      "lingpy_score": 1.0,
+      "substitutions": [
+        "n->-",
+        "-->k"
+      ],
+      "gloss_es": "perro",
+      "pdf_page": 119,
+      "letter_section": "F-H"
+    },
+    {
+      "form_early": "fachca",
+      "form_late": "fachica",
+      "aligned_early": "fach-ca",
+      "aligned_late": "fachica",
+      "lingpy_score": 5.0,
+      "substitutions": [
+        "-->i"
+      ],
+      "gloss_es": "leña",
+      "pdf_page": 119,
+      "letter_section": "F-H"
+    },
+    {
+      "form_early": "funo ix",
+      "form_late": "fenu",
+      "aligned_early": "funo ix",
+      "aligned_late": "fen---u",
+      "lingpy_score": -2.0,
+      "substitutions": [
+        "u->e",
+        "o->-",
+        " ->-",
+        "i->-",
+        "x->u"
+      ],
+      "gloss_es": "vamos a comer",
+      "pdf_page": 119,
+      "letter_section": "F-H"
+    },
+    {
+      "form_early": "la",
+      "form_late": "ja",
+      "aligned_early": "la",
+      "aligned_late": "ja",
+      "lingpy_score": 0.0,
+      "substitutions": [
+        "l->j"
+      ],
+      "gloss_es": "agua",
+      "pdf_page": 120,
+      "letter_section": "J-L"
+    },
+    {
+      "form_early": "fon",
+      "form_late": "jioné",
+      "aligned_early": "-fon-",
+      "aligned_late": "jioné",
+      "lingpy_score": -0.5,
+      "substitutions": [
+        "-->j",
+        "f->i",
+        "-->é"
+      ],
+      "gloss_es": "nariz",
+      "pdf_page": 120,
+      "letter_section": "J-L"
+    },
+    {
+      "form_early": "locy",
+      "form_late": "josch",
+      "aligned_early": "lo-cy",
+      "aligned_late": "josch",
+      "lingpy_score": -1.0,
+      "substitutions": [
+        "l->j",
+        "-->s",
+        "y->h"
+      ],
+      "gloss_es": "ojo",
+      "pdf_page": 120,
+      "letter_section": "J-L"
+    },
+    {
+      "form_early": "langæss",
+      "form_late": "jans",
+      "aligned_early": "langæss",
+      "aligned_late": "jan---s",
+      "lingpy_score": 0.0,
+      "substitutions": [
+        "l->j",
+        "g->-",
+        "æ->-",
+        "s->-"
+      ],
+      "gloss_es": "ocho",
+      "pdf_page": 120,
+      "letter_section": "J-L"
+    },
+    {
+      "form_early": "falpang",
+      "form_late": "jersqui",
+      "aligned_early": "falpang",
+      "aligned_late": "jersqui",
+      "lingpy_score": -7.0,
+      "substitutions": [
+        "f->j",
+        "a->e",
+        "l->r",
+        "p->s",
+        "a->q",
+        "n->u",
+        "g->i"
+      ],
+      "gloss_es": "cabeza",
+      "pdf_page": 120,
+      "letter_section": "J-L"
+    },
+    {
+      "form_early": "loc",
+      "form_late": "jock",
+      "aligned_early": "loc-",
+      "aligned_late": "jock",
+      "lingpy_score": 0.0,
+      "substitutions": [
+        "l->j",
+        "-->k"
+      ],
+      "gloss_es": "pies",
+      "pdf_page": 120,
+      "letter_section": "J-L"
+    },
+    {
+      "form_early": "oir",
+      "form_late": "leis",
+      "aligned_early": "-oir",
+      "aligned_late": "leis",
+      "lingpy_score": -1.5,
+      "substitutions": [
+        "-->l",
+        "o->e",
+        "r->s"
+      ],
+      "gloss_es": "tierra",
+      "pdf_page": 120,
+      "letter_section": "J-L"
+    },
+    {
+      "form_early": "medeng",
+      "form_late": "meden",
+      "aligned_early": "medeng",
+      "aligned_late": "meden-",
+      "lingpy_score": 4.0,
+      "substitutions": [
+        "g->-"
+      ],
+      "gloss_es": "oreja",
+      "pdf_page": 121,
+      "letter_section": "M"
+    },
+    {
+      "form_early": "mæcya",
+      "form_late": "mechs",
+      "aligned_early": "mæcya",
+      "aligned_late": "mechs",
+      "lingpy_score": -1.0,
+      "substitutions": [
+        "æ->e",
+        "y->h",
+        "a->s"
+      ],
+      "gloss_es": "manos",
+      "pdf_page": 121,
+      "letter_section": "M"
+    },
+    {
+      "form_early": "miyi",
+      "form_late": "mechse",
+      "aligned_early": "m--iyi",
+      "aligned_late": "mechse",
+      "lingpy_score": -3.5,
+      "substitutions": [
+        "-->e",
+        "-->c",
+        "i->h",
+        "y->s",
+        "i->e"
+      ],
+      "gloss_es": "dedos, uñas",
+      "pdf_page": 121,
+      "letter_section": "M"
+    },
+    {
+      "form_early": "mang",
+      "form_late": "man",
+      "aligned_early": "mang",
+      "aligned_late": "man-",
+      "lingpy_score": 2.0,
+      "substitutions": [
+        "g->-"
+      ],
+      "gloss_es": "maiz",
+      "pdf_page": 121,
+      "letter_section": "M"
+    },
+    {
+      "form_early": "nopot",
+      "form_late": "nopite",
+      "aligned_early": "nopot-",
+      "aligned_late": "nopite",
+      "lingpy_score": 2.0,
+      "substitutions": [
+        "o->i",
+        "-->e"
+      ],
+      "gloss_es": "cuatro",
+      "pdf_page": 122,
+      "letter_section": "N"
+    },
+    {
+      "form_early": "ñite",
+      "form_late": "niete",
+      "aligned_early": "ñi-te",
+      "aligned_late": "niete",
+      "lingpy_score": 1.0,
+      "substitutions": [
+        "ñ->n",
+        "-->e"
+      ],
+      "gloss_es": "siete",
+      "pdf_page": 122,
+      "letter_section": "N"
+    },
+    {
+      "form_early": "nopot",
+      "form_late": "nope patacon",
+      "aligned_early": "no---p----ot",
+      "aligned_late": "nope patacon",
+      "lingpy_score": -1.5,
+      "substitutions": [
+        "-->p",
+        "-->e",
+        "--> ",
+        "-->a",
+        "-->t",
+        "-->a",
+        "-->c",
+        "t->n"
+      ],
+      "gloss_es": "cuatro pesos plata",
+      "pdf_page": 122,
+      "letter_section": "N"
+    },
+    {
+      "form_early": "nocpong",
+      "form_late": "napo pun",
+      "aligned_early": "n--ocpong",
+      "aligned_late": "napo pun-",
+      "lingpy_score": -0.5,
+      "substitutions": [
+        "-->a",
+        "-->p",
+        "c-> ",
+        "o->u",
+        "g->-"
+      ],
+      "gloss_es": "cuarenta soles",
+      "pdf_page": 122,
+      "letter_section": "N"
+    },
+    {
+      "form_early": "ñaín",
+      "form_late": "ñay",
+      "aligned_early": "ñaín",
+      "aligned_late": "ña-y",
+      "lingpy_score": 0.0,
+      "substitutions": [
+        "í->-",
+        "n->y"
+      ],
+      "gloss_es": "gallina",
+      "pdf_page": 122,
+      "letter_section": "N"
+    },
+    {
+      "form_early": "onac",
+      "form_late": "oneque",
+      "aligned_early": "on--ac",
+      "aligned_late": "oneque",
+      "lingpy_score": -1.5,
+      "substitutions": [
+        "-->e",
+        "-->q",
+        "a->u",
+        "c->e"
+      ],
+      "gloss_es": "uno",
+      "pdf_page": 123,
+      "letter_section": "O"
+    },
+    {
+      "form_early": "pup",
+      "form_late": "pup",
+      "aligned_early": "pup",
+      "aligned_late": "pup",
+      "lingpy_score": 3.0,
+      "substitutions": [],
+      "gloss_es": "palo",
+      "pdf_page": 124,
+      "letter_section": "P"
+    },
+    {
+      "form_early": "nenong",
+      "form_late": "pot",
+      "aligned_early": "nenong",
+      "aligned_late": "--po-t",
+      "lingpy_score": -3.0,
+      "substitutions": [
+        "n->-",
+        "e->-",
+        "n->p",
+        "n->-",
+        "g->t"
+      ],
+      "gloss_es": "culo",
+      "pdf_page": 124,
+      "letter_section": "P"
+    },
+    {
+      "form_early": "pong",
+      "form_late": "pon",
+      "aligned_early": "pong",
+      "aligned_late": "pon-",
+      "lingpy_score": 2.0,
+      "substitutions": [
+        "g->-"
+      ],
+      "gloss_es": "piedra",
+      "pdf_page": 124,
+      "letter_section": "P"
+    },
+    {
+      "form_early": "queixmic",
+      "form_late": "queismach",
+      "aligned_early": "queixmic-",
+      "aligned_late": "queismach",
+      "lingpy_score": 3.0,
+      "substitutions": [
+        "x->s",
+        "i->a",
+        "-->h"
+      ],
+      "gloss_es": "abuelo",
+      "pdf_page": 125,
+      "letter_section": "Q"
+    },
+    {
+      "form_early": "xllac",
+      "form_late": "shoque",
+      "aligned_early": "-xllac",
+      "aligned_late": "shoque",
+      "lingpy_score": -5.5,
+      "substitutions": [
+        "-->s",
+        "x->h",
+        "l->o",
+        "l->q",
+        "a->u",
+        "c->e"
+      ],
+      "gloss_es": "pescado",
+      "pdf_page": 127,
+      "letter_section": "S"
+    },
+    {
+      "form_early": "omonsæfac",
+      "form_late": "siurrape",
+      "aligned_early": "omons--æfa-c",
+      "aligned_late": "----siurrape",
+      "lingpy_score": -5.5,
+      "substitutions": [
+        "o->-",
+        "m->-",
+        "o->-",
+        "n->-",
+        "-->i",
+        "-->u",
+        "æ->r",
+        "f->r",
+        "-->p",
+        "c->e"
+      ],
+      "gloss_es": "Monsefu",
+      "pdf_page": 127,
+      "letter_section": "S"
+    },
+    {
+      "form_early": "xllang",
+      "form_late": "shiam",
+      "aligned_early": "xllang",
+      "aligned_late": "shia-m",
+      "lingpy_score": -4.0,
+      "substitutions": [
+        "x->s",
+        "l->h",
+        "l->i",
+        "n->-",
+        "g->m"
+      ],
+      "gloss_es": "sol",
+      "pdf_page": 127,
+      "letter_section": "S"
+    },
+    {
+      "form_early": "ssap",
+      "form_late": "sap",
+      "aligned_early": "ssap",
+      "aligned_late": "-sap",
+      "lingpy_score": 2.5,
+      "substitutions": [
+        "s->-"
+      ],
+      "gloss_es": "boca",
+      "pdf_page": 127,
+      "letter_section": "S"
+    },
+    {
+      "form_early": "çopæt",
+      "form_late": "sofite",
+      "aligned_early": "çopæt-",
+      "aligned_late": "sofite",
+      "lingpy_score": -2.0,
+      "substitutions": [
+        "ç->s",
+        "p->f",
+        "æ->i",
+        "-->e"
+      ],
+      "gloss_es": "tres",
+      "pdf_page": 127,
+      "letter_section": "S"
+    },
+    {
+      "form_early": "tzhaxtzh",
+      "form_late": "saccer",
+      "aligned_early": "tzhaxtzh",
+      "aligned_late": "--saccer",
+      "lingpy_score": -5.0,
+      "substitutions": [
+        "t->-",
+        "z->-",
+        "h->s",
+        "x->c",
+        "t->c",
+        "z->e",
+        "h->r"
+      ],
+      "gloss_es": "seis",
+      "pdf_page": 127,
+      "letter_section": "S"
+    },
+    {
+      "form_early": "ciæch",
+      "form_late": "sirti",
+      "aligned_early": "ciæch",
+      "aligned_late": "sirti",
+      "lingpy_score": -3.0,
+      "substitutions": [
+        "c->s",
+        "æ->r",
+        "c->t",
+        "h->i"
+      ],
+      "gloss_es": "diez",
+      "pdf_page": 127,
+      "letter_section": "S"
+    },
+    {
+      "form_early": "sac",
+      "form_late": "sach",
+      "aligned_early": "sac-",
+      "aligned_late": "sach",
+      "lingpy_score": 2.0,
+      "substitutions": [
+        "-->h"
+      ],
+      "gloss_es": "pelo",
+      "pdf_page": 127,
+      "letter_section": "S"
+    },
+    {
+      "form_early": "cuçia",
+      "form_late": "shiem",
+      "aligned_early": "cuçi-a",
+      "aligned_late": "-shiem",
+      "lingpy_score": -3.5,
+      "substitutions": [
+        "c->-",
+        "u->s",
+        "ç->h",
+        "-->e",
+        "a->m"
+      ],
+      "gloss_es": "cielo",
+      "pdf_page": 127,
+      "letter_section": "S"
+    },
+    {
+      "form_early": "tob",
+      "form_late": "torque",
+      "aligned_early": "to---b",
+      "aligned_late": "torque",
+      "lingpy_score": -1.0,
+      "substitutions": [
+        "-->r",
+        "-->q",
+        "-->u",
+        "b->e"
+      ],
+      "gloss_es": "cara",
+      "pdf_page": 128,
+      "letter_section": "T"
+    },
+    {
+      "form_early": "tap",
+      "form_late": "tap",
+      "aligned_early": "tap",
+      "aligned_late": "tap",
+      "lingpy_score": 3.0,
+      "substitutions": [],
+      "gloss_es": "nueve",
+      "pdf_page": 128,
+      "letter_section": "T"
+    }
+  ],
+  "villarreal_1644_to_1921_hallmark_shifts": {
+    "velar_nasal_ng_loss": 10,
+    "velar_nasal_ng_total": 10,
+    "initial_l_to_j": 4,
+    "initial_l_total": 4,
+    "xll_to_sh": 2,
+    "sixth_vowel_ae_lost": 10,
+    "sixth_vowel_ae_total": 10
+  },
   "auto_discovered_1607_1644_cognates": [
     {
       "form_early": "much",
@@ -854,6 +1622,88 @@
     [
       "h->y",
       1
+    ]
+  ],
+  "top_1644_to_1921_substitutions": [
+    [
+      "-->e",
+      11
+    ],
+    [
+      "g->-",
+      7
+    ],
+    [
+      "-->a",
+      5
+    ],
+    [
+      "y->h",
+      5
+    ],
+    [
+      "l->j",
+      5
+    ],
+    [
+      "n->-",
+      5
+    ],
+    [
+      "-->c",
+      4
+    ],
+    [
+      "-->h",
+      4
+    ],
+    [
+      "-->u",
+      4
+    ],
+    [
+      "c->e",
+      4
+    ],
+    [
+      "o->-",
+      4
+    ],
+    [
+      "æ->r",
+      4
+    ],
+    [
+      "-->i",
+      4
+    ],
+    [
+      "-->s",
+      3
+    ],
+    [
+      "-->q",
+      3
+    ],
+    [
+      "a->u",
+      3
+    ],
+    [
+      "-->p",
+      3
+    ],
+    [
+      "--> ",
+      2
+    ],
+    [
+      "-->t",
+      2
+    ],
+    [
+      "o->u",
+      2
     ]
   ]
 }

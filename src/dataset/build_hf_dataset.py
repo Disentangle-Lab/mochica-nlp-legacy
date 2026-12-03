@@ -26,6 +26,7 @@ DEFAULT_CLDF_DIR = REPO_ROOT / "data" / "cldf"
 DEFAULT_CURATED_V02 = REPO_ROOT / "data" / "raw" / "curated_v02_corpus.json"
 DEFAULT_CARRERA_DOCTRINA = REPO_ROOT / "data" / "raw" / "carrera_1644_doctrina_pr.jsonl"
 DEFAULT_ORE_1607 = REPO_ROOT / "data" / "raw" / "ore_1607_mochica.jsonl"
+DEFAULT_VILLARREAL_1921 = REPO_ROOT / "data" / "raw" / "villarreal_1921_eten.jsonl"
 DEFAULT_ELORANTA_IGT = REPO_ROOT / "data" / "interim" / "eloranta_igt_examples.jsonl"
 DEFAULT_PARALLEL = REPO_ROOT / "data" / "processed" / "puquina_mochica_parallel.jsonl"
 DEFAULT_SKETCH = REPO_ROOT / "data" / "interim" / "mochica_grammar_sketch.md"
@@ -206,6 +207,29 @@ def build_hf_repo(
     if ore_rows:
         _write_jsonl_and_parquet(ore_rows, hf_dir / "diplomatic_1607_ore" / "train")
 
+    # 3d. villarreal_1921_eten (Villarreal 1921 BNP MS 2000027113 Eten vocabulary lists)
+    vil_rows: list[dict[str, Any]] = []
+    if DEFAULT_VILLARREAL_1921.exists():
+        for line in DEFAULT_VILLARREAL_1921.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            pg = json.loads(line)
+            for entry in pg.get("entries", []):
+                vil_rows.append(
+                    {
+                        "source_id": f"VIL1921-ETEN-p{pg['pdf_page']:03d}-l{int(entry['line_index']):02d}",
+                        "source_pdf": "2000027113.pdf",
+                        "pdf_page": int(pg["pdf_page"]),
+                        "letter_section": str(pg.get("letter_section", "")),
+                        "form_1921_raw": str(entry.get("form_1921_raw", "")),
+                        "gloss_es": str(entry.get("gloss_es", "")),
+                        "carrera_1644_ref": str(entry.get("carrera_1644_ref") or ""),
+                        "paleographic_notes": str(entry.get("notes") or ""),
+                    }
+                )
+    if vil_rows:
+        _write_jsonl_and_parquet(vil_rows, hf_dir / "villarreal_1921_eten" / "train")
+
     # 4. grammar_sketch
     if sketch_path.exists():
         sketch_dest = hf_dir / "grammar_sketch" / "mochica_grammar_sketch.md"
@@ -274,6 +298,10 @@ configs:
     data_files:
       - split: train
         path: diplomatic_1607_ore/train.parquet
+  - config_name: villarreal_1921_eten
+    data_files:
+      - split: train
+        path: villarreal_1921_eten/train.parquet
 ---
 
 # Mochica NLP Legacy (`omc` / `moch1259`)
@@ -288,11 +316,13 @@ Open, reproducible computational linguistics dataset for **Mochica / Muchik** (I
 - **`puquina_mochica_parallel`:** {len(parallel_rows)} aligned 5-language Andean parallel record(s) bridging Mochica (`omc`) with Puquina (`puq`), Quechua (`qu`), Aimara (`ay`), and Spanish (`es`).
 - **`diplomatic_1644`:** {len(dipl_rows)} strict diplomatic blocks transcribed from Carrera (1644, BNP `1000009241.pdf`, pp. 256–293 Doctrina & Confesonario `P.`/`R.` dialogues).
 - **`diplomatic_1607_ore`:** {len(ore_rows)} strict diplomatic Mochica blocks transcribed from Oré (1607, BNP `4000003618-Parte3.pdf`, pp. 122–128 / fols. 402–408).
+- **`villarreal_1921_eten`:** {len(vil_rows)} diplomatic late-Mochica (Eten) vocabulary entries transcribed from Federico Villarreal (1921, BNP MS `2000027113.pdf`, pp. 115–128), including 48 explicit parenthetical cross-references to Carrera (1644).
 
 ## Primary & Secondary Sources
 - Luis Jerónimo de Oré (1607), *Rituale seu Manuale Peruanum*.
 - Fernando de la Carrera (1644) / Radamés A. Altieri (1939), *Arte de la lengua yunga*.
 - Ernst W. Middendorf (1892), *Das Muchik oder die Chimu-Sprache*.
+- Federico Villarreal (1921), *Vocabulario y Gramática de la Lengua Yunga ó Mochica* (BNP MS `2000027113`).
 - Rita Silvia Eloranta-Barrera (2020), *Mochica: Grammatical topics and external relations* (LOT 563).
 - Ofelia Huamanchumo de la Cuba (2024), *La lengua mochica, según la Gramática de E. W. Middendorf (1892)* (*Allpanchis* 94).
 """
@@ -308,6 +338,7 @@ Open, reproducible computational linguistics dataset for **Mochica / Muchik** (I
         "parallel_records": len(parallel_rows),
         "diplomatic_1644_blocks": len(dipl_rows),
         "diplomatic_1607_ore_blocks": len(ore_rows),
+        "villarreal_1921_eten_entries": len(vil_rows),
     }
 
 
