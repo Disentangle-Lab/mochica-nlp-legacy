@@ -161,11 +161,19 @@ def test_cldf_export_and_puquina_bridge(tmp_path: Path) -> None:
 
     puq_igt = resolve_puquina_igt_path()
     if puq_igt.exists():
-        aligned = align_mochica_with_puquina(output_path=tmp_path / "parallel.jsonl")
+        aligned = align_mochica_with_puquina(
+            output_path=tmp_path / "parallel.jsonl",
+            include_carrera_oraciones=False,
+        )
         assert len(aligned) == 1
         assert aligned[0]["puquina_source_id"] == "ORE1607-PN-001"
         assert aligned[0]["quechua"] is not None
         assert aligned[0]["aimara"] is not None
+
+        full_aligned = align_mochica_with_puquina(output_path=tmp_path / "parallel_full.jsonl")
+        assert len(full_aligned) == 37
+        matched = [r for r in full_aligned if r["puquina_source_id"] is not None]
+        assert len(matched) >= 3
 
 
 def test_ore_1607_pdf_discovery() -> None:

@@ -90,12 +90,25 @@
       "title": "Arte de la lengua yunga de los valles del Obispado de Truxillo",
       "type": "grammar_lexicon_catechism",
       "orthography_system": "carrera_1644",
-      "notes": "Preferir junto con la edición crítica de Radamés Altieri (1939) para mejor calidad de OCR.",
+      "notes": "Ejemplar original de 1644 digitalizado por la BNP (312 págs., capa OCR de 245K caracteres).",
       "urls": [
         "https://books.google.com/books?id=3q02AQAAIAAJ"
       ],
-      "local_file": "data/raw/pdfs/carrera_1644_arte_yunga.pdf",
-      "status": "pending_download"
+      "local_file": "data/raw/pdfs/1000009241.pdf",
+      "pages": 312,
+      "status": "downloaded"
+    },
+    {
+      "id": "villarreal1921_ms",
+      "author": "Federico Villarreal",
+      "year": 1921,
+      "title": "Vocabulario y Gramática de la Lengua Yunga ó Mochica (manuscrito autógrafo, Barranco, enero 1921)",
+      "type": "manuscript_grammar_lexicon",
+      "orthography_system": "carrera_1644",
+      "notes": "Manuscrito autógrafo original de la BNP (248 págs., requiere transcripción VLM).",
+      "local_file": "data/raw/pdfs/2000027113.pdf",
+      "pages": 248,
+      "status": "downloaded"
     },
     {
       "id": "middendorf1892",

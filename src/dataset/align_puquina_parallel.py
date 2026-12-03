@@ -18,6 +18,7 @@ from src.normalize.orthography import MochicaOrthographyNormalizer
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_MOCHICA_SEED = REPO_ROOT / "data" / "raw" / "sample_mochica_seed.json"
+DEFAULT_CARRERA_ORACIONES = REPO_ROOT / "data" / "raw" / "carrera_1644_oraciones.json"
 DEFAULT_OUTPUT = REPO_ROOT / "data" / "processed" / "puquina_mochica_parallel.jsonl"
 
 
@@ -34,9 +35,10 @@ def align_mochica_with_puquina(
     mochica_seed_path: Path = DEFAULT_MOCHICA_SEED,
     puquina_igt_path: Path | None = None,
     output_path: Path = DEFAULT_OUTPUT,
-    min_spanish_similarity: float = 0.5,
+    min_spanish_similarity: float = 0.35,
+    include_carrera_oraciones: bool = True,
 ) -> list[dict[str, Any]]:
-    """Align Mochica verses with Puquina 1607 IGT records by textual unit & Spanish gloss."""
+    """Align Mochica liturgical clauses with Puquina 1607 IGT records by textual unit & Spanish gloss."""
     puq_path = puquina_igt_path or resolve_puquina_igt_path()
     if not puq_path.exists():
         raise FileNotFoundError(
@@ -49,11 +51,18 @@ def align_mochica_with_puquina(
         for line in puq_path.read_text(encoding="utf-8").splitlines()
         if line.strip()
     ]
-    mochica_payload = json.loads(mochica_seed_path.read_text(encoding="utf-8"))
     normalizer = MochicaOrthographyNormalizer()
 
+    verses: list[dict[str, Any]] = []
+    if include_carrera_oraciones and DEFAULT_CARRERA_ORACIONES.exists():
+        c_payload = json.loads(DEFAULT_CARRERA_ORACIONES.read_text(encoding="utf-8"))
+        verses.extend(c_payload.get("clauses", []))
+    else:
+        mochica_payload = json.loads(mochica_seed_path.read_text(encoding="utf-8"))
+        verses.extend(mochica_payload.get("parallel_verses", []))
+
     aligned: list[dict[str, Any]] = []
-    for verse in mochica_payload.get("parallel_verses", []):
+    for verse in verses:
         unit_id = verse["textual_unit_id"]
         es_text = verse["translation_es"]
         norm_omc = normalizer.normalize_sentence(
@@ -78,6 +87,7 @@ def align_mochica_with_puquina(
                 "textual_unit_id": unit_id,
                 "liturgical_section": verse["liturgical_section"],
                 "mochica_source_id": verse["source_id"],
+                "mochica_page": verse.get("printed_page", verse.get("page", "")),
                 "mochica_diplomatic": norm_omc.text_diplomatic,
                 "mochica_ipa": norm_omc.text_normalized,
                 "spanish": es_text,

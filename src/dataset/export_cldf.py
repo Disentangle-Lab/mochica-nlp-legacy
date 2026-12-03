@@ -29,6 +29,7 @@ def _slugify_param(gloss: str) -> str:
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_SEED = REPO_ROOT / "data" / "raw" / "sample_mochica_seed.json"
 DEFAULT_CURATED_V02 = REPO_ROOT / "data" / "raw" / "curated_v02_corpus.json"
+DEFAULT_CARRERA_ORACIONES = REPO_ROOT / "data" / "raw" / "carrera_1644_oraciones.json"
 DEFAULT_ELORANTA_LEX = REPO_ROOT / "data" / "interim" / "eloranta_lexicon.jsonl"
 DEFAULT_ELORANTA_IGT = REPO_ROOT / "data" / "interim" / "eloranta_igt_examples.jsonl"
 DEFAULT_CLDF_DIR = REPO_ROOT / "data" / "cldf"
@@ -194,6 +195,11 @@ def export_seed_to_cldf(
                 "spanish_igt_examples", []
             )
         )
+    carrera_clauses: list[dict[str, object]] = []
+    if include_eloranta and DEFAULT_CARRERA_ORACIONES.exists():
+        carrera_clauses = list(
+            json.loads(DEFAULT_CARRERA_ORACIONES.read_text(encoding="utf-8")).get("clauses", [])
+        )
     eloranta_igts: list[dict[str, object]] = []
     if include_eloranta and DEFAULT_ELORANTA_IGT.exists():
         eloranta_igts = [
@@ -250,6 +256,21 @@ def export_seed_to_cldf(
                     "Folio_Page": ex["citation"],
                 }
             )
+        for cl in carrera_clauses:
+            writer.writerow(
+                {
+                    "ID": cl["source_id"],
+                    "Prayer_Section": cl["liturgical_section"],
+                    "Language_ID": "mochica",
+                    "Primary_Text": cl["text_diplomatic"],
+                    "Analyzed_Word": "",
+                    "Gloss": "",
+                    "Translated_Text_ES": cl["translation_es"],
+                    "Parallel_Alignment_ID": f"{cl['textual_unit_id']}_{int(cl['line_number']):03d}",
+                    "Source_ID": "carrera1644",
+                    "Folio_Page": f"{cl['printed_page']} (BNP PDF p.{cl['pdf_page']})",
+                }
+            )
         for ex in eloranta_igts:
             writer.writerow(
                 {
@@ -270,7 +291,7 @@ def export_seed_to_cldf(
     return {
         "attestations": len(resolved),
         "unique_lexemes": unique_lexemes,
-        "corpus_verses": len(verses) + len(curated_igts) + len(eloranta_igts),
+        "corpus_verses": len(verses) + len(curated_igts) + len(carrera_clauses) + len(eloranta_igts),
     }
 
 

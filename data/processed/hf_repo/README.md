@@ -56,7 +56,7 @@ Open, reproducible computational linguistics dataset for **Mochica / Muchik** (I
 ## Corpus Statistics
 - **`igt_glossed`:** 210 Leipzig IGT examples (158 exact 1:1 word-aligned) — splits: `train` (172), `validation` (20), `test` (18).
 - **`lexicon`:** 590 historical attestations clustered via phonetic Levenshtein (IPA) + gloss similarity into **521** canonical `lexeme_id`s (`OMC-LEX-XXXX`).
-- **`puquina_mochica_parallel`:** 1 aligned 5-language Andean parallel record(s) bridging Mochica (`omc`) with Puquina (`puq`), Quechua (`qu`), Aimara (`ay`), and Spanish (`es`).
+- **`puquina_mochica_parallel`:** 37 aligned 5-language Andean parallel record(s) bridging Mochica (`omc`) with Puquina (`puq`), Quechua (`qu`), Aimara (`ay`), and Spanish (`es`).
 
 ## Primary & Secondary Sources
 - Luis Jerónimo de Oré (1607), *Rituale seu Manuale Peruanum*.
