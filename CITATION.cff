@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this dataset or pipeline, please cite it as below."
+title: "Mochica NLP Legacy (omc / moch1259)"
+type: dataset
+authors:
+  - name: "Disentangle Lab"
+license: "CC-BY-SA-4.0"
+keywords:
+  - mochica
+  - muchik
+  - cldf
+  - interlinear-glossed-text
+  - historical-linguistics
+  - andean-languages

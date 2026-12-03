@@ -1,0 +1,64 @@
+---
+language:
+  - omc
+  - puq
+  - es
+  - qu
+  - ay
+  - en
+multilinguality:
+  - multilingual
+  - parallel
+size_categories:
+  - n<1K
+task_categories:
+  - translation
+  - token-classification
+  - text-generation
+tags:
+  - mochica
+  - muchik
+  - yunga
+  - puquina
+  - andean-languages
+  - extinct-language
+  - low-resource
+  - cldf
+  - igt
+  - interlinear-glossed-text
+license: cc-by-sa-4.0
+pretty_name: Mochica NLP Legacy — Multi-Source Lexicon, Leipzig IGT & Puquina Parallel Bridge
+configs:
+  - config_name: igt_glossed
+    data_files:
+      - split: train
+        path: igt_glossed/train.parquet
+      - split: validation
+        path: igt_glossed/validation.parquet
+      - split: test
+        path: igt_glossed/test.parquet
+  - config_name: lexicon
+    data_files:
+      - split: train
+        path: lexicon/train.parquet
+  - config_name: puquina_mochica_parallel
+    data_files:
+      - split: train
+        path: puquina_mochica_parallel/train.parquet
+---
+
+# Mochica NLP Legacy (`omc` / `moch1259`)
+
+Open, reproducible computational linguistics dataset for **Mochica / Muchik** (ISO 639-3: `omc`, Glottocode: `moch1259`), built in companion architecture with [`makitty/puquina-nlp-legacy`](https://huggingface.co/datasets/makitty/puquina-nlp-legacy).
+
+## Corpus Statistics
+- **`igt_glossed`:** 187 Leipzig IGT examples (135 exact 1:1 word-aligned) — splits: `train` (149), `validation` (20), `test` (18).
+- **`lexicon`:** 468 historical attestations clustered via phonetic Levenshtein (IPA) + gloss similarity into **403** canonical `lexeme_id`s (`OMC-LEX-XXXX`).
+- **`puquina_mochica_parallel`:** 1 aligned 5-language Andean parallel record(s) bridging Mochica (`omc`) with Puquina (`puq`), Quechua (`qu`), Aimara (`ay`), and Spanish (`es`).
+
+## Primary & Secondary Sources
+- Luis Jerónimo de Oré (1607), *Rituale seu Manuale Peruanum*.
+- Fernando de la Carrera (1644) / Radamés A. Altieri (1939), *Arte de la lengua yunga*.
+- Ernst W. Middendorf (1892), *Das Muchik oder die Chimu-Sprache*.
+- Rita Silvia Eloranta-Barrera (2020), *Mochica: Grammatical topics and external relations* (LOT 563).
+- Ofelia Huamanchumo de la Cuba (2024), *La lengua mochica, según la Gramática de E. W. Middendorf (1892)* (*Allpanchis* 94).

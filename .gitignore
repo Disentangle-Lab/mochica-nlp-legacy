@@ -1,0 +1,31 @@
+# Python & environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+
+# Secrets
+.env
+.env.local
+
+# Raw PDFs & scans (keep README and seed JSON)
+data/raw/*.pdf
+data/raw/**/*.pdf
+data/raw/pdfs/*.tif
+data/raw/pdfs/*.tiff
+data/raw/pdfs/*.png
+data/raw/pdfs/*.jpg
+
+# Large raw interim extractions (keep grammar sketch)
+data/interim/*.jsonl
+data/interim/*.json
+
+# OS
+.DS_Store
+Thumbs.db

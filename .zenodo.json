@@ -1,0 +1,23 @@
+{
+  "title": "Mochica NLP Legacy (omc / moch1259): Multi-Source Historical Corpus, CLDF Release, Puquina-Mochica Parallel Bridge, and KV-Caching Grammar Engine",
+  "upload_type": "dataset",
+  "description": "Reproducible computational linguistics pipeline, CLDF & Leipzig IGT corpus, multi-source historical orthography normalizer (Oré 1607, Carrera 1644 / Altieri 1939, Middendorf 1892, Brüning), Puquina-Mochica parallel alignment bridge, and persistent KV-Caching grammar engine for Mochica / Muchik (ISO 639-3: omc, Glottocode: moch1259).",
+  "creators": [
+    {
+      "name": "Disentangle Lab"
+    }
+  ],
+  "keywords": [
+    "Mochica",
+    "Muchik",
+    "Yunga",
+    "Puquina",
+    "Andean languages",
+    "CLDF",
+    "Leipzig Glossing Rules",
+    "Interlinear Glossed Text",
+    "Historical Linguistics",
+    "Low-Resource NLP"
+  ],
+  "license": "cc-by-sa-4.0"
+}

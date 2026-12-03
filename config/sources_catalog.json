@@ -1,0 +1,114 @@
+{
+  "language": {
+    "name": "Mochica",
+    "alternate_names": ["Muchik", "Yunga", "Yunca", "Chimu"],
+    "glottocode": "moch1259",
+    "iso639_3": "omc",
+    "latitude": -8.01667,
+    "longitude": -79.0,
+    "glottolog_url": "https://glottolog.org/resource/languoid/id/moch1259"
+  },
+  "sources": [
+    {
+      "id": "ore1607",
+      "author": "Luis Jerónimo de Oré",
+      "year": 1607,
+      "title": "Rituale seu Manuale Peruanum",
+      "type": "parallel_catechism",
+      "languages_included": ["mochica", "puquina", "quechua", "aimara", "spanish", "latin"],
+      "orthography_system": "ore_1607",
+      "urls": [
+        "https://archive.org/details/bub_gb_wzdqVUKOFEgC",
+        "https://books.google.com/books?id=wzdqVUKOFEgC"
+      ],
+      "local_file": "../puquina-nlp-legacy/data/raw/pdfs/4000003618-Parte1..3.pdf",
+      "status": "available_via_puquina_repo"
+    },
+    {
+      "id": "eloranta2020",
+      "author": "Rita Silvia Eloranta-Barrera",
+      "year": 2020,
+      "title": "Mochica: Grammatical topics and external relations",
+      "type": "modern_reference_grammar_phd",
+      "publisher": "LOT Publications (Vol. 563) / Universiteit Leiden",
+      "urls": [
+        "https://www.lotpublications.nl/Documents/563_fulltext.pdf",
+        "https://hdl.handle.net/1887/87645"
+      ],
+      "local_file": "data/raw/pdfs/Eloranta_2020_Mochica_Grammatical_Topics_LOT563.pdf",
+      "pages": 535,
+      "status": "downloaded_and_extracted"
+    },
+    {
+      "id": "huamanchumo2024",
+      "author": "Ofelia Huamanchumo de la Cuba",
+      "year": 2024,
+      "title": "La lengua mochica, según la Gramática de E. W. Middendorf (1892)",
+      "type": "modern_phonology_historiography",
+      "publisher": "Allpanchis, año LI, núm. 94, pp. 147-178 (DOI: 10.36901/allpanchis.v51i94.1502)",
+      "urls": [
+        "https://revistas.ucsp.edu.pe/index.php/Allpanchis/article/view/1502"
+      ],
+      "local_file": "data/raw/pdfs/Huamanchumo_2024_Allpanchis_Middendorf_Mochica.pdf",
+      "pages": 32,
+      "status": "downloaded_and_extracted"
+    },
+    {
+      "id": "andrade1999_cerron1995",
+      "author": "Luis Andrade Ciudad (reseña de Rodolfo Cerrón-Palomino 1995)",
+      "year": 1999,
+      "title": "La lengua de Naimlap. Reconstrucción y obsolescencia del mochica (Lexis XXIII.1)",
+      "type": "phonology_review",
+      "local_file": "data/raw/pdfs/Rodolfo_Cerron_Palomino_La_lengua_de_Nai.pdf",
+      "pages": 8,
+      "status": "downloaded_and_extracted"
+    },
+    {
+      "id": "indiana2016",
+      "author": "Indiana 33.1 (IAI Berlin)",
+      "year": 2016,
+      "title": "Multilingualism on the North Coast of Peru: An Archaeological and Linguistic Perspective",
+      "type": "sociolinguistic_context",
+      "local_file": "data/raw/pdfs/Multilinguismo_en_la_costa_norte_del_Per.pdf",
+      "pages": 16,
+      "status": "downloaded_and_extracted"
+    },
+    {
+      "id": "quilter2010",
+      "author": "Jeffrey Quilter, Marc Zender, Karen Spalding et al.",
+      "year": 2010,
+      "title": "Traces of a Lost Language and Number System Discovered on the North Coast of Peru",
+      "type": "comparative_north_coast",
+      "local_file": "data/raw/pdfs/RESEARCH_ARTICLES_Traces_of_a_Lost_Langu.pdf",
+      "pages": 13,
+      "status": "downloaded_and_extracted"
+    },
+    {
+      "id": "carrera1644",
+      "author": "Fernando de la Carrera",
+      "year": 1644,
+      "title": "Arte de la lengua yunga de los valles del Obispado de Truxillo",
+      "type": "grammar_lexicon_catechism",
+      "orthography_system": "carrera_1644",
+      "notes": "Preferir junto con la edición crítica de Radamés Altieri (1939) para mejor calidad de OCR.",
+      "urls": [
+        "https://books.google.com/books?id=3q02AQAAIAAJ"
+      ],
+      "local_file": "data/raw/pdfs/carrera_1644_arte_yunga.pdf",
+      "status": "pending_download"
+    },
+    {
+      "id": "middendorf1892",
+      "author": "Ernst Wilhelm Middendorf",
+      "year": 1892,
+      "title": "Das Muchik oder die Chimu-Sprache",
+      "type": "grammar_lexicon_dialogues",
+      "orthography_system": "middendorf_1892",
+      "urls": [
+        "https://catalog.hathitrust.org/Record/100653378"
+      ],
+      "local_file": "data/raw/pdfs/middendorf_1892_muchik.pdf",
+      "status": "pending_download"
+    }
+  ]
+}

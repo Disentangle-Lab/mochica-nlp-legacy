@@ -1,0 +1,56 @@
+{
+  "schema_version": "0.2.0",
+  "description": "Reglas de normalización ortográfica histórica a representación fonémica/IPA unificada para el mochica (omc / moch1259), basadas en Cerrón-Palomino (1995), Torero (1997, 2002), Salas (2002), Hovdhaugen (2004), Eloranta-Barrera (2020) y Huamanchumo de la Cuba (2024). Las reglas se aplican en orden estricto (grafías compuestas primero) sin alterar nunca raw_form.",
+  "systems": {
+    "carrera_1644": {
+      "label": "Fernando de la Carrera (1644) / Altieri (1939) / Oré (1607)",
+      "notes": "Ortografía colonial española del s. XVII con ligadura æ/œ para la sexta vocal (/ɨ/ según Salas/Hovdhaugen/Eloranta; /ø/ según Cerrón-Palomino) y fricativa bilabial prototípica <f> (/ɸ/).",
+      "rules": [
+        { "pattern": "qu(?=[ei])", "replace": "k", "note": "Oclusiva velar ante vocal anterior" },
+        { "pattern": "gu(?=[ei])", "replace": "g", "note": "Oclusiva velar sonora ante vocal anterior" },
+        { "pattern": "cy", "replace": "tʃ", "note": "Africada palatalizada colonial (Carrera)" },
+        { "pattern": "ch", "replace": "tʃ", "note": "Africada postalveolar" },
+        { "pattern": "tz|ts", "replace": "ts", "note": "Africada alveolar" },
+        { "pattern": "ll", "replace": "ʎ", "note": "Lateral palatal" },
+        { "pattern": "rr", "replace": "r", "note": "Vibrante múltiple diagnóstica del mochica (Cerrón-Palomino 1995:118)" },
+        { "pattern": "ñg|ng", "replace": "ŋ", "note": "Nasal velar" },
+        { "pattern": "ñ", "replace": "ɲ", "note": "Nasal palatal" },
+        { "pattern": "æ|œ|ae|oe", "replace": "ɨ", "note": "Sexta vocal mochica (reconstrucción unificada /ɨ/)" },
+        { "pattern": "c(?=[ei])", "replace": "s", "note": "Sibilante colonial ante e/i" },
+        { "pattern": "ss|ç|z", "replace": "s", "note": "Sibilante dental/alveolar colonial" },
+        { "pattern": "x", "replace": "ʃ", "note": "Fricativa postalveolar colonial" },
+        { "pattern": "c", "replace": "k", "note": "Oclusiva velar" },
+        { "pattern": "f", "replace": "ɸ", "note": "Fricativa bilabial prototípica del mochica (Cerrón-Palomino 1995:97)" },
+        { "pattern": "v", "replace": "w", "note": "Aproximante labiovelar (revisar contexto vocal/consonante)" },
+        { "pattern": "y", "replace": "j", "note": "Aproximante palatal" }
+      ]
+    },
+    "middendorf_1892": {
+      "label": "Ernst W. Middendorf (1892)",
+      "notes": "Convención alemana del s. XIX (Eten). Usa los 'diptongos impuros' <ů> y <ä> para la sexta vocal (Eloranta 2020:106; Stark 1968) y documenta lenición tardía de <f> -> <w> (ej. ef -> äw, ñofan -> ñowan; Huamanchumo 2024:163).",
+      "rules": [
+        { "pattern": "tsch", "replace": "tʃ", "note": "Africada postalveolar" },
+        { "pattern": "sch", "replace": "ʃ", "note": "Fricativa postalveolar (equivalente a <x> de Carrera)" },
+        { "pattern": "ñg|ng", "replace": "ŋ", "note": "Nasal velar" },
+        { "pattern": "ñ", "replace": "ɲ", "note": "Nasal palatal" },
+        { "pattern": "ch", "replace": "x", "note": "Fricativa velar alemana [x] (Huamanchumo 2024:163)" },
+        { "pattern": "ů|û|ä|ö|ü", "replace": "ɨ", "note": "Sexta vocal / diptongos impuros de Middendorf" },
+        { "pattern": "f", "replace": "ɸ", "note": "Fricativa bilabial conservada" },
+        { "pattern": "j", "replace": "j", "note": "Aproximante palatal alemana" },
+        { "pattern": "k", "replace": "k", "note": "Oclusiva velar" }
+      ]
+    },
+    "bruning_20c": {
+      "label": "Hans Heinrich Brüning (1905–1924)",
+      "notes": "Transcripción fonética tardía de Eten; usa <ů> para la sexta vocal (Eloranta 2020:107).",
+      "rules": [
+        { "pattern": "tsch", "replace": "tʃ", "note": "Africada postalveolar" },
+        { "pattern": "sch", "replace": "ʃ", "note": "Fricativa postalveolar" },
+        { "pattern": "ng", "replace": "ŋ", "note": "Nasal velar" },
+        { "pattern": "ñ", "replace": "ɲ", "note": "Nasal palatal" },
+        { "pattern": "ů|û|ä|ö|ü|ə", "replace": "ɨ", "note": "Sexta vocal en manuscritos de Brüning" },
+        { "pattern": "f", "replace": "ɸ", "note": "Fricativa bilabial" }
+      ]
+    }
+  }
+}

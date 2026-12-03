@@ -1,0 +1,10 @@
+{
+  "prefix_sha256": "643d6408b7b2794f578e5514523906be1b477db678f85e8d979501b88a50357a",
+  "deterministic_repeat_match": true,
+  "estimated_tokens": 12200,
+  "igt_record_count": 135,
+  "lexicon_entries": 403,
+  "sample_anthropic_cache_control": {
+    "type": "ephemeral"
+  }
+}

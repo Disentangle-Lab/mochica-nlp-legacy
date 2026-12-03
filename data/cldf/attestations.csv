@@ -1,0 +1,475 @@
+Attestation_ID,Lexeme_ID,Source_ID,Orthography_System,Raw_Form,IPA_Form,Gloss_ES,Folio_Page,Phonetic_Score,Gloss_Score
+CAR1644-LEX-001,OMC-LEX-0001,carrera1644,carrera_1644,eng,eŋ,madre,p. 176,1.0,1.0
+MID1892-LEX-001,OMC-LEX-0001,middendorf1892,middendorf_1892,eñg,eŋ,madre,p. 62,1.0,1.0
+CAR1644-LEX-002,OMC-LEX-0002,carrera1644,carrera_1644,xllang,ʃʎaŋ,sol,p. 180,1.0,1.0
+MID1892-LEX-002,OMC-LEX-0002,middendorf1892,middendorf_1892,schlang,ʃlaŋ,sol,p. 65,0.75,1.0
+CAR1644-LEX-003,OMC-LEX-0003,carrera1644,carrera_1644,læc,lɨk,agua,p. 172,1.0,1.0
+MID1892-LEX-003,OMC-LEX-0003,middendorf1892,middendorf_1892,lök,lɨk,agua,p. 59,1.0,1.0
+CAR1644-LEX-004,OMC-LEX-0004,carrera1644,carrera_1644,ef,eɸ,padre,p. 175,1.0,1.0
+MID1892-LEX-004,OMC-LEX-0004,middendorf1892,middendorf_1892,ef,eɸ,padre,p. 61,1.0,1.0
+ELO2020-LEX-0001,OMC-LEX-0005,eloranta2020,carrera_1644,(V)ssVc,(w)swk,event nominalizer,Eloranta 2020: pdf p.40,1.0,1.0
+ELO2020-LEX-0002,OMC-LEX-0006,eloranta2020,carrera_1644,yñicuc,jɲikuk,marriageable woman,Eloranta 2020: pdf p.52,1.0,1.0
+ELO2020-LEX-0003,OMC-LEX-0007,eloranta2020,carrera_1644,sallqa,saʎqa,highlands,Eloranta 2020: pdf p.59,1.0,1.0
+ELO2020-LEX-0004,OMC-LEX-0008,eloranta2020,carrera_1644,pol ae g,pol ɨ g,heart,Eloranta 2020: pdf p.72,1.0,1.0
+ELO2020-LEX-0005,OMC-LEX-0009,eloranta2020,carrera_1644,ixll ee se,iʃʎ ee se,sin,Eloranta 2020: pdf p.72,1.0,1.0
+ELO2020-LEX-0006,OMC-LEX-0010,eloranta2020,carrera_1644,lil e m,lil e m,may be,Eloranta 2020: pdf p.72,1.0,1.0
+ELO2020-LEX-0007,OMC-LEX-0011,eloranta2020,carrera_1644,l apeec,l apeek,on top,Eloranta 2020: pdf p.72,1.0,1.0
+ELO2020-LEX-0008,OMC-LEX-0010,eloranta2020,carrera_1644,li l em,li l em,may be,Eloranta 2020: pdf p.72,0.7143,1.0
+ELO2020-LEX-0009,OMC-LEX-0012,eloranta2020,carrera_1644,o l,o l,name,Eloranta 2020: pdf p.72,1.0,1.0
+ELO2020-LEX-0010,OMC-LEX-0013,eloranta2020,carrera_1644,li c iadg,li k iadg,heaven,Eloranta 2020: pdf p.72,1.0,1.0
+ELO2020-LEX-0011,OMC-LEX-0014,eloranta2020,carrera_1644,amu z,amu s,do not,Eloranta 2020: pdf p.72,1.0,1.0
+ELO2020-LEX-0012,OMC-LEX-0015,eloranta2020,carrera_1644,mae si,mɨ si,our,Eloranta 2020: pdf p.72,1.0,1.0
+ELO2020-LEX-0013,OMC-LEX-0016,eloranta2020,carrera_1644,i d eng,i d eŋ,day,Eloranta 2020: pdf p.72,1.0,1.0
+ELO2020-LEX-0014,OMC-LEX-0017,eloranta2020,carrera_1644,mu d um,mu d um,today,Eloranta 2020: pdf p.72,1.0,1.0
+ELO2020-LEX-0015,OMC-LEX-0018,eloranta2020,carrera_1644,tz aedg,ts ɨdg,your,Eloranta 2020: pdf p.72,1.0,1.0
+ELO2020-LEX-0016,OMC-LEX-0019,eloranta2020,carrera_1644,col,kol,animal,Eloranta 2020: pdf p.78,1.0,1.0
+ELO2020-LEX-0017,OMC-LEX-0020,eloranta2020,carrera_1644,ol,ol,fire,Eloranta 2020: pdf p.78,1.0,1.0
+ELO2020-LEX-0018,OMC-LEX-0021,eloranta2020,carrera_1644,kallapäk,kaʎapäk,smiling,Eloranta 2020: pdf p.96,1.0,1.0
+ELO2020-LEX-0019,OMC-LEX-0022,eloranta2020,carrera_1644,aiapæc,aiapɨk,the creator,Eloranta 2020: pdf p.97,1.0,1.0
+ELO2020-LEX-0020,OMC-LEX-0023,eloranta2020,carrera_1644,chizær,tʃisɨr,grace,Eloranta 2020: pdf p.97,1.0,1.0
+ELO2020-LEX-0021,OMC-LEX-0024,eloranta2020,carrera_1644,cianchipoec,siantʃipɨk,human being,Eloranta 2020: pdf p.97,1.0,1.0
+ELO2020-LEX-0022,OMC-LEX-0025,eloranta2020,carrera_1644,çiamo chipæc,siamo tʃipɨk,person,Eloranta 2020: pdf p.98,1.0,1.0
+ELO2020-LEX-0023,OMC-LEX-0026,eloranta2020,carrera_1644,tzh æcæm 51,tsh ɨkɨm 51,to run,Eloranta 2020: pdf p.101,1.0,1.0
+ELO2020-LEX-0024,OMC-LEX-0027,eloranta2020,carrera_1644,*la,*la,water,Eloranta 2020: pdf p.108,1.0,1.0
+ELO2020-LEX-0025,OMC-LEX-0028,eloranta2020,carrera_1644,ñampal,ɲampal,osprey,Eloranta 2020: pdf p.109,1.0,1.0
+ELO2020-LEX-0026,OMC-LEX-0029,eloranta2020,carrera_1644,nyam,njam,smoke,Eloranta 2020: pdf p.110,1.0,1.0
+ELO2020-LEX-0027,OMC-LEX-0030,eloranta2020,carrera_1644,pá͡iy̆äk,pá͡ij̆äk,clay jug,Eloranta 2020: pdf p.110,1.0,1.0
+ELO2020-LEX-0028,OMC-LEX-0031,eloranta2020,carrera_1644,ñam,ɲam,smoke,Eloranta 2020: pdf p.112,1.0,1.0
+ELO2020-LEX-0029,OMC-LEX-0032,eloranta2020,carrera_1644,p(e),p(e),place,Eloranta 2020: pdf p.112,1.0,1.0
+ELO2020-LEX-0030,OMC-LEX-0033,eloranta2020,carrera_1644,allaec,aʎɨk,cacique,Eloranta 2020: pdf p.112,1.0,1.0
+ELO2020-LEX-0031,OMC-LEX-0034,eloranta2020,carrera_1644,Ñampaxllæc,ɲampaʃʎɨk,to Lambayeque,Eloranta 2020: pdf p.113,1.0,1.0
+ELO2020-LEX-0032,OMC-LEX-0035,eloranta2020,carrera_1644,Cɥiclaiæp,kɥiklaiɨp,to Chiclayo,Eloranta 2020: pdf p.113,1.0,1.0
+ELO2020-LEX-0033,OMC-LEX-0036,eloranta2020,carrera_1644,paxllæc,paʃʎɨk,lima bean,Eloranta 2020: pdf p.114,1.0,1.0
+ELO2020-LEX-0034,OMC-LEX-0034,carrera1644,carrera_1644,ñam paxllæc,ɲam paʃʎɨk,Lambayeque,Carrera 1644: 129,0.9,0.5
+ELO2020-LEX-0035,OMC-LEX-0036,eloranta2020,carrera_1644,*paxllær,*paʃʎɨr,lima bean,Eloranta 2020: pdf p.114,0.7143,1.0
+ELO2020-LEX-0036,OMC-LEX-0037,eloranta2020,carrera_1644,ñaim,ɲaim,bird,Eloranta 2020: pdf p.116,1.0,1.0
+ELO2020-LEX-0037,OMC-LEX-0038,middendorf1892,middendorf_1892,rak,rak,puma,Middendorf 1892: 60,1.0,1.0
+ELO2020-LEX-0038,OMC-LEX-0039,middendorf1892,middendorf_1892,rāk,rāk,excrement,Middendorf 1892: 62,1.0,1.0
+ELO2020-LEX-0039,OMC-LEX-0040,carrera1644,carrera_1644,yanà,janà,servant,Carrera 1644: 144,1.0,1.0
+ELO2020-LEX-0040,OMC-LEX-0041,eloranta2020,carrera_1644,iactum 75,iaktum 75,coarse,Eloranta 2020: pdf p.126,1.0,1.0
+ELO2020-LEX-0041,OMC-LEX-0042,carrera1644,carrera_1644,iam 76,iam 76,desire,Carrera 1644: 157,1.0,1.0
+ELO2020-LEX-0042,OMC-LEX-0043,carrera1644,carrera_1644,pei,pei,grass,Carrera 1644: 22,1.0,1.0
+ELO2020-LEX-0043,OMC-LEX-0044,carrera1644,carrera_1644,uiz,uis,cultivation field,Carrera 1644: 104,1.0,1.0
+ELO2020-LEX-0044,OMC-LEX-0045,carrera1644,carrera_1644,eiñ,eiɲ,who,Carrera 1644: 21,1.0,1.0
+ELO2020-LEX-0045,OMC-LEX-0046,carrera1644,carrera_1644,eiz,eis,child,Carrera 1644: 144,1.0,1.0
+ELO2020-LEX-0046,OMC-LEX-0047,middendorf1892,middendorf_1892,uiñ,uiɲ,gourd container,Middendorf 1892: 61,1.0,1.0
+ELO2020-LEX-0047,OMC-LEX-0048,middendorf1892,middendorf_1892,uis,uis,totora reef,Middendorf 1892: 61,1.0,1.0
+ELO2020-LEX-0048,OMC-LEX-0049,eloranta2020,carrera_1644,ůiz,ůis,cloud,Eloranta 2020: pdf p.127,1.0,1.0
+ELO2020-LEX-0049,OMC-LEX-0050,carrera1644,carrera_1644,aie,aie,this way,Carrera 1644: 124,1.0,1.0
+ELO2020-LEX-0050,OMC-LEX-0051,carrera1644,carrera_1644,aio,aio,3SG,Carrera 1644: 19,1.0,1.0
+ELO2020-LEX-0051,OMC-LEX-0052,eloranta2020,carrera_1644,aiung,aiuŋ,3SG.OBL,Eloranta 2020: pdf p.127,1.0,1.0
+ELO2020-LEX-0052,OMC-LEX-0053,carrera1644,carrera_1644,aiin,aiin,there,Carrera 1644: 125,1.0,1.0
+ELO2020-LEX-0053,OMC-LEX-0035,carrera1644,carrera_1644,Chiclaiæp,tʃiklaiɨp,Chiclayo,Carrera 1644: 129,0.7778,0.5
+ELO2020-LEX-0054,OMC-LEX-0054,eloranta2020,carrera_1644,ajiçæc,ajisɨk,workmanship,Eloranta 2020: pdf p.127,1.0,1.0
+ELO2020-LEX-0055,OMC-LEX-0055,eloranta2020,carrera_1644,ñaiñ,ɲaiɲ,hen,Eloranta 2020: pdf p.128,1.0,1.0
+ELO2020-LEX-0056,OMC-LEX-0056,eloranta2020,carrera_1644,ûp,ûp,salt,Eloranta 2020: pdf p.132,1.0,1.0
+ELO2020-LEX-0057,OMC-LEX-0057,eloranta2020,carrera_1644,äp,äp,chili pepper,Eloranta 2020: pdf p.132,1.0,1.0
+ELO2020-LEX-0058,OMC-LEX-0058,eloranta2020,carrera_1644,up,up,salt,Eloranta 2020: pdf p.132,1.0,1.0
+ELO2020-LEX-0059,OMC-LEX-0059,middendorf1892,middendorf_1892,äp,ɨp,chili pepper,Middendorf 1892: 61,1.0,1.0
+ELO2020-LEX-0060,OMC-LEX-0060,eloranta2020,carrera_1644,æ̂́p,ɨ̂́p,chili pepper,Eloranta 2020: pdf p.132,1.0,1.0
+ELO2020-LEX-0061,OMC-LEX-0061,eloranta2020,carrera_1644,u̥ŭ́p,u̥ŭ́p,salt,Eloranta 2020: pdf p.132,1.0,1.0
+ELO2020-LEX-0062,OMC-LEX-0062,carrera1644,carrera_1644,pæp,pɨp,thread,Carrera 1644: 172,1.0,1.0
+ELO2020-LEX-0063,OMC-LEX-0063,eloranta2020,carrera_1644,pup,pup,wood,Eloranta 2020: pdf p.133,1.0,1.0
+ELO2020-LEX-0064,OMC-LEX-0064,eloranta2020,carrera_1644,mo,mo,this,Eloranta 2020: pdf p.136,1.0,1.0
+ELO2020-LEX-0065,OMC-LEX-0065,eloranta2020,carrera_1644,mung(ô),muŋ(ô),this. GEN,Eloranta 2020: pdf p.136,1.0,1.0
+ELO2020-LEX-0066,OMC-LEX-0066,eloranta2020,carrera_1644,tzhang,tshaŋ,2SG,Eloranta 2020: pdf p.136,1.0,1.0
+ELO2020-LEX-0067,OMC-LEX-0067,eloranta2020,carrera_1644,tzhæng(ô),tshɨŋ(ô),yours,Eloranta 2020: pdf p.136,1.0,1.0
+ELO2020-LEX-0068,OMC-LEX-0068,eloranta2020,carrera_1644,ech,etʃ,what,Eloranta 2020: pdf p.136,1.0,1.0
+ELO2020-LEX-0069,OMC-LEX-0069,eloranta2020,carrera_1644,ich(ô),itʃ(ô),of what,Eloranta 2020: pdf p.136,1.0,1.0
+ELO2020-LEX-0070,OMC-LEX-0045,eloranta2020,carrera_1644,eiñ,eiɲ,who,Eloranta 2020: pdf p.136,1.0,1.0
+ELO2020-LEX-0071,OMC-LEX-0070,eloranta2020,carrera_1644,iñ(o),iɲ(o),whose,Eloranta 2020: pdf p.136,1.0,1.0
+ELO2020-LEX-0072,OMC-LEX-0071,eloranta2020,carrera_1644,ssol,sol,forehead,Eloranta 2020: pdf p.137,1.0,1.0
+ELO2020-LEX-0073,OMC-LEX-0072,eloranta2020,carrera_1644,ssulæc,sulɨk,on the forehead,Eloranta 2020: pdf p.137,1.0,1.0
+ELO2020-LEX-0074,OMC-LEX-0073,eloranta2020,carrera_1644,loc,lok,foot,Eloranta 2020: pdf p.137,1.0,1.0
+ELO2020-LEX-0075,OMC-LEX-0074,eloranta2020,carrera_1644,lucæc,lukɨk,on the foot,Eloranta 2020: pdf p.137,1.0,1.0
+ELO2020-LEX-0076,OMC-LEX-0075,eloranta2020,carrera_1644,fon,ɸon,nose,Eloranta 2020: pdf p.137,1.0,1.0
+ELO2020-LEX-0077,OMC-LEX-0076,eloranta2020,carrera_1644,funæc,ɸunɨk,on the nose,Eloranta 2020: pdf p.137,1.0,1.0
+ELO2020-LEX-0078,OMC-LEX-0077,eloranta2020,carrera_1644,focaltæc,ɸokaltɨk,shoulder,Eloranta 2020: pdf p.155,1.0,1.0
+ELO2020-LEX-0079,OMC-LEX-0078,eloranta2020,carrera_1644,facatæc,ɸakatɨk,groin,Eloranta 2020: pdf p.155,1.0,1.0
+ELO2020-LEX-0080,OMC-LEX-0079,carrera1644,carrera_1644,altærr,altɨr,throat,"Carrera
+1644: 178",1.0,1.0
+ELO2020-LEX-0081,OMC-LEX-0080,carrera1644,carrera_1644,xemetæc,ʃemetɨk,armpit,Carrera 1644: 178,1.0,1.0
+ELO2020-LEX-0082,OMC-LEX-0081,carrera1644,carrera_1644,xllontærr,ʃʎontɨr,stomach,Carrera 1644: 180,1.0,1.0
+ELO2020-LEX-0083,OMC-LEX-0082,carrera1644,carrera_1644,caxlltæc,kaʃʎtɨk,bladder,Carrera 1644: 180,1.0,1.0
+ELO2020-LEX-0084,OMC-LEX-0083,eloranta2020,carrera_1644,moiñ,moiɲ,1SG,Eloranta 2020: pdf p.156,1.0,1.0
+ELO2020-LEX-0085,OMC-LEX-0084,carrera1644,carrera_1644,mæ 87 iñ(ô),mɨ 87 iɲ(ô),mine,Carrera 1644: 16,1.0,1.0
+ELO2020-LEX-0086,OMC-LEX-0067,carrera1644,carrera_1644,tzhæng(ô),tshɨŋ(ô),yours,Carrera 1644: 17,1.0,1.0
+ELO2020-LEX-0087,OMC-LEX-0051,eloranta2020,carrera_1644,çio,sio,3SG,Eloranta 2020: pdf p.156,0.6667,1.0
+ELO2020-LEX-0088,OMC-LEX-0085,carrera1644,carrera_1644,çiung(ô),siuŋ(ô),his,Carrera 1644: 18,1.0,1.0
+ELO2020-LEX-0089,OMC-LEX-0086,carrera1644,carrera_1644,mung(ô),muŋ(ô),of this,Carrera 1644: 18,1.0,1.0
+ELO2020-LEX-0090,OMC-LEX-0087,eloranta2020,carrera_1644,aio,aio,that,Eloranta 2020: pdf p.156,1.0,1.0
+ELO2020-LEX-0091,OMC-LEX-0088,carrera1644,carrera_1644,aiung(ô),aiuŋ(ô),of that,Carrera 1644: 19,1.0,1.0
+ELO2020-LEX-0092,OMC-LEX-0070,carrera1644,carrera_1644,iñ(o),iɲ(o),whose,Carrera 1644: 21,1.0,1.0
+ELO2020-LEX-0093,OMC-LEX-0089,carrera1644,carrera_1644,ich(ô),itʃ(ô),whose,Carrera 1644: 21-22,1.0,1.0
+ELO2020-LEX-0094,OMC-LEX-0090,eloranta2020,carrera_1644,locɥ,lokɥ,eye,Eloranta 2020: pdf p.157,1.0,1.0
+ELO2020-LEX-0095,OMC-LEX-0091,eloranta2020,carrera_1644,lucɥæc,lukɥɨk,in the eyes,Eloranta 2020: pdf p.157,1.0,1.0
+ELO2020-LEX-0096,OMC-LEX-0092,carrera1644,carrera_1644,chi-d(o),tʃi-d(o),been,Carrera 1644: 32,1.0,1.0
+ELO2020-LEX-0097,OMC-LEX-0093,carrera1644,carrera_1644,funo-d(o),ɸuno-d(o),eaten,"Carrera 1644: 70, 119",1.0,1.0
+ELO2020-LEX-0098,OMC-LEX-0094,eloranta2020,carrera_1644,man-a d(o),man-a d(o),eaten,Eloranta 2020: pdf p.158,1.0,1.0
+ELO2020-LEX-0099,OMC-LEX-0095,carrera1644,carrera_1644,al-a d(o),al-a d(o),descended,Carrera 1644: 219,1.0,1.0
+ELO2020-LEX-0100,OMC-LEX-0096,carrera1644,carrera_1644,t-e d(o),t-e d(o),come,"Carrera 1644: 32, 118",1.0,1.0
+ELO2020-LEX-0101,OMC-LEX-0097,carrera1644,carrera_1644,ton-o d(o),ton-o d(o),killed,Carrera 1644: 167,1.0,1.0
+ELO2020-LEX-0102,OMC-LEX-0098,carrera1644,carrera_1644,pui-u d(o),pui-u d(o),ascended,Carrera 1644: 214,1.0,1.0
+ELO2020-LEX-0103,OMC-LEX-0099,carrera1644,carrera_1644,ai-æ d(o),ai-ɨ d(o),done,Carrera 1644: 148,1.0,1.0
+ELO2020-LEX-0104,OMC-LEX-0100,carrera1644,carrera_1644,fañ-æ d(o),ɸaɲ-ɨ d(o),lied,Carrera 1644: 149,1.0,1.0
+ELO2020-LEX-0105,OMC-LEX-0101,carrera1644,carrera_1644,ñieñ-æ d(o),ɲieɲ-ɨ d(o),played,Carrera 1644: 151,1.0,1.0
+ELO2020-LEX-0106,OMC-LEX-0102,carrera1644,carrera_1644,xemæc-æ d(o),ʃemɨk-ɨ d(o),taken (away),Carrera 1644: 155,1.0,1.0
+ELO2020-LEX-0107,OMC-LEX-0103,eloranta2020,carrera_1644,eng-æ d(o),eŋ-ɨ d(o),said,Eloranta 2020: pdf p.158,1.0,1.0
+ELO2020-LEX-0108,OMC-LEX-0104,eloranta2020,carrera_1644,quesseç-æ d(o),keses-ɨ d(o),nailed,Eloranta 2020: pdf p.158,1.0,1.0
+ELO2020-LEX-0109,OMC-LEX-0105,carrera1644,carrera_1644,chi-pæc,tʃi-pɨk,the one who is,Carrera 1644: 36,1.0,1.0
+ELO2020-LEX-0110,OMC-LEX-0106,carrera1644,carrera_1644,funo-pæc,ɸuno-pɨk,the one who eats,Carrera 1644: 141,1.0,1.0
+ELO2020-LEX-0111,OMC-LEX-0107,carrera1644,carrera_1644,fam-a pæc,ɸam-a pɨk,the one who cries,Carrera 1644: 141,1.0,1.0
+ELO2020-LEX-0112,OMC-LEX-0107,carrera1644,carrera_1644,mit-a pæc,mit-a pɨk,the one who brings,Carrera 1644: 53,0.6667,0.6
+ELO2020-LEX-0113,OMC-LEX-0107,carrera1644,carrera_1644,fil-a pæc,ɸil-a pɨk,the one who sits,Carrera 1644: 141,0.7778,0.6
+ELO2020-LEX-0114,OMC-LEX-0022,carrera1644,carrera_1644,ai-a pæc,ai-a pɨk,the creator,Carrera 1644: 143,0.75,1.0
+ELO2020-LEX-0115,OMC-LEX-0108,carrera1644,carrera_1644,cɥum-a pæc,kɥum-a pɨk,the drunk,Carrera 1644: 111,1.0,1.0
+ELO2020-LEX-0116,OMC-LEX-0109,carrera1644,carrera_1644,tun-a pæc,tun-a pɨk,the killer,Carrera 1644: 44,1.0,1.0
+ELO2020-LEX-0117,OMC-LEX-0107,carrera1644,carrera_1644,ac-a pæc,ak-a pɨk,the one who hears,Carrera 1644: 44,0.7778,0.6
+ELO2020-LEX-0118,OMC-LEX-0110,middendorf1892,middendorf_1892,chim-a pæc,xim-a pæc,the dancer,Middendorf 1892: 92,1.0,1.0
+ELO2020-LEX-0119,OMC-LEX-0111,middendorf1892,middendorf_1892,eng-a pæc,eŋ-a pæc,the one who says,Middendorf 1892: 92,1.0,1.0
+ELO2020-LEX-0120,OMC-LEX-0112,middendorf1892,middendorf_1892,kall-a pæc,kall-a pæc,the one who smiles,Middendorf 1892: 92,1.0,1.0
+ELO2020-LEX-0121,OMC-LEX-0113,carrera1644,carrera_1644,chi-çæc,tʃi-sɨk,existence,Carrera 1644: 209,1.0,1.0
+ELO2020-LEX-0122,OMC-LEX-0114,carrera1644,carrera_1644,funo-çæc,ɸuno-sɨk,eating,Carrera 1644: 238,1.0,1.0
+ELO2020-LEX-0123,OMC-LEX-0115,carrera1644,carrera_1644,ac-a ssæc,ak-a sɨk,seeing,Carrera 1644: 241,1.0,1.0
+ELO2020-LEX-0124,OMC-LEX-0116,carrera1644,carrera_1644,man-a ssæc 88,man-a sɨk 88,drinking,Carrera 1644: 251,1.0,1.0
+ELO2020-LEX-0125,OMC-LEX-0117,carrera1644,carrera_1644,met-e ssæc 89,met-e sɨk 89,bringing,Carrera 1644: 25,1.0,1.0
+ELO2020-LEX-0126,OMC-LEX-0118,carrera1644,carrera_1644,fæp-i çæc,ɸɨp-i sɨk,dream,Carrera 1644: 144,1.0,1.0
+ELO2020-LEX-0127,OMC-LEX-0119,carrera1644,carrera_1644,læm-i çæc,lɨm-i sɨk,death,Carrera 1644: 229,1.0,1.0
+ELO2020-LEX-0128,OMC-LEX-0120,carrera1644,carrera_1644,xam-i çæc,ʃam-i sɨk,sign,Carrera 1644: 198,1.0,1.0
+ELO2020-LEX-0129,OMC-LEX-0121,carrera1644,carrera_1644,ap-i çæc 90,ap-i sɨk 90,teaching,Carrera 1644: 206,1.0,1.0
+ELO2020-LEX-0130,OMC-LEX-0122,carrera1644,carrera_1644,ai-j çæc,ai-j sɨk,creation,Carrera 1644: 237,1.0,1.0
+ELO2020-LEX-0131,OMC-LEX-0123,carrera1644,carrera_1644,tæp-æ ssæc,tɨp-ɨ sɨk,flogging,Carrera 1644: 219,1.0,1.0
+ELO2020-LEX-0132,OMC-LEX-0124,carrera1644,carrera_1644,t-æ çæc,t-ɨ sɨk,"coming, arrival",Carrera 1644: 233,1.0,1.0
+ELO2020-LEX-0133,OMC-LEX-0125,carrera1644,carrera_1644,mañapssæc,maɲapsɨk,reciting,Carrera 1644: 206,1.0,1.0
+ELO2020-LEX-0134,OMC-LEX-0126,carrera1644,carrera_1644,nam ssæc,nam sɨk,fall,Carrera 1644: 241,1.0,1.0
+ELO2020-LEX-0135,OMC-LEX-0127,carrera1644,carrera_1644,ælssæc,ɨlsɨk,sickness,Carrera 1644: 216,1.0,1.0
+ELO2020-LEX-0136,OMC-LEX-0128,eloranta2020,carrera_1644,manassæc,manasɨk,drinking,Eloranta 2020: pdf p.160,1.0,1.0
+ELO2020-LEX-0137,OMC-LEX-0129,eloranta2020,carrera_1644,metessæc,metesɨk,bringing,Eloranta 2020: pdf p.160,1.0,1.0
+ELO2020-LEX-0138,OMC-LEX-0130,eloranta2020,carrera_1644,fe,ɸe,to be,Eloranta 2020: pdf p.161,1.0,1.0
+ELO2020-LEX-0139,OMC-LEX-0131,eloranta2020,carrera_1644,ænta,ɨnta,no,Eloranta 2020: pdf p.162,1.0,1.0
+ELO2020-LEX-0140,OMC-LEX-0132,eloranta2020,carrera_1644,filuc,ɸiluk,chair,Eloranta 2020: pdf p.163,1.0,1.0
+ELO2020-LEX-0141,OMC-LEX-0133,eloranta2020,carrera_1644,ñeñuc,ɲeɲuk,toy,Eloranta 2020: pdf p.163,1.0,1.0
+ELO2020-LEX-0142,OMC-LEX-0134,eloranta2020,carrera_1644,cunuc,kunuk,blanket,Eloranta 2020: pdf p.163,1.0,1.0
+ELO2020-LEX-0143,OMC-LEX-0119,eloranta2020,carrera_1644,læmiçæc,lɨmisɨk,death,Eloranta 2020: pdf p.164,0.7778,1.0
+ELO2020-LEX-0144,OMC-LEX-0078,carrera1644,carrera_1644,facatæc,ɸakatɨk,groin,Carrera 1644: 178,1.0,1.0
+ELO2020-LEX-0145,OMC-LEX-0135,carrera1644,carrera_1644,pitær,pitɨr,esophagus,Carrera 1644: 178,1.0,1.0
+ELO2020-LEX-0146,OMC-LEX-0136,eloranta2020,carrera_1644,ssap,sap,mouth,Eloranta 2020: pdf p.168,1.0,1.0
+ELO2020-LEX-0147,OMC-LEX-0137,eloranta2020,carrera_1644,cul,kul,blood,Eloranta 2020: pdf p.168,1.0,1.0
+ELO2020-LEX-0148,OMC-LEX-0138,eloranta2020,carrera_1644,oc,ok,name,Eloranta 2020: pdf p.168,1.0,1.0
+ELO2020-LEX-0149,OMC-LEX-0139,eloranta2020,carrera_1644,ssonæng,sonɨŋ,wife,Eloranta 2020: pdf p.168,1.0,1.0
+ELO2020-LEX-0150,OMC-LEX-0140,eloranta2020,carrera_1644,ñang,ɲaŋ,husband,Eloranta 2020: pdf p.168,1.0,1.0
+ELO2020-LEX-0151,OMC-LEX-0141,eloranta2020,carrera_1644,ñangcu,ɲaŋku,male,Eloranta 2020: pdf p.170,1.0,1.0
+ELO2020-LEX-0152,OMC-LEX-0142,eloranta2020,carrera_1644,ñofæn,ɲoɸɨn,man,Eloranta 2020: pdf p.170,1.0,1.0
+ELO2020-LEX-0153,OMC-LEX-0143,eloranta2020,carrera_1644,mecherræc,metʃerɨk,female,Eloranta 2020: pdf p.170,1.0,1.0
+ELO2020-LEX-0154,OMC-LEX-0144,eloranta2020,carrera_1644,ñofæno col,ɲoɸɨno kol,"male horse, stallion",Eloranta 2020: pdf p.170,1.0,1.0
+ELO2020-LEX-0155,OMC-LEX-0145,eloranta2020,carrera_1644,ñofæn chisi,ɲoɸɨn tʃisi,boy,Eloranta 2020: pdf p.171,1.0,1.0
+ELO2020-LEX-0156,OMC-LEX-0146,eloranta2020,carrera_1644,mecherræc chisi,metʃerɨk tʃisi,girl,Eloranta 2020: pdf p.171,1.0,1.0
+ELO2020-LEX-0157,OMC-LEX-0147,eloranta2020,carrera_1644,eng,eŋ,mother,Eloranta 2020: pdf p.171,1.0,1.0
+ELO2020-LEX-0158,OMC-LEX-0148,eloranta2020,carrera_1644,eng-æn,eŋ-ɨn,mothers,Eloranta 2020: pdf p.171,1.0,1.0
+ELO2020-LEX-0159,OMC-LEX-0149,eloranta2020,carrera_1644,cɥolu,kɥolu,boy or girl,Eloranta 2020: pdf p.171,1.0,1.0
+ELO2020-LEX-0160,OMC-LEX-0150,eloranta2020,carrera_1644,mecherræc,metʃerɨk,woman,Eloranta 2020: pdf p.172,1.0,1.0
+ELO2020-LEX-0161,OMC-LEX-0151,eloranta2020,carrera_1644,mecherrc-ærô,metʃerk-ɨrô,of the woman,Eloranta 2020: pdf p.172,1.0,1.0
+ELO2020-LEX-0162,OMC-LEX-0149,eloranta2020,carrera_1644,cɥolu,kɥolu,"youngster, boy or girl",Eloranta 2020: pdf p.172,1.0,0.75
+ELO2020-LEX-0163,OMC-LEX-0152,eloranta2020,carrera_1644,cɥolungô,kɥoluŋô,of the youngster,Eloranta 2020: pdf p.172,1.0,1.0
+ELO2020-LEX-0164,OMC-LEX-0153,eloranta2020,carrera_1644,engeiô,eŋeiô,of the mother,Eloranta 2020: pdf p.172,1.0,1.0
+ELO2020-LEX-0165,OMC-LEX-0149,carrera1644,carrera_1644,cɥolu,kɥolu,"the youngster, boy or girl",Carrera 1644: 12,1.0,0.6
+ELO2020-LEX-0166,OMC-LEX-0152,eloranta2020,carrera_1644,cɥolungô,kɥoluŋô,of the boy,Eloranta 2020: pdf p.173,1.0,0.5
+ELO2020-LEX-0167,OMC-LEX-0154,eloranta2020,carrera_1644,cɥolung opæn,kɥoluŋ opɨn,"for, to the boy",Eloranta 2020: pdf p.173,1.0,1.0
+ELO2020-LEX-0168,OMC-LEX-0155,eloranta2020,carrera_1644,cɥolu,kɥolu,the boy,Eloranta 2020: pdf p.173,1.0,1.0
+ELO2020-LEX-0169,OMC-LEX-0155,eloranta2020,carrera_1644,cɥolu,kɥolu,boy!,Eloranta 2020: pdf p.173,1.0,0.5
+ELO2020-LEX-0170,OMC-LEX-0156,eloranta2020,carrera_1644,tana,tana,with the boy,Eloranta 2020: pdf p.173,1.0,1.0
+ELO2020-LEX-0171,OMC-LEX-0157,eloranta2020,carrera_1644,pol,pol,heart,Eloranta 2020: pdf p.174,1.0,1.0
+ELO2020-LEX-0172,OMC-LEX-0158,eloranta2020,carrera_1644,efquic,eɸkik,father,Eloranta 2020: pdf p.178,1.0,1.0
+ELO2020-LEX-0173,OMC-LEX-0159,eloranta2020,carrera_1644,ef,eɸ,father,Eloranta 2020: pdf p.178,1.0,1.0
+ELO2020-LEX-0174,OMC-LEX-0160,eloranta2020,carrera_1644,fanû,ɸanû,dog,Eloranta 2020: pdf p.179,1.0,1.0
+ELO2020-LEX-0175,OMC-LEX-0161,eloranta2020,carrera_1644,ixll,iʃʎ,sin,Eloranta 2020: pdf p.180,1.0,1.0
+ELO2020-LEX-0176,OMC-LEX-0037,eloranta2020,carrera_1644,ñaiñ,ɲaiɲ,bird,Eloranta 2020: pdf p.180,0.75,1.0
+ELO2020-LEX-0177,OMC-LEX-0162,eloranta2020,carrera_1644,ñac,ɲak,saliva,Eloranta 2020: pdf p.180,1.0,1.0
+ELO2020-LEX-0178,OMC-LEX-0038,eloranta2020,carrera_1644,rac,rak,puma,Eloranta 2020: pdf p.180,1.0,1.0
+ELO2020-LEX-0179,OMC-LEX-0163,eloranta2020,carrera_1644,far,ɸar,festivity,Eloranta 2020: pdf p.180,1.0,1.0
+ELO2020-LEX-0180,OMC-LEX-0164,eloranta2020,carrera_1644,sser,ser,flatus,Eloranta 2020: pdf p.180,1.0,1.0
+ELO2020-LEX-0181,OMC-LEX-0165,eloranta2020,carrera_1644,ssel,sel,mucus,Eloranta 2020: pdf p.180,1.0,1.0
+ELO2020-LEX-0182,OMC-LEX-0166,eloranta2020,carrera_1644,ñiet,ɲiet,excrement,Eloranta 2020: pdf p.180,1.0,1.0
+ELO2020-LEX-0183,OMC-LEX-0167,eloranta2020,carrera_1644,cɥap,kɥap,roof,Eloranta 2020: pdf p.181,1.0,1.0
+ELO2020-LEX-0184,OMC-LEX-0168,eloranta2020,carrera_1644,tap,tap,nine,Eloranta 2020: pdf p.181,1.0,1.0
+ELO2020-LEX-0185,OMC-LEX-0169,eloranta2020,carrera_1644,çiæcɥ,siɨkɥ,ten,Eloranta 2020: pdf p.182,1.0,1.0
+ELO2020-LEX-0186,OMC-LEX-0170,eloranta2020,carrera_1644,nic,nik,inside,Eloranta 2020: pdf p.186,1.0,1.0
+ELO2020-LEX-0187,OMC-LEX-0171,eloranta2020,carrera_1644,capæc,kapɨk,on top,Eloranta 2020: pdf p.186,1.0,1.0
+ELO2020-LEX-0188,OMC-LEX-0172,eloranta2020,carrera_1644,pæn,pɨn,as,Eloranta 2020: pdf p.186,1.0,1.0
+ELO2020-LEX-0189,OMC-LEX-0173,eloranta2020,carrera_1644,alcalde pæn,alkalde pɨn,on the horse,Eloranta 2020: pdf p.186,1.0,1.0
+ELO2020-LEX-0190,OMC-LEX-0174,eloranta2020,carrera_1644,na,na,through,Eloranta 2020: pdf p.186,1.0,1.0
+ELO2020-LEX-0191,OMC-LEX-0175,eloranta2020,carrera_1644,ssecæn,sekɨn,under,Eloranta 2020: pdf p.187,1.0,1.0
+ELO2020-LEX-0192,OMC-LEX-0176,eloranta2020,carrera_1644,lec,lek,toward,Eloranta 2020: pdf p.187,1.0,1.0
+ELO2020-LEX-0193,OMC-LEX-0177,eloranta2020,carrera_1644,tana,tana,with,Eloranta 2020: pdf p.187,1.0,1.0
+ELO2020-LEX-0194,OMC-LEX-0178,eloranta2020,carrera_1644,Dios tana,dios tana,at,Eloranta 2020: pdf p.187,1.0,1.0
+ELO2020-LEX-0195,OMC-LEX-0179,eloranta2020,carrera_1644,fæiñ,ɸɨiɲ,with,Eloranta 2020: pdf p.187,1.0,1.0
+ELO2020-LEX-0196,OMC-LEX-0180,eloranta2020,carrera_1644,æp fæiñ,ɨp ɸɨiɲ,among,Eloranta 2020: pdf p.187,1.0,1.0
+ELO2020-LEX-0197,OMC-LEX-0181,eloranta2020,carrera_1644,pæn,pɨn,for,Eloranta 2020: pdf p.187,1.0,1.0
+ELO2020-LEX-0198,OMC-LEX-0182,eloranta2020,carrera_1644,tot,tot,with,Eloranta 2020: pdf p.187,1.0,1.0
+ELO2020-LEX-0199,OMC-LEX-0183,eloranta2020,carrera_1644,er,er,with,Eloranta 2020: pdf p.187,1.0,1.0
+ELO2020-LEX-0200,OMC-LEX-0184,eloranta2020,carrera_1644,ich,itʃ,from,Eloranta 2020: pdf p.187,1.0,1.0
+ELO2020-LEX-0201,OMC-LEX-0185,eloranta2020,carrera_1644,enec ich,enek itʃ,with whips,Eloranta 2020: pdf p.187,1.0,1.0
+ELO2020-LEX-0202,OMC-LEX-0186,carrera1644,carrera_1644,ich turquich,itʃ turkitʃ,why?,Carrera 1644: 124,1.0,1.0
+ELO2020-LEX-0203,OMC-LEX-0187,eloranta2020,carrera_1644,totna,totna,towards,Eloranta 2020: pdf p.188,1.0,1.0
+ELO2020-LEX-0204,OMC-LEX-0188,eloranta2020,carrera_1644,Mucup totna,mukup totna,according to,Eloranta 2020: pdf p.188,1.0,1.0
+ELO2020-LEX-0205,OMC-LEX-0189,carrera1644,carrera_1644,pir,pir,without,Carrera 1644: 122,1.0,1.0
+ELO2020-LEX-0206,OMC-LEX-0190,carrera1644,carrera_1644,pir moix,pir moiʃ,without soul,"Carrera 1644:
+122",1.0,1.0
+ELO2020-LEX-0207,OMC-LEX-0191,carrera1644,carrera_1644,çæctotna,sɨktotna,downwards,Carrera 1644: 125,1.0,1.0
+ELO2020-LEX-0208,OMC-LEX-0192,carrera1644,carrera_1644,olecɥtotna,olekɥtotna,upwards,"Carrera 1644:
+125",1.0,1.0
+ELO2020-LEX-0209,OMC-LEX-0193,eloranta2020,carrera_1644,len,len,with,Eloranta 2020: pdf p.191,1.0,1.0
+ELO2020-LEX-0210,OMC-LEX-0194,eloranta2020,carrera_1644,ærc 97,ɨrk 97,flesh,Eloranta 2020: pdf p.192,1.0,1.0
+ELO2020-LEX-0211,OMC-LEX-0189,eloranta2020,carrera_1644,pir,pir,without,Eloranta 2020: pdf p.192,1.0,1.0
+ELO2020-LEX-0212,OMC-LEX-0195,carrera1644,carrera_1644,Baptismo,baptismo,christening,Carrera 1644: 220,1.0,1.0
+ELO2020-LEX-0213,OMC-LEX-0196,carrera1644,carrera_1644,Bulla,buʎa,Bula,Carrera 1644: 251,1.0,1.0
+ELO2020-LEX-0214,OMC-LEX-0172,eloranta2020,carrera_1644,mæn,mɨn,as,Eloranta 2020: pdf p.193,0.6667,1.0
+ELO2020-LEX-0215,OMC-LEX-0197,eloranta2020,carrera_1644,tim,tim,for the purpose of,Eloranta 2020: pdf p.194,1.0,1.0
+ELO2020-LEX-0216,OMC-LEX-0198,eloranta2020,carrera_1644,funæc,ɸunɨk,according to,Eloranta 2020: pdf p.194,1.0,1.0
+ELO2020-LEX-0217,OMC-LEX-0199,eloranta2020,carrera_1644,mæn,mɨn,according to,Eloranta 2020: pdf p.195,1.0,1.0
+ELO2020-LEX-0218,OMC-LEX-0200,eloranta2020,carrera_1644,lec,lek,by,Eloranta 2020: pdf p.196,1.0,1.0
+ELO2020-LEX-0219,OMC-LEX-0201,eloranta2020,carrera_1644,tutæc,tutɨk,in front of,Eloranta 2020: pdf p.196,1.0,1.0
+ELO2020-LEX-0220,OMC-LEX-0202,eloranta2020,carrera_1644,turquich,turkitʃ,behind,Eloranta 2020: pdf p.196,1.0,1.0
+ELO2020-LEX-0221,OMC-LEX-0203,eloranta2020,carrera_1644,lecɥæc,lekɥɨk,on top,Eloranta 2020: pdf p.197,1.0,1.0
+ELO2020-LEX-0222,OMC-LEX-0204,eloranta2020,carrera_1644,lucɥæc,lukɥɨk,among,Eloranta 2020: pdf p.198,1.0,1.0
+ELO2020-LEX-0223,OMC-LEX-0205,eloranta2020,carrera_1644,lequich,lekitʃ,out of,Eloranta 2020: pdf p.200,1.0,1.0
+ELO2020-LEX-0224,OMC-LEX-0206,eloranta2020,carrera_1644,ûtzh,ûtsh,big,Eloranta 2020: pdf p.202,1.0,1.0
+ELO2020-LEX-0225,OMC-LEX-0207,eloranta2020,carrera_1644,piss,pis,bad,Eloranta 2020: pdf p.203,1.0,1.0
+ELO2020-LEX-0226,OMC-LEX-0208,eloranta2020,carrera_1644,lecɥna,lekɥna,more,Eloranta 2020: pdf p.204,1.0,1.0
+ELO2020-LEX-0227,OMC-LEX-0209,eloranta2020,carrera_1644,peñ,peɲ,good,Eloranta 2020: pdf p.205,1.0,1.0
+ELO2020-LEX-0228,OMC-LEX-0210,eloranta2020,carrera_1644,=az,=as,you are,Eloranta 2020: pdf p.205,1.0,1.0
+ELO2020-LEX-0229,OMC-LEX-0211,eloranta2020,carrera_1644,mæich,mɨitʃ,us,Eloranta 2020: pdf p.206,1.0,1.0
+ELO2020-LEX-0230,OMC-LEX-0212,eloranta2020,carrera_1644,ñof,ɲoɸ,us,Eloranta 2020: pdf p.206,1.0,1.0
+ELO2020-LEX-0231,OMC-LEX-0087,eloranta2020,carrera_1644,çio,sio,that,Eloranta 2020: pdf p.209,0.6667,1.0
+ELO2020-LEX-0232,OMC-LEX-0213,eloranta2020,carrera_1644,in,in,where,Eloranta 2020: pdf p.209,1.0,1.0
+ELO2020-LEX-0233,OMC-LEX-0045,eloranta2020,carrera_1644,eiñ,eiɲ,who?,Eloranta 2020: pdf p.209,1.0,1.0
+ELO2020-LEX-0234,OMC-LEX-0068,eloranta2020,carrera_1644,ech,etʃ,what?,Eloranta 2020: pdf p.209,1.0,1.0
+ELO2020-LEX-0235,OMC-LEX-0213,eloranta2020,carrera_1644,in,in,where?,Eloranta 2020: pdf p.209,1.0,1.0
+ELO2020-LEX-0236,OMC-LEX-0214,eloranta2020,carrera_1644,onæc,onɨk,one,Eloranta 2020: pdf p.210,1.0,1.0
+ELO2020-LEX-0237,OMC-LEX-0215,carrera1644,carrera_1644,timo,timo,other,Carrera 1644: 23,1.0,1.0
+ELO2020-LEX-0238,OMC-LEX-0216,eloranta2020,carrera_1644,oncærr(ô),onkɨr(ô),one,Eloranta 2020: pdf p.210,1.0,1.0
+ELO2020-LEX-0239,OMC-LEX-0215,eloranta2020,carrera_1644,tim(o),tim(o),(the) other,Eloranta 2020: pdf p.210,0.6667,0.5
+ELO2020-LEX-0240,OMC-LEX-0217,eloranta2020,carrera_1644,tim nang (ô),tim naŋ (ô),(the) other,Eloranta 2020: pdf p.210,1.0,1.0
+ELO2020-LEX-0241,OMC-LEX-0218,eloranta2020,carrera_1644,tim nang æn,tim naŋ ɨn,the others,Eloranta 2020: pdf p.210,1.0,1.0
+ELO2020-LEX-0242,OMC-LEX-0219,eloranta2020,carrera_1644,izçæc,issɨk,all,Eloranta 2020: pdf p.210,1.0,1.0
+ELO2020-LEX-0243,OMC-LEX-0219,eloranta2020,carrera_1644,izçæcæn,issɨkɨn,all,Eloranta 2020: pdf p.210,0.7143,1.0
+ELO2020-LEX-0244,OMC-LEX-0220,eloranta2020,carrera_1644,çifçif,siɸsiɸ,each one,Eloranta 2020: pdf p.212,1.0,1.0
+ELO2020-LEX-0245,OMC-LEX-0221,carrera1644,carrera_1644,tunituni,tunituni,many,"Carrera 1644: 15; example
+(93",1.0,1.0
+ELO2020-LEX-0246,OMC-LEX-0222,carrera1644,carrera_1644,çif(a),siɸ(a),each one,Carrera 1644: 124; example 94,1.0,1.0
+ELO2020-LEX-0247,OMC-LEX-0223,eloranta2020,carrera_1644,n a,n a,two,Eloranta 2020: pdf p.214,1.0,1.0
+ELO2020-LEX-0248,OMC-LEX-0224,eloranta2020,carrera_1644,p ac,p ak,three,Eloranta 2020: pdf p.214,1.0,1.0
+ELO2020-LEX-0249,OMC-LEX-0225,eloranta2020,carrera_1644,çoc,sok,four,Eloranta 2020: pdf p.214,1.0,1.0
+ELO2020-LEX-0250,OMC-LEX-0226,eloranta2020,carrera_1644,no c,no k,five,Eloranta 2020: pdf p.214,1.0,1.0
+ELO2020-LEX-0251,OMC-LEX-0227,carrera1644,carrera_1644,tzhuted,tshuted,uvula,Carrera 1644: 180,1.0,1.0
+ELO2020-LEX-0252,OMC-LEX-0228,eloranta2020,carrera_1644,tzhut,tshut,small,Eloranta 2020: pdf p.217,1.0,1.0
+ELO2020-LEX-0253,OMC-LEX-0229,eloranta2020,carrera_1644,ed,ed,tongue,Eloranta 2020: pdf p.217,1.0,1.0
+ELO2020-LEX-0254,OMC-LEX-0230,carrera1644,carrera_1644,locɥe catæn,lokɥe katɨn,lacrimal,Carrera 1644: 180,1.0,1.0
+ELO2020-LEX-0255,OMC-LEX-0231,carrera1644,carrera_1644,cul xllang,kul ʃʎaŋ,sunset,Carrera 1644: 187,1.0,1.0
+ELO2020-LEX-0256,OMC-LEX-0232,carrera1644,carrera_1644,lecɥ chipæc,lekɥ tʃipɨk,adult,Carrera 1644: 145,1.0,1.0
+ELO2020-LEX-0257,OMC-LEX-0233,eloranta2020,carrera_1644,pir ñang,pir ɲaŋ,single woman,Eloranta 2020: pdf p.218,1.0,1.0
+ELO2020-LEX-0258,OMC-LEX-0141,carrera1644,carrera_1644,ñangcu,ɲaŋku,male,"Carrera
+1644: 28",1.0,1.0
+ELO2020-LEX-0259,OMC-LEX-0234,carrera1644,carrera_1644,quichcu,kitʃku,pinkie,Carrera 1644: 178,1.0,1.0
+ELO2020-LEX-0260,OMC-LEX-0235,carrera1644,carrera_1644,lecɥcu 102,lekɥku 102,thumb,Carrera 1644: 178,1.0,1.0
+ELO2020-LEX-0261,OMC-LEX-0236,carrera1644,carrera_1644,eizcu 103,eisku 103,abdominal cavity,Carrera 1644: 178,1.0,1.0
+ELO2020-LEX-0262,OMC-LEX-0046,eloranta2020,carrera_1644,eiz,eis,child,Eloranta 2020: pdf p.219,1.0,1.0
+ELO2020-LEX-0263,OMC-LEX-0237,eloranta2020,carrera_1644,chächmäd,tʃätʃmäd,sister,Eloranta 2020: pdf p.220,1.0,1.0
+ELO2020-LEX-0264,OMC-LEX-0238,middendorf1892,middendorf_1892,kässmäd,kɨssmɨd,cousin,Middendorf 1892: 58,1.0,1.0
+ELO2020-LEX-0265,OMC-LEX-0239,eloranta2020,carrera_1644,chicopæc,tʃikopɨk,creator,Eloranta 2020: pdf p.222,1.0,1.0
+ELO2020-LEX-0266,OMC-LEX-0082,eloranta2020,carrera_1644,caxlltæc,kaʃʎtɨk,bladder,Eloranta 2020: pdf p.222,1.0,1.0
+ELO2020-LEX-0267,OMC-LEX-0240,eloranta2020,carrera_1644,manic,manik,drinking vessel,Eloranta 2020: pdf p.222,1.0,1.0
+ELO2020-LEX-0268,OMC-LEX-0241,eloranta2020,carrera_1644,poc poc,pok pok,soothsayer-bird,Eloranta 2020: pdf p.223,1.0,1.0
+ELO2020-LEX-0269,OMC-LEX-0242,carrera1644,carrera_1644,çac çac,sak sak,hair,Carrera 1644: 177,1.0,1.0
+ELO2020-LEX-0270,OMC-LEX-0243,carrera1644,carrera_1644,lam lam,lam lam,liver,Carrera 1644: 180,1.0,1.0
+ELO2020-LEX-0271,OMC-LEX-0244,carrera1644,carrera_1644,puf puf,puɸ puɸ,lung,Carrera 1644: 177,1.0,1.0
+ELO2020-LEX-0272,OMC-LEX-0241,carrera1644,carrera_1644,poc poc,pok pok,soothsayer-bird,Carrera 1644: 144,1.0,1.0
+ELO2020-LEX-0273,OMC-LEX-0245,carrera1644,carrera_1644,rreng rreng,reŋ reŋ,trachea,Carrera 1644: 177,1.0,1.0
+ELO2020-LEX-0274,OMC-LEX-0246,middendorf1892,middendorf_1892,kochkoch,koxkox,seaweed,Middendorf 1892: 61,1.0,1.0
+ELO2020-LEX-0275,OMC-LEX-0247,middendorf1892,middendorf_1892,somsom,somsom,tail,Middendorf 1892: 62,1.0,1.0
+ELO2020-LEX-0276,OMC-LEX-0248,middendorf1892,middendorf_1892,tektek,tektek,wing,Middendorf 1892: 62,1.0,1.0
+ELO2020-LEX-0277,OMC-LEX-0249,eloranta2020,carrera_1644,tunituni,tunituni,a lot,Eloranta 2020: pdf p.223,1.0,1.0
+ELO2020-LEX-0278,OMC-LEX-0250,carrera1644,carrera_1644,irrirr,irir,(very) big,Carrera 1644: 194,1.0,1.0
+ELO2020-LEX-0279,OMC-LEX-0251,carrera1644,carrera_1644,tzhic tzhic,tshik tshik,inmense,Carrera 1644: 194,1.0,1.0
+ELO2020-LEX-0280,OMC-LEX-0252,carrera1644,carrera_1644,eiñ eiñ,eiɲ eiɲ,whoever,Carrera 1644: 144,1.0,1.0
+ELO2020-LEX-0281,OMC-LEX-0253,carrera1644,carrera_1644,ech ech,etʃ etʃ,everything,Carrera 1644: 160,1.0,1.0
+ELO2020-LEX-0282,OMC-LEX-0254,eloranta2020,carrera_1644,nepæt,nepɨt,tree,Eloranta 2020: pdf p.226,1.0,1.0
+ELO2020-LEX-0283,OMC-LEX-0255,eloranta2020,carrera_1644,Heuãg,heuãg,of Eva,Eloranta 2020: pdf p.228,1.0,1.0
+ELO2020-LEX-0284,OMC-LEX-0256,eloranta2020,carrera_1644,eizæn,eisɨn,children,Eloranta 2020: pdf p.228,1.0,1.0
+ELO2020-LEX-0285,OMC-LEX-0257,eloranta2020,carrera_1644,eiz,eis,son,Eloranta 2020: pdf p.228,1.0,1.0
+ELO2020-LEX-0286,OMC-LEX-0258,eloranta2020,carrera_1644,tzhang,tshaŋ,you,Eloranta 2020: pdf p.235,1.0,1.0
+ELO2020-LEX-0287,OMC-LEX-0259,eloranta2020,carrera_1644,tzh=ang,tsh=aŋ,that you are,Eloranta 2020: pdf p.235,1.0,1.0
+ELO2020-LEX-0288,OMC-LEX-0260,eloranta2020,carrera_1644,ç(io),s(io),that,Eloranta 2020: pdf p.235,1.0,1.0
+ELO2020-LEX-0289,OMC-LEX-0261,eloranta2020,carrera_1644,Dios len,dios len,with God,Eloranta 2020: pdf p.236,1.0,1.0
+ELO2020-LEX-0290,OMC-LEX-0262,eloranta2020,carrera_1644,chi,tʃi,to exist,Eloranta 2020: pdf p.238,1.0,1.0
+ELO2020-LEX-0291,OMC-LEX-0263,eloranta2020,carrera_1644,loc,lok,to be,Eloranta 2020: pdf p.238,1.0,1.0
+ELO2020-LEX-0292,OMC-LEX-0264,eloranta2020,carrera_1644,confesar,konɸesar,to confess,Eloranta 2020: pdf p.239,1.0,1.0
+ELO2020-LEX-0293,OMC-LEX-0265,carrera1644,carrera_1644,moiñ e piñ,moiɲ e piɲ,I was,Carrera 1644.31,1.0,1.0
+ELO2020-LEX-0294,OMC-LEX-0266,carrera1644,carrera_1644,chiñ piñ,tʃiɲ piɲ,I was,Carrera 1644: 37,1.0,1.0
+ELO2020-LEX-0295,OMC-LEX-0267,carrera1644,carrera_1644,chi ma=iñ,tʃi ma=iɲ,I may be,Carrera 1644: 40,1.0,1.0
+ELO2020-LEX-0296,OMC-LEX-0267,eloranta2020,carrera_1644,chi ma=z,tʃi ma=s,you may be,Eloranta 2020: pdf p.246,0.7778,0.5
+ELO2020-LEX-0297,OMC-LEX-0268,eloranta2020,carrera_1644,chi ma=ng,tʃi ma=ŋ,she/he may be,Eloranta 2020: pdf p.246,1.0,1.0
+ELO2020-LEX-0298,OMC-LEX-0267,eloranta2020,carrera_1644,chi ma=ix,tʃi ma=iʃ,we may be,Eloranta 2020: pdf p.246,0.8889,0.5
+ELO2020-LEX-0299,OMC-LEX-0269,eloranta2020,carrera_1644,chi ma=zchi,tʃi ma=stʃi,you may be,Eloranta 2020: pdf p.246,1.0,1.0
+ELO2020-LEX-0300,OMC-LEX-0270,eloranta2020,carrera_1644,ching æn m=ang,tʃiŋ ɨn m=aŋ,they may be,Eloranta 2020: pdf p.246,1.0,1.0
+ELO2020-LEX-0301,OMC-LEX-0271,carrera1644,carrera_1644,met-ma=iñ,met-ma=iɲ,I may bring,Carrera 1644: 81-82,1.0,1.0
+ELO2020-LEX-0302,OMC-LEX-0271,eloranta2020,carrera_1644,met-ma=z,met-ma=s,you may bring,Eloranta 2020: pdf p.246,0.7778,0.5
+ELO2020-LEX-0303,OMC-LEX-0272,eloranta2020,carrera_1644,met-ma=ng,met-ma=ŋ,she/he may bring,Eloranta 2020: pdf p.246,1.0,1.0
+ELO2020-LEX-0304,OMC-LEX-0271,eloranta2020,carrera_1644,met-ma=ix,met-ma=iʃ,we may bring,Eloranta 2020: pdf p.246,0.8889,0.5
+ELO2020-LEX-0305,OMC-LEX-0273,eloranta2020,carrera_1644,met-ma=zchi,met-ma=stʃi,you may bring,Eloranta 2020: pdf p.246,1.0,1.0
+ELO2020-LEX-0306,OMC-LEX-0274,eloranta2020,carrera_1644,pacpong allo onæc,pakpoŋ aʎo onɨk,ten and one,Eloranta 2020: pdf p.258,1.0,1.0
+ELO2020-LEX-0307,OMC-LEX-0050,carrera1644,carrera_1644,ame,ame,this way,Carrera 1644: 124,0.6667,1.0
+ELO2020-LEX-0308,OMC-LEX-0275,carrera1644,carrera_1644,rrip æn 111,rip ɨn 111,suddenly,Carrera 1644: 124,1.0,1.0
+ELO2020-LEX-0309,OMC-LEX-0276,carrera1644,carrera_1644,tipæn,tipɨn,suddenly,Carrera 1644: 124,1.0,1.0
+ELO2020-LEX-0310,OMC-LEX-0277,carrera1644,carrera_1644,tuctamæn,tuktamɨn,suddenly,Carrera 1644: 124,1.0,1.0
+ELO2020-LEX-0311,OMC-LEX-0278,carrera1644,carrera_1644,pelen,pelen,yesterday,Carrera 1644: 123,1.0,1.0
+ELO2020-LEX-0312,OMC-LEX-0279,eloranta2020,carrera_1644,molún,molún,today,Eloranta 2020: pdf p.272,1.0,1.0
+ELO2020-LEX-0313,OMC-LEX-0280,carrera1644,carrera_1644,onæc pelen,onɨk pelen,the other day,Carrera 1644: 123,1.0,1.0
+ELO2020-LEX-0314,OMC-LEX-0281,carrera1644,carrera_1644,çie xllec,sie ʃʎek,then,Carrera 1644: 123,1.0,1.0
+ELO2020-LEX-0315,OMC-LEX-0282,carrera1644,carrera_1644,ñuchallo,ɲutʃaʎo,a (short) while ago,Carrera 1644: 123,1.0,1.0
+ELO2020-LEX-0316,OMC-LEX-0283,carrera1644,carrera_1644,nang vss,naŋ ws,a while ago,Carrera 1644: 124,1.0,1.0
+ELO2020-LEX-0317,OMC-LEX-0284,carrera1644,carrera_1644,æpæc,ɨpɨk,always,Carrera 1644: 124,1.0,1.0
+ELO2020-LEX-0318,OMC-LEX-0285,carrera1644,carrera_1644,Min,min,here,Carrera 1644: 127,1.0,1.0
+ELO2020-LEX-0319,OMC-LEX-0286,carrera1644,carrera_1644,çin,sin,there,Carrera 1644: 127,1.0,1.0
+ELO2020-LEX-0320,OMC-LEX-0287,carrera1644,carrera_1644,Çiuc,siuk,over there,Carrera 1644: 127,1.0,1.0
+ELO2020-LEX-0321,OMC-LEX-0288,carrera1644,carrera_1644,Çinana,sinana,in the same place,Carrera 1644: 127,1.0,1.0
+ELO2020-LEX-0322,OMC-LEX-0289,carrera1644,carrera_1644,Çietna,sietna,over there,Carrera 1644: 127,1.0,1.0
+ELO2020-LEX-0323,OMC-LEX-0290,carrera1644,carrera_1644,Metna,metna,a bit close,Carrera 1644: 127,1.0,1.0
+ELO2020-LEX-0324,OMC-LEX-0291,carrera1644,carrera_1644,Muquic[sic] 112,mukik[sik] 112,from here,Carrera 1644: 127,1.0,1.0
+ELO2020-LEX-0325,OMC-LEX-0292,carrera1644,carrera_1644,Çiuquich,siukitʃ,from somewhere else,Carrera 1644: 127,1.0,1.0
+ELO2020-LEX-0326,OMC-LEX-0192,carrera1644,carrera_1644,Olecɥ totna,olekɥ totna,upwards,Carrera 1644: 127,0.9091,1.0
+ELO2020-LEX-0327,OMC-LEX-0191,carrera1644,carrera_1644,Çæc totna,sɨk totna,downwards,Carrera 1644: 127,0.8889,1.0
+ELO2020-LEX-0328,OMC-LEX-0293,carrera1644,carrera_1644,Ledæc,ledɨk,outside,Carrera 1644: 127,1.0,1.0
+ELO2020-LEX-0329,OMC-LEX-0294,carrera1644,carrera_1644,Olpæc,olpɨk,inside,Carrera 1644: 127,1.0,1.0
+ELO2020-LEX-0330,OMC-LEX-0295,eloranta2020,carrera_1644,cɥilpi,kɥilpi,blanket,Eloranta 2020: pdf p.285,1.0,1.0
+ELO2020-LEX-0331,OMC-LEX-0158,eloranta2020,carrera_1644,ef-quic,eɸ-kik,father,Eloranta 2020: pdf p.291,0.8333,1.0
+ELO2020-LEX-0332,OMC-LEX-0296,eloranta2020,carrera_1644,eng-quic,eŋ-kik,mother,Eloranta 2020: pdf p.292,1.0,1.0
+ELO2020-LEX-0333,OMC-LEX-0297,eloranta2020,carrera_1644,eiz-quic,eis-kik,child,Eloranta 2020: pdf p.292,1.0,1.0
+ELO2020-LEX-0334,OMC-LEX-0298,eloranta2020,carrera_1644,moix-quic,moiʃ-kik,soul,Eloranta 2020: pdf p.292,1.0,1.0
+ELO2020-LEX-0335,OMC-LEX-0299,eloranta2020,carrera_1644,lucɥ-quic,lukɥ-kik,eye,Eloranta 2020: pdf p.292,1.0,1.0
+ELO2020-LEX-0336,OMC-LEX-0300,eloranta2020,carrera_1644,fæn-quic,ɸɨn-kik,nose,Eloranta 2020: pdf p.292,1.0,1.0
+ELO2020-LEX-0337,OMC-LEX-0301,eloranta2020,carrera_1644,mæcɥ-quic,mɨkɥ-kik,hand,Eloranta 2020: pdf p.292,1.0,1.0
+ELO2020-LEX-0338,OMC-LEX-0302,eloranta2020,carrera_1644,çiec-quic,siek-kik,master,Eloranta 2020: pdf p.292,1.0,1.0
+ELO2020-LEX-0339,OMC-LEX-0303,eloranta2020,carrera_1644,uiz-quic,uis-kik,cultivating field,Eloranta 2020: pdf p.292,1.0,1.0
+ELO2020-LEX-0340,OMC-LEX-0304,eloranta2020,carrera_1644,xllon-quic,ʃʎon-kik,food in general,Eloranta 2020: pdf p.292,1.0,1.0
+ELO2020-LEX-0341,OMC-LEX-0305,eloranta2020,carrera_1644,parræng,parɨŋ,vassal,Eloranta 2020: pdf p.293,1.0,1.0
+ELO2020-LEX-0342,OMC-LEX-0306,eloranta2020,carrera_1644,col,kol,llama,Eloranta 2020: pdf p.295,1.0,1.0
+ELO2020-LEX-0343,OMC-LEX-0307,eloranta2020,carrera_1644,xllac,ʃʎak,fish,Eloranta 2020: pdf p.295,1.0,1.0
+ELO2020-LEX-0344,OMC-LEX-0308,eloranta2020,carrera_1644,xllaxll,ʃʎaʃʎ,money,Eloranta 2020: pdf p.295,1.0,1.0
+ELO2020-LEX-0345,OMC-LEX-0309,eloranta2020,carrera_1644,fanu-ss,ɸanu-s,dog,Eloranta 2020: pdf p.295,1.0,1.0
+ELO2020-LEX-0346,OMC-LEX-0310,eloranta2020,carrera_1644,fellu-ss,ɸeʎu-s,duck,Eloranta 2020: pdf p.295,1.0,1.0
+ELO2020-LEX-0347,OMC-LEX-0311,eloranta2020,carrera_1644,chucæ-ss,tʃukɨ-s,knee,Eloranta 2020: pdf p.295,1.0,1.0
+ELO2020-LEX-0348,OMC-LEX-0312,eloranta2020,carrera_1644,cɥætæ-ss,kɥɨtɨ-s,heart,Eloranta 2020: pdf p.295,1.0,1.0
+ELO2020-LEX-0349,OMC-LEX-0313,eloranta2020,carrera_1644,poto-s,poto-s,testicles,Eloranta 2020: pdf p.295,1.0,1.0
+ELO2020-LEX-0350,OMC-LEX-0314,eloranta2020,carrera_1644,iana-ss,iana-s,domestic servant,Eloranta 2020: pdf p.295,1.0,1.0
+ELO2020-LEX-0351,OMC-LEX-0315,eloranta2020,carrera_1644,cuçia-ss,kusia-s,heaven,Eloranta 2020: pdf p.295,1.0,1.0
+ELO2020-LEX-0352,OMC-LEX-0316,eloranta2020,carrera_1644,xllangmu-ss,ʃʎaŋmu-s,enemy,Eloranta 2020: pdf p.295,1.0,1.0
+ELO2020-LEX-0353,OMC-LEX-0317,eloranta2020,carrera_1644,cɥolu-ss,kɥolu-s,young man,Eloranta 2020: pdf p.295,1.0,1.0
+ELO2020-LEX-0354,OMC-LEX-0318,eloranta2020,carrera_1644,mellu-ss,meʎu-s,egg,Eloranta 2020: pdf p.295,1.0,1.0
+ELO2020-LEX-0355,OMC-LEX-0319,eloranta2020,carrera_1644,villo-s,wiʎo-s,cup,Eloranta 2020: pdf p.295,1.0,1.0
+ELO2020-LEX-0356,OMC-LEX-0320,eloranta2020,carrera_1644,capcæ-ss,kapkɨ-s,inn,Eloranta 2020: pdf p.295,1.0,1.0
+ELO2020-LEX-0357,OMC-LEX-0321,eloranta2020,carrera_1644,yqui-ss,jki-s,father in law,Eloranta 2020: pdf p.295,1.0,1.0
+ELO2020-LEX-0358,OMC-LEX-0295,eloranta2020,carrera_1644,cɥilpi-ss,kɥilpi-s,blanket,Eloranta 2020: pdf p.295,0.75,1.0
+ELO2020-LEX-0359,OMC-LEX-0322,eloranta2020,carrera_1644,ixllæ-ss,iʃʎɨ-s,sin,Eloranta 2020: pdf p.295,1.0,1.0
+ELO2020-LEX-0360,OMC-LEX-0295,eloranta2020,carrera_1644,cɥilpiss,kɥilpis,blanket,Eloranta 2020: pdf p.295,0.8571,1.0
+ELO2020-LEX-0361,OMC-LEX-0323,carrera1644,carrera_1644,cɥecɥmæd,kɥekɥmɨd,brother,Carrera 1644: 117,1.0,1.0
+ELO2020-LEX-0362,OMC-LEX-0324,carrera1644,carrera_1644,yana-ss,jana-s,the family servant,"Carrera 1644:
+144",1.0,1.0
+ELO2020-LEX-0363,OMC-LEX-0321,carrera1644,carrera_1644,yqui-ss,jki-s,father in law,Carrera 1644: 146,1.0,1.0
+ELO2020-LEX-0364,OMC-LEX-0313,eloranta2020,carrera_1644,poto-ss,poto-s,testicles,Eloranta 2020: pdf p.299,1.0,1.0
+ELO2020-LEX-0365,OMC-LEX-0325,eloranta2020,carrera_1644,xllangir,ʃʎaŋir,tomb,Eloranta 2020: pdf p.302,1.0,1.0
+ELO2020-LEX-0366,OMC-LEX-0326,eloranta2020,carrera_1644,xllang,ʃʎaŋ,to hide,Eloranta 2020: pdf p.302,1.0,1.0
+ELO2020-LEX-0367,OMC-LEX-0132,eloranta2020,carrera_1644,filur,ɸilur,chair,Eloranta 2020: pdf p.302,0.8,1.0
+ELO2020-LEX-0368,OMC-LEX-0327,eloranta2020,carrera_1644,fel,ɸel,to sit,Eloranta 2020: pdf p.302,1.0,1.0
+ELO2020-LEX-0369,OMC-LEX-0133,eloranta2020,carrera_1644,ñeñur,ɲeɲur,toy,Eloranta 2020: pdf p.302,0.8,1.0
+ELO2020-LEX-0370,OMC-LEX-0134,eloranta2020,carrera_1644,cunur,kunur,blanket,Eloranta 2020: pdf p.302,0.8,1.0
+ELO2020-LEX-0371,OMC-LEX-0328,eloranta2020,carrera_1644,peñ-æss,peɲ-ɨs,goodness,Eloranta 2020: pdf p.304,1.0,1.0
+ELO2020-LEX-0372,OMC-LEX-0329,eloranta2020,carrera_1644,uiz-quic,uis-kik,farm,Eloranta 2020: pdf p.307,1.0,1.0
+ELO2020-LEX-0373,OMC-LEX-0330,eloranta2020,carrera_1644,xllon-quic,ʃʎon-kik,food,Eloranta 2020: pdf p.307,1.0,1.0
+ELO2020-LEX-0374,OMC-LEX-0118,eloranta2020,carrera_1644,fæpiçæc,ɸɨpisɨk,dream,Eloranta 2020: pdf p.315,0.7778,1.0
+ELO2020-LEX-0375,OMC-LEX-0239,eloranta2020,carrera_1644,chicopæcæss,tʃikopɨkɨs,my creator,Eloranta 2020: pdf p.320,0.8,0.5
+ELO2020-LEX-0376,OMC-LEX-0331,eloranta2020,carrera_1644,funocopæcæss,ɸunokopɨkɨs,my provider,Eloranta 2020: pdf p.320,1.0,1.0
+ELO2020-LEX-0377,OMC-LEX-0332,carrera1644,carrera_1644,michic,mitʃik,to answer,Carrera 1644: 152,1.0,1.0
+ELO2020-LEX-0378,OMC-LEX-0333,carrera1644,carrera_1644,mællæc,mɨʎɨk,to talk,Carrera 1644: 156,1.0,1.0
+ELO2020-LEX-0379,OMC-LEX-0334,carrera1644,carrera_1644,caxll,kaʃʎ,urine,Carrera 1644: 180,1.0,1.0
+ELO2020-LEX-0380,OMC-LEX-0335,eloranta2020,carrera_1644,cɥan-tic,kɥan-tik,eyelid,Eloranta 2020: pdf p.323,1.0,1.0
+ELO2020-LEX-0381,OMC-LEX-0336,eloranta2020,carrera_1644,laftic,laɸtik,ribs,Eloranta 2020: pdf p.323,1.0,1.0
+ELO2020-LEX-0382,OMC-LEX-0335,carrera1644,carrera_1644,cɥan-tic,kɥan-tik,eyelid,Carrera 1644: 177,1.0,1.0
+ELO2020-LEX-0383,OMC-LEX-0079,carrera1644,carrera_1644,al-tærr,al-tɨr,throat,Carrera 1644: 178,0.8333,1.0
+ELO2020-LEX-0384,OMC-LEX-0337,carrera1644,carrera_1644,focal-tæc 131,ɸokal-tɨk 131,shoulder,Carrera 1644: 178,1.0,1.0
+ELO2020-LEX-0385,OMC-LEX-0080,carrera1644,carrera_1644,xeme-tæc,ʃeme-tɨk,armpit,Carrera 1644: 178,0.875,1.0
+ELO2020-LEX-0386,OMC-LEX-0336,carrera1644,carrera_1644,laf-tic,laɸ-tik,ribs,Carrera 1644: 178,0.8571,1.0
+ELO2020-LEX-0387,OMC-LEX-0078,carrera1644,carrera_1644,faca-tæc,ɸaka-tɨk,groin,Carrera 1644: 179,0.875,1.0
+ELO2020-LEX-0388,OMC-LEX-0338,carrera1644,carrera_1644,olme-tuc,olme-tuk,coccyx,Carrera 1644: 179,1.0,1.0
+ELO2020-LEX-0389,OMC-LEX-0082,carrera1644,carrera_1644,caxll-tæc,kaʃʎ-tɨk,bladder,Carrera 1644: 180,0.875,1.0
+ELO2020-LEX-0390,OMC-LEX-0339,carrera1644,carrera_1644,eiz-tic,eis-tik,"uterus, womb",Carrera 1644: 180,1.0,1.0
+ELO2020-LEX-0391,OMC-LEX-0340,carrera1644,carrera_1644,xllon 132-tærr,ʃʎon 132-tɨr,stomach,Carrera 1644: 180,1.0,1.0
+ELO2020-LEX-0392,OMC-LEX-0077,eloranta2020,carrera_1644,foc altæc,ɸok altɨk,shoulder,Eloranta 2020: pdf p.324,0.8889,1.0
+ELO2020-LEX-0393,OMC-LEX-0341,eloranta2020,carrera_1644,mæchær,mɨtʃɨr,idol,Eloranta 2020: pdf p.325,1.0,1.0
+ELO2020-LEX-0394,OMC-LEX-0342,carrera1644,carrera_1644,pissæss,pisɨs,evil,Carrera 1644: 261,1.0,1.0
+ELO2020-LEX-0395,OMC-LEX-0343,carrera1644,carrera_1644,tarræss,tarɨs,strength,Carrera 1644: 237,1.0,1.0
+ELO2020-LEX-0396,OMC-LEX-0344,eloranta2020,carrera_1644,chipæc,tʃipɨk,being,Eloranta 2020: pdf p.327,1.0,1.0
+ELO2020-LEX-0397,OMC-LEX-0345,eloranta2020,carrera_1644,pong,poŋ,stone,Eloranta 2020: pdf p.351,1.0,1.0
+ELO2020-LEX-0398,OMC-LEX-0346,middendorf1892,middendorf_1892,ssop,ssop,"rope, cord",Middendorf 1892: 68,1.0,1.0
+ELO2020-LEX-0399,OMC-LEX-0347,eloranta2020,carrera_1644,pac,pak,two,Eloranta 2020: pdf p.354,1.0,1.0
+ELO2020-LEX-0400,OMC-LEX-0348,eloranta2020,carrera_1644,očo,očo,big,Eloranta 2020: pdf p.366,1.0,1.0
+ELO2020-LEX-0401,OMC-LEX-0349,eloranta2020,carrera_1644,palæc,palɨk,hundred,Eloranta 2020: pdf p.366,1.0,1.0
+ELO2020-LEX-0402,OMC-LEX-0350,eloranta2020,carrera_1644,lek,lek,ten,Eloranta 2020: pdf p.366,1.0,1.0
+ELO2020-LEX-0403,OMC-LEX-0351,eloranta2020,carrera_1644,pong,poŋ,ten,Eloranta 2020: pdf p.366,1.0,1.0
+ELO2020-LEX-0404,OMC-LEX-0352,eloranta2020,carrera_1644,pon,pon,"herd, troop",Eloranta 2020: pdf p.366,1.0,1.0
+ELO2020-LEX-0405,OMC-LEX-0353,eloranta2020,carrera_1644,err,er,manioc,Eloranta 2020: pdf p.366,1.0,1.0
+ELO2020-LEX-0406,OMC-LEX-0354,eloranta2020,carrera_1644,el,el,manioc,Eloranta 2020: pdf p.366,1.0,1.0
+ELO2020-LEX-0407,OMC-LEX-0355,eloranta2020,carrera_1644,ineng,ineŋ,day,Eloranta 2020: pdf p.366,1.0,1.0
+ELO2020-LEX-0408,OMC-LEX-0356,eloranta2020,carrera_1644,nem,nem,day,Eloranta 2020: pdf p.366,1.0,1.0
+ELO2020-LEX-0409,OMC-LEX-0357,eloranta2020,carrera_1644,etsí,etsí,one,Eloranta 2020: pdf p.368,1.0,1.0
+ELO2020-LEX-0410,OMC-LEX-0358,eloranta2020,carrera_1644,optšē,optšē,two,Eloranta 2020: pdf p.368,1.0,1.0
+ELO2020-LEX-0411,OMC-LEX-0359,eloranta2020,carrera_1644,útsi,útsi,three,Eloranta 2020: pdf p.368,1.0,1.0
+ELO2020-LEX-0412,OMC-LEX-0360,eloranta2020,carrera_1644,tšē,tšē,stone,Eloranta 2020: pdf p.368,1.0,1.0
+ELO2020-LEX-0413,OMC-LEX-0361,eloranta2020,carrera_1644,moal-tsŭ,moal-tsŭ,tongue,Eloranta 2020: pdf p.369,1.0,1.0
+ELO2020-LEX-0414,OMC-LEX-0362,eloranta2020,carrera_1644,mon-tsá,mon-tsá,eye,Eloranta 2020: pdf p.369,1.0,1.0
+ELO2020-LEX-0415,OMC-LEX-0363,eloranta2020,carrera_1644,o-tšī,o-tšī,ear,Eloranta 2020: pdf p.369,1.0,1.0
+ELO2020-LEX-0416,OMC-LEX-0364,eloranta2020,carrera_1644,só-tša,só-tša,head,Eloranta 2020: pdf p.369,1.0,1.0
+ELO2020-LEX-0417,OMC-LEX-0365,eloranta2020,carrera_1644,ñache,ɲatʃe,eye,Eloranta 2020: pdf p.369,1.0,1.0
+ELO2020-LEX-0418,OMC-LEX-0366,eloranta2020,carrera_1644,kimonžéi 157,kimonžéi 157,tongue,Eloranta 2020: pdf p.369,1.0,1.0
+ELO2020-LEX-0419,OMC-LEX-0367,eloranta2020,carrera_1644,kinjelšé 158,kinjelšé 158,eye,Eloranta 2020: pdf p.369,1.0,1.0
+ELO2020-LEX-0420,OMC-LEX-0368,eloranta2020,carrera_1644,mutšitšé,mutšitšé,head,Eloranta 2020: pdf p.369,1.0,1.0
+ELO2020-LEX-0421,OMC-LEX-0369,eloranta2020,carrera_1644,chê,tʃê,grain,Eloranta 2020: pdf p.370,1.0,1.0
+ELO2020-LEX-0422,OMC-LEX-0370,eloranta2020,carrera_1644,sep-ec,sep-ek,lie,Eloranta 2020: pdf p.374,1.0,1.0
+ELO2020-LEX-0423,OMC-LEX-0371,eloranta2020,carrera_1644,somec,somek,wound,Eloranta 2020: pdf p.374,1.0,1.0
+ELO2020-LEX-0424,OMC-LEX-0372,eloranta2020,carrera_1644,pitec,pitek,truth,Eloranta 2020: pdf p.374,1.0,1.0
+ELO2020-LEX-0425,OMC-LEX-0373,carrera1644,carrera_1644,munà,munà,mummy ancestor,Carrera 1644: 13,1.0,1.0
+ELO2020-LEX-0426,OMC-LEX-0374,eloranta2020,carrera_1644,patà,patà,Orion,Eloranta 2020: pdf p.379,1.0,1.0
+ELO2020-LEX-0427,OMC-LEX-0375,eloranta2020,carrera_1644,munaos,munaos,mummy ancestor,Eloranta 2020: pdf p.380,1.0,1.0
+ELO2020-LEX-0428,OMC-LEX-0376,eloranta2020,carrera_1644,guaxme,guaʃme,fisherman,Eloranta 2020: pdf p.380,1.0,1.0
+ELO2020-LEX-0429,OMC-LEX-0377,eloranta2020,carrera_1644,catu,katu,market,Eloranta 2020: pdf p.381,1.0,1.0
+ELO2020-LEX-0430,OMC-LEX-0378,eloranta2020,carrera_1644,mæcha,mɨtʃa,to adore,Eloranta 2020: pdf p.381,1.0,1.0
+ELO2020-LEX-0431,OMC-LEX-0379,carrera1644,carrera_1644,fixllca,ɸiʃʎka,gentleman,Carrera 1644: 45,1.0,1.0
+ELO2020-LEX-0432,OMC-LEX-0380,eloranta2020,carrera_1644,jujuna,jujuna,tablecloth,Eloranta 2020: pdf p.384,1.0,1.0
+ELO2020-LEX-0433,OMC-LEX-0381,eloranta2020,carrera_1644,perr,per,feather,Eloranta 2020: pdf p.387,1.0,1.0
+ELO2020-LEX-0434,OMC-LEX-0382,eloranta2020,carrera_1644,tumi,tumi,sea lion,Eloranta 2020: pdf p.387,1.0,1.0
+ELO2020-LEX-0435,OMC-LEX-0383,eloranta2020,carrera_1644,thome,thome,sea lion,Eloranta 2020: pdf p.387,1.0,1.0
+ELO2020-LEX-0436,OMC-LEX-0384,eloranta2020,carrera_1644,apichu,apitʃu,sweet potato,Eloranta 2020: pdf p.388,1.0,1.0
+ELO2020-LEX-0437,OMC-LEX-0385,eloranta2020,carrera_1644,tic- hania,tik- hania,father,Eloranta 2020: pdf p.402,1.0,1.0
+ELO2020-LEX-0438,OMC-LEX-0386,eloranta2020,carrera_1644,locjmaia,lokjmaia,dog,Eloranta 2020: pdf p.402,1.0,1.0
+ELO2020-LEX-0439,OMC-LEX-0387,eloranta2020,carrera_1644,chea,tʃea,name,Eloranta 2020: pdf p.402,1.0,1.0
+ELO2020-LEX-0440,OMC-LEX-0388,eloranta2020,carrera_1644,manuya,manuja,debt,Eloranta 2020: pdf p.402,1.0,1.0
+ELO2020-LEX-0441,OMC-LEX-0389,eloranta2020,carrera_1644,tancta 187,tankta 187,bread,Eloranta 2020: pdf p.402,1.0,1.0
+ELO2020-LEX-0442,OMC-LEX-0390,eloranta2020,carrera_1644,tchei,ttʃei,name,Eloranta 2020: pdf p.402,1.0,1.0
+ELO2020-LEX-0443,OMC-LEX-0391,eloranta2020,carrera_1644,lecɥ,lekɥ,heart,Eloranta 2020: pdf p.404,1.0,1.0
+ELO2020-LEX-0444,OMC-LEX-0392,eloranta2020,carrera_1644,cɥætæss,kɥɨtɨs,to eat,Eloranta 2020: pdf p.404,1.0,1.0
+ELO2020-LEX-0445,OMC-LEX-0393,eloranta2020,carrera_1644,lecɥcu,lekɥku,thumb,Eloranta 2020: pdf p.407,1.0,1.0
+ELO2020-LEX-0446,OMC-LEX-0234,eloranta2020,carrera_1644,quichcu,kitʃku,pinkie,Eloranta 2020: pdf p.407,1.0,1.0
+ELO2020-LEX-0447,OMC-LEX-0394,carrera1644,carrera_1644,eizcu,eisku,abdominal cavity,Carrera 1644: 178,1.0,1.0
+ELO2020-LEX-0448,OMC-LEX-0079,eloranta2020,carrera_1644,altærr,altɨr,throat,Eloranta 2020: pdf p.409,1.0,1.0
+ELO2020-LEX-0449,OMC-LEX-0395,eloranta2020,carrera_1644,fajsäk,ɸajsäk,quiet,Eloranta 2020: pdf p.412,1.0,1.0
+ELO2020-LEX-0450,OMC-LEX-0396,eloranta2020,carrera_1644,kukúli,kukúli,dove,Eloranta 2020: pdf p.412,1.0,1.0
+ELO2020-LEX-0451,OMC-LEX-0397,eloranta2020,carrera_1644,ong,oŋ,carob tree 193,Eloranta 2020: pdf p.418,1.0,1.0
+ELO2020-LEX-0452,OMC-LEX-0398,eloranta2020,carrera_1644,coj,koj,horse,Eloranta 2020: pdf p.419,1.0,1.0
+ELO2020-LEX-0453,OMC-LEX-0397,eloranta2020,carrera_1644,ong,oŋ,carob tree,Eloranta 2020: pdf p.419,1.0,0.6667
+ELO2020-LEX-0454,OMC-LEX-0399,eloranta2020,carrera_1644,tzhûto,tshûto,little,Eloranta 2020: pdf p.420,1.0,1.0
+ELO2020-LEX-0455,OMC-LEX-0400,eloranta2020,carrera_1644,lucɥæc,lukɥɨk,between,Eloranta 2020: pdf p.423,1.0,1.0
+ELO2020-LEX-0456,OMC-LEX-0198,eloranta2020,carrera_1644,funæc,ɸunɨk,according,Eloranta 2020: pdf p.423,1.0,0.5
+ELO2020-LEX-0457,OMC-LEX-0401,eloranta2020,carrera_1644,paxllæc,paʃʎɨk,the one who turns,Eloranta 2020: pdf p.436,1.0,1.0
+ELO2020-LEX-0458,OMC-LEX-0350,eloranta2020,carrera_1644,lec,lek,ten,Eloranta 2020: pdf p.441,1.0,1.0
+ELO2020-LEX-0459,OMC-LEX-0402,eloranta2020,carrera_1644,cunti,kunti,west region,Eloranta 2020: pdf p.442,1.0,1.0
+ELO2020-LEX-0460,OMC-LEX-0403,eloranta2020,carrera_1644,kélyka,kéljka,paper,Eloranta 2020: pdf p.442,1.0,1.0

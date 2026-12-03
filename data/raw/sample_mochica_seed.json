@@ -1,0 +1,132 @@
+{
+  "metadata": {
+    "description": "Semilla verificable para pruebas de normalización multi-fuente, resolución de entidades y puente paralelo Oré (1607) / Carrera (1644).",
+    "glottocode": "moch1259",
+    "iso639_3": "omc"
+  },
+  "lexicon_attestations": [
+    {
+      "id": "CAR1644-LEX-001",
+      "source_id": "carrera1644",
+      "orthography_system": "carrera_1644",
+      "raw_form": "eng",
+      "gloss_es": "madre",
+      "folio_page": "p. 176"
+    },
+    {
+      "id": "MID1892-LEX-001",
+      "source_id": "middendorf1892",
+      "orthography_system": "middendorf_1892",
+      "raw_form": "eñg",
+      "gloss_es": "madre",
+      "folio_page": "p. 62"
+    },
+    {
+      "id": "CAR1644-LEX-002",
+      "source_id": "carrera1644",
+      "orthography_system": "carrera_1644",
+      "raw_form": "xllang",
+      "gloss_es": "sol",
+      "folio_page": "p. 180"
+    },
+    {
+      "id": "MID1892-LEX-002",
+      "source_id": "middendorf1892",
+      "orthography_system": "middendorf_1892",
+      "raw_form": "schlang",
+      "gloss_es": "sol",
+      "folio_page": "p. 65"
+    },
+    {
+      "id": "CAR1644-LEX-003",
+      "source_id": "carrera1644",
+      "orthography_system": "carrera_1644",
+      "raw_form": "læc",
+      "gloss_es": "agua",
+      "folio_page": "p. 172"
+    },
+    {
+      "id": "MID1892-LEX-003",
+      "source_id": "middendorf1892",
+      "orthography_system": "middendorf_1892",
+      "raw_form": "lök",
+      "gloss_es": "agua",
+      "folio_page": "p. 59"
+    },
+    {
+      "id": "CAR1644-LEX-004",
+      "source_id": "carrera1644",
+      "orthography_system": "carrera_1644",
+      "raw_form": "ef",
+      "gloss_es": "padre",
+      "folio_page": "p. 175"
+    },
+    {
+      "id": "MID1892-LEX-004",
+      "source_id": "middendorf1892",
+      "orthography_system": "middendorf_1892",
+      "raw_form": "ef",
+      "gloss_es": "padre",
+      "folio_page": "p. 61"
+    }
+  ],
+  "parallel_verses": [
+    {
+      "source_id": "ORE1607-OMC-PN-001",
+      "work": "Oré (1607) Rituale seu Manuale Peruanum / Carrera (1644)",
+      "edition_year": 1607,
+      "page": "p. 406",
+      "liturgical_section": "Pater Noster",
+      "textual_unit_id": "ore_1607_pater_noster",
+      "line_number": 1,
+      "orthography_system": "carrera_1644",
+      "text_diplomatic": "Mœich ef acaz loc cuçia nic",
+      "translation_es": "Padre nuestro que estas en los cielos",
+      "translation_en": "Our Father who art in heaven",
+      "tokens": [
+        {
+          "surface_diplomatic": "Mœich",
+          "morphemes": ["mɨjtʃ"],
+          "gloss_en": ["1PL.POSS"],
+          "gloss_es": ["1PL.POS"],
+          "pos": "PRON"
+        },
+        {
+          "surface_diplomatic": "ef",
+          "morphemes": ["ef"],
+          "gloss_en": ["father"],
+          "gloss_es": ["padre"],
+          "pos": "NOUN"
+        },
+        {
+          "surface_diplomatic": "acaz",
+          "morphemes": ["a-kas"],
+          "gloss_en": ["REL-2SG"],
+          "gloss_es": ["REL-2SG"],
+          "pos": "PRON"
+        },
+        {
+          "surface_diplomatic": "loc",
+          "morphemes": ["lok"],
+          "gloss_en": ["be"],
+          "gloss_es": ["estar"],
+          "pos": "VERB"
+        },
+        {
+          "surface_diplomatic": "cuçia",
+          "morphemes": ["kusia"],
+          "gloss_en": ["heaven"],
+          "gloss_es": ["cielo"],
+          "pos": "NOUN"
+        },
+        {
+          "surface_diplomatic": "nic",
+          "morphemes": ["nik"],
+          "gloss_en": ["LOC"],
+          "gloss_es": ["LOC"],
+          "pos": "ADP"
+        }
+      ]
+    }
+  ]
+}

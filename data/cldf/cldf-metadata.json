@@ -1,0 +1,76 @@
+{
+  "@context": [
+    "http://www.w3.org/ns/csvw",
+    {
+      "@language": "es"
+    }
+  ],
+  "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#Wordlist",
+  "dc:title": "Mochica Historical Lexical and Parallel Corpus Database (mochica-db)",
+  "dc:description": "Base de datos unificada del mochica (moch1259) con trazabilidad por fuente colonial/moderna, normalización fonémica e integración de corpus paralelo.",
+  "tables": [
+    {
+      "url": "languages.csv",
+      "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#LanguageTable",
+      "tableSchema": {
+        "columns": [
+          { "name": "ID", "required": true, "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#id" },
+          { "name": "Name", "required": true, "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#name" },
+          { "name": "Glottocode", "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#glottocode" },
+          { "name": "ISO639P3code", "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#iso639P3code" },
+          { "name": "Latitude", "datatype": "decimal", "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#latitude" },
+          { "name": "Longitude", "datatype": "decimal", "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#longitude" }
+        ],
+        "primaryKey": ["ID"]
+      }
+    },
+    {
+      "url": "parameters.csv",
+      "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#ParameterTable",
+      "tableSchema": {
+        "columns": [
+          { "name": "ID", "required": true, "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#id" },
+          { "name": "Name", "required": true, "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#name" }
+        ],
+        "primaryKey": ["ID"]
+      }
+    },
+    {
+      "url": "forms.csv",
+      "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#FormTable",
+      "tableSchema": {
+        "columns": [
+          { "name": "ID", "required": true, "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#id" },
+          { "name": "Lexeme_ID", "required": true },
+          { "name": "Language_ID", "required": true, "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#languageReference" },
+          { "name": "Parameter_ID", "required": true, "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#parameterReference" },
+          { "name": "Raw_Form", "required": true, "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#form" },
+          { "name": "IPA_Form", "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#segments" },
+          { "name": "Gloss_ES", "required": true },
+          { "name": "Source_ID", "required": true, "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#source" },
+          { "name": "Folio_Page" }
+        ],
+        "primaryKey": ["ID"]
+      }
+    },
+    {
+      "url": "corpus.csv",
+      "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#ExampleTable",
+      "tableSchema": {
+        "columns": [
+          { "name": "ID", "required": true, "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#id" },
+          { "name": "Prayer_Section", "required": true },
+          { "name": "Language_ID", "required": true, "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#languageReference" },
+          { "name": "Primary_Text", "required": true, "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#primaryText" },
+          { "name": "Analyzed_Word", "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#analyzedWord" },
+          { "name": "Gloss", "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#gloss" },
+          { "name": "Translated_Text_ES", "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#translatedText" },
+          { "name": "Parallel_Alignment_ID" },
+          { "name": "Source_ID" },
+          { "name": "Folio_Page" }
+        ],
+        "primaryKey": ["ID"]
+      }
+    }
+  ]
+}

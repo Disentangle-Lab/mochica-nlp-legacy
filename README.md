@@ -1,0 +1,59 @@
+# Mochica NLP Legacy (`omc` / `moch1259`)
+
+Reproducible computational linguistics pipeline, multi-source historical orthography normalizer, **CLDF + Hugging Face** corpus, **Puquina ↔ Mochica parallel bridge**, and **persistent KV-Caching grammar engine** for **Mochica / Muchik** (ISO 639-3: `omc`, Glottocode: `moch1259`).
+
+Arquitectura migrada y extendida a partir de [`Disentangle-Lab/puquina-nlp-legacy`](https://github.com/Disentangle-Lab/puquina-nlp-legacy).
+
+---
+
+## Arquitectura del repositorio
+
+```text
+mochica-nlp-legacy/
+├── config/
+│   ├── sources_catalog.json          # Catálogo verificado (Oré 1607, Carrera 1644, Altieri 1939, Middendorf 1892, Brüning)
+│   └── orthography_rules.json        # Mapeo fonológico histórico -> IPA (conservando raw_form)
+├── data/
+│   ├── raw/
+│   │   ├── README.md                 # Guía de descarga de PDFs primarios
+│   │   ├── pdfs/                     # PDFs originales (ignorados por git)
+│   │   └── sample_mochica_seed.json  # Semilla léxica y paralela (Carrera 1644 / Middendorf 1892 / Oré 1607)
+│   ├── interim/                      # Índices de páginas y bloques diplomáticos OCR
+│   ├── processed/                    # Splits sin fuga, alineación Puquina-Mochica y Parquet/JSONL HF
+│   └── cldf/                         # Paquete CLDF (cldf-metadata.json, languages.csv, forms.csv, attestations.csv, corpus.csv)
+├── src/
+│   ├── extract/
+│   │   └── ingest_raw.py             # Escáner VLM 2 fases (120 -> 300 DPI) reutilizando PDFs locales de Oré 1607
+│   ├── normalize/
+│   │   └── orthography.py            # Normalizador multi-fuente (carrera_1644, middendorf_1892, bruning_20c, ore_1607)
+│   ├── morphology/
+│   │   └── igt_schema.py             # Esquema Pydantic v2 Leipzig IGT (omc/puq/es/qu/ay) sin fuga por textual_unit_id
+│   ├── lexicon/
+│   │   └── entity_resolution.py      # Resolución léxica (Levenshtein fonético IPA + similitud de glosa -> lexeme_id)
+│   ├── dataset/
+│   │   ├── align_puquina_parallel.py # Puente paralelo Mochica <-> puquina-nlp-legacy
+│   │   └── export_cldf.py            # Exportador CLDF (forms.csv, attestations.csv, corpus.csv)
+│   └── inference/
+│       └── kv_grammar_engine.py      # Motor KV-Caching persistente para glosado few-shot en Mochica
+└── tests/
+    └── test_mochica_pipeline.py      # Suite de tests unitarios (pytest)
+```
+
+## Inicio rápido
+
+```bash
+# 1. Crear entorno virtual e instalar dependencias
+make setup
+
+# 2. Ejecutar tests unitarios
+make test
+
+# 3. Exportar paquete CLDF inicial y alinear con puquina-nlp-legacy
+make export-cldf
+make align-puquina
+
+# 4. Escanear páginas en Mochica dentro de tus PDFs locales de Oré (1607)
+#    (reutiliza automáticamente ../puquina-nlp-legacy/data/raw/pdfs/)
+python -m src.extract.ingest_raw scan-ore --provider anthropic --mode index
+python -m src.extract.ingest_raw scan-ore --provider anthropic --mode transcribe
+```
