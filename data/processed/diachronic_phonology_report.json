@@ -1,0 +1,859 @@
+{
+  "corpus_coverage": {
+    "ore_1607_tokens": 2135,
+    "ore_1607_types": 1099,
+    "carrera_1644_tokens": 4640,
+    "carrera_1644_types": 1421,
+    "shared_exact_types_1607_1644": 205,
+    "cldf_carrera_middendorf_shared_lexemes": 4
+  },
+  "diagnostic_1607_to_1644": [
+    {
+      "form_early": "vrqueng",
+      "form_late": "ærqueng",
+      "aligned_early": "vrqueng",
+      "aligned_late": "ærqueng",
+      "lingpy_score": 5.0,
+      "substitutions": [
+        "v->æ"
+      ],
+      "gloss": "carne/cuerpo",
+      "phenomenon": "sixth_vowel_u_to_ae"
+    },
+    {
+      "form_early": "lumudo",
+      "form_late": "læmædæno",
+      "aligned_early": "lumud--o",
+      "aligned_late": "læmædæno",
+      "lingpy_score": 0.5,
+      "substitutions": [
+        "u->æ",
+        "u->æ",
+        "-->æ",
+        "-->n"
+      ],
+      "gloss": "muertos",
+      "phenomenon": "sixth_vowel_u_to_ae"
+    },
+    {
+      "form_early": "tachom",
+      "form_late": "tachæm",
+      "aligned_early": "tachom",
+      "aligned_late": "tachæm",
+      "lingpy_score": 4.0,
+      "substitutions": [
+        "o->æ"
+      ],
+      "gloss": "ha de venir",
+      "phenomenon": "sixth_vowel_o_to_ae"
+    },
+    {
+      "form_early": "much",
+      "form_late": "mæich",
+      "aligned_early": "m-uch",
+      "aligned_late": "mæich",
+      "lingpy_score": 1.0,
+      "substitutions": [
+        "-->æ",
+        "u->i"
+      ],
+      "gloss": "nuestro",
+      "phenomenon": "sixth_vowel_u_to_ae"
+    },
+    {
+      "form_early": "sap",
+      "form_late": "ssap",
+      "aligned_early": "-sap",
+      "aligned_late": "ssap",
+      "lingpy_score": 2.5,
+      "substitutions": [
+        "-->s"
+      ],
+      "gloss": "palabra/boca",
+      "phenomenon": "sibilant_s_to_ss"
+    },
+    {
+      "form_early": "cuciangnic",
+      "form_late": "cuçiangnic",
+      "aligned_early": "cuciangnic",
+      "aligned_late": "cuçiangnic",
+      "lingpy_score": 8.0,
+      "substitutions": [
+        "c->ç"
+      ],
+      "gloss": "en el cielo",
+      "phenomenon": "cedilla_c_to_ç"
+    },
+    {
+      "form_early": "çoclunernico",
+      "form_late": "çoclunærnico",
+      "aligned_early": "çoclunernico",
+      "aligned_late": "çoclunærnico",
+      "lingpy_score": 10.0,
+      "substitutions": [
+        "e->æ"
+      ],
+      "gloss": "al tercer día",
+      "phenomenon": "sixth_vowel_e_to_ae"
+    },
+    {
+      "form_early": "pissino",
+      "form_late": "pissin",
+      "aligned_early": "pissino",
+      "aligned_late": "pissin-",
+      "lingpy_score": 5.0,
+      "substitutions": [
+        "o->-"
+      ],
+      "gloss": "mal/malo",
+      "phenomenon": "final_vowel_syncope"
+    },
+    {
+      "form_early": "ciung",
+      "form_late": "çiung",
+      "aligned_early": "ciung",
+      "aligned_late": "çiung",
+      "lingpy_score": 3.0,
+      "substitutions": [
+        "c->ç"
+      ],
+      "gloss": "su/de él",
+      "phenomenon": "cedilla_c_to_ç"
+    },
+    {
+      "form_early": "moxquic",
+      "form_late": "moixquic",
+      "aligned_early": "mo-xquic",
+      "aligned_late": "moixquic",
+      "lingpy_score": 6.0,
+      "substitutions": [
+        "-->i"
+      ],
+      "gloss": "alma",
+      "phenomenon": "palatal_glide_epenthesis"
+    }
+  ],
+  "diagnostic_1644_to_1892": [
+    {
+      "form_early": "ef",
+      "form_late": "äw",
+      "aligned_early": "ef",
+      "aligned_late": "äw",
+      "lingpy_score": -2.0,
+      "substitutions": [
+        "e->ä",
+        "f->w"
+      ],
+      "gloss": "padre",
+      "phenomenon": "bilabial_lenition_f_to_w"
+    },
+    {
+      "form_early": "ñofæn",
+      "form_late": "ñowan",
+      "aligned_early": "ñofæn",
+      "aligned_late": "ñowan",
+      "lingpy_score": 1.0,
+      "substitutions": [
+        "f->w",
+        "æ->a"
+      ],
+      "gloss": "hombre/persona",
+      "phenomenon": "bilabial_lenition_f_to_w"
+    },
+    {
+      "form_early": "læc",
+      "form_late": "lök",
+      "aligned_early": "læc",
+      "aligned_late": "lök",
+      "lingpy_score": -1.0,
+      "substitutions": [
+        "æ->ö",
+        "c->k"
+      ],
+      "gloss": "agua",
+      "phenomenon": "sixth_vowel_ae_to_ö"
+    },
+    {
+      "form_early": "çopæt",
+      "form_late": "sopät",
+      "aligned_early": "çopæt",
+      "aligned_late": "sopät",
+      "lingpy_score": 1.0,
+      "substitutions": [
+        "ç->s",
+        "æ->ä"
+      ],
+      "gloss": "tres",
+      "phenomenon": "sixth_vowel_ae_to_ä"
+    },
+    {
+      "form_early": "xllang",
+      "form_late": "schlang",
+      "aligned_early": "-xllang",
+      "aligned_late": "schlang",
+      "lingpy_score": 1.5,
+      "substitutions": [
+        "-->s",
+        "x->c",
+        "l->h"
+      ],
+      "gloss": "sol",
+      "phenomenon": "sibilant_x_to_sch"
+    },
+    {
+      "form_early": "eng",
+      "form_late": "eñg",
+      "aligned_early": "eng",
+      "aligned_late": "eñg",
+      "lingpy_score": 1.0,
+      "substitutions": [
+        "n->ñ"
+      ],
+      "gloss": "madre",
+      "phenomenon": "velar_nasal_orthography"
+    },
+    {
+      "form_early": "cɥætæss",
+      "form_late": "çötas",
+      "aligned_early": "cɥætæss",
+      "aligned_late": "-çöt-as",
+      "lingpy_score": -2.5,
+      "substitutions": [
+        "c->-",
+        "ɥ->ç",
+        "æ->ö",
+        "æ->-",
+        "s->a"
+      ],
+      "gloss": "corazón",
+      "phenomenon": "sixth_vowel_ae_to_ö"
+    },
+    {
+      "form_early": "pæp",
+      "form_late": "äp",
+      "aligned_early": "pæp",
+      "aligned_late": "-äp",
+      "lingpy_score": -0.5,
+      "substitutions": [
+        "p->-",
+        "æ->ä"
+      ],
+      "gloss": "hilo/ají (sixth vowel)",
+      "phenomenon": "sixth_vowel_ae_to_ä"
+    }
+  ],
+  "auto_discovered_1607_1644_cognates": [
+    {
+      "form_early": "much",
+      "form_late": "macɥ",
+      "aligned_early": "much",
+      "aligned_late": "macɥ",
+      "lingpy_score": 0.0,
+      "substitutions": [
+        "u->a",
+        "h->ɥ"
+      ],
+      "ore_1607_count": 16,
+      "carrera_1644_count": 4,
+      "ipa_similarity": 0.75
+    },
+    {
+      "form_early": "sancta",
+      "form_late": "santa",
+      "aligned_early": "sancta",
+      "aligned_late": "san-ta",
+      "lingpy_score": 4.0,
+      "substitutions": [
+        "c->-"
+      ],
+      "ore_1607_count": 15,
+      "carrera_1644_count": 18,
+      "ipa_similarity": 0.8333
+    },
+    {
+      "form_early": "sancto",
+      "form_late": "santo",
+      "aligned_early": "sancto",
+      "aligned_late": "san-to",
+      "lingpy_score": 4.0,
+      "substitutions": [
+        "c->-"
+      ],
+      "ore_1607_count": 9,
+      "carrera_1644_count": 12,
+      "ipa_similarity": 0.8333
+    },
+    {
+      "form_early": "spiritu",
+      "form_late": "espiritu",
+      "aligned_early": "-spiritu",
+      "aligned_late": "espiritu",
+      "lingpy_score": 6.5,
+      "substitutions": [
+        "-->e"
+      ],
+      "ore_1607_count": 9,
+      "carrera_1644_count": 11,
+      "ipa_similarity": 0.875
+    },
+    {
+      "form_early": "sant",
+      "form_late": "santa",
+      "aligned_early": "sant-",
+      "aligned_late": "santa",
+      "lingpy_score": 3.0,
+      "substitutions": [
+        "-->a"
+      ],
+      "ore_1607_count": 6,
+      "carrera_1644_count": 18,
+      "ipa_similarity": 0.8
+    },
+    {
+      "form_early": "chicec",
+      "form_late": "chiçæc",
+      "aligned_early": "chicec",
+      "aligned_late": "chiçæc",
+      "lingpy_score": 2.0,
+      "substitutions": [
+        "c->ç",
+        "e->æ"
+      ],
+      "ore_1607_count": 5,
+      "carrera_1644_count": 19,
+      "ipa_similarity": 0.8333
+    },
+    {
+      "form_early": "capa",
+      "form_late": "capo",
+      "aligned_early": "capa",
+      "aligned_late": "capo",
+      "lingpy_score": 2.0,
+      "substitutions": [
+        "a->o"
+      ],
+      "ore_1607_count": 4,
+      "carrera_1644_count": 6,
+      "ipa_similarity": 0.75
+    },
+    {
+      "form_early": "çung",
+      "form_late": "çiung",
+      "aligned_early": "ç-ung",
+      "aligned_late": "çiung",
+      "lingpy_score": 3.0,
+      "substitutions": [
+        "-->i"
+      ],
+      "ore_1607_count": 4,
+      "carrera_1644_count": 40,
+      "ipa_similarity": 0.75
+    },
+    {
+      "form_early": "vrqueng",
+      "form_late": "ærqueng",
+      "aligned_early": "vrqueng",
+      "aligned_late": "ærqueng",
+      "lingpy_score": 5.0,
+      "substitutions": [
+        "v->æ"
+      ],
+      "ore_1607_count": 4,
+      "carrera_1644_count": 17,
+      "ipa_similarity": 0.8
+    },
+    {
+      "form_early": "çoputo",
+      "form_late": "çopæto",
+      "aligned_early": "çoputo",
+      "aligned_late": "çopæto",
+      "lingpy_score": 4.0,
+      "substitutions": [
+        "u->æ"
+      ],
+      "ore_1607_count": 4,
+      "carrera_1644_count": 8,
+      "ipa_similarity": 0.8333
+    },
+    {
+      "form_early": "chom",
+      "form_late": "chæm",
+      "aligned_early": "chom",
+      "aligned_late": "chæm",
+      "lingpy_score": 2.0,
+      "substitutions": [
+        "o->æ"
+      ],
+      "ore_1607_count": 4,
+      "carrera_1644_count": 8,
+      "ipa_similarity": 0.75
+    },
+    {
+      "form_early": "camen",
+      "form_late": "amen",
+      "aligned_early": "camen",
+      "aligned_late": "-amen",
+      "lingpy_score": 3.5,
+      "substitutions": [
+        "c->-"
+      ],
+      "ore_1607_count": 3,
+      "carrera_1644_count": 11,
+      "ipa_similarity": 0.8
+    },
+    {
+      "form_early": "yglesia",
+      "form_late": "iglesia",
+      "aligned_early": "yglesia",
+      "aligned_late": "iglesia",
+      "lingpy_score": 5.0,
+      "substitutions": [
+        "y->i"
+      ],
+      "ore_1607_count": 3,
+      "carrera_1644_count": 4,
+      "ipa_similarity": 0.8571
+    },
+    {
+      "form_early": "archangel",
+      "form_late": "arcangel",
+      "aligned_early": "archangel",
+      "aligned_late": "arc-angel",
+      "lingpy_score": 7.0,
+      "substitutions": [
+        "h->-"
+      ],
+      "ore_1607_count": 3,
+      "carrera_1644_count": 2,
+      "ipa_similarity": 0.75
+    },
+    {
+      "form_early": "pablo",
+      "form_late": "pavlo",
+      "aligned_early": "pablo",
+      "aligned_late": "pavlo",
+      "lingpy_score": 3.0,
+      "substitutions": [
+        "b->v"
+      ],
+      "ore_1607_count": 3,
+      "carrera_1644_count": 2,
+      "ipa_similarity": 0.8
+    },
+    {
+      "form_early": "sanctong",
+      "form_late": "santong",
+      "aligned_early": "sanctong",
+      "aligned_late": "san-tong",
+      "lingpy_score": 6.0,
+      "substitutions": [
+        "c->-"
+      ],
+      "ore_1607_count": 3,
+      "carrera_1644_count": 6,
+      "ipa_similarity": 0.8571
+    },
+    {
+      "form_early": "luch",
+      "form_late": "lucɥ",
+      "aligned_early": "luch",
+      "aligned_late": "lucɥ",
+      "lingpy_score": 2.0,
+      "substitutions": [
+        "h->ɥ"
+      ],
+      "ore_1607_count": 3,
+      "carrera_1644_count": 1,
+      "ipa_similarity": 1.0
+    },
+    {
+      "form_early": "yglesiang",
+      "form_late": "iglesiang",
+      "aligned_early": "yglesiang",
+      "aligned_late": "iglesiang",
+      "lingpy_score": 7.0,
+      "substitutions": [
+        "y->i"
+      ],
+      "ore_1607_count": 3,
+      "carrera_1644_count": 5,
+      "ipa_similarity": 0.875
+    },
+    {
+      "form_early": "çang",
+      "form_late": "tzhang",
+      "aligned_early": "--çang",
+      "aligned_late": "tzhang",
+      "lingpy_score": 1.0,
+      "substitutions": [
+        "-->t",
+        "-->z",
+        "ç->h"
+      ],
+      "ore_1607_count": 3,
+      "carrera_1644_count": 7,
+      "ipa_similarity": 0.75
+    },
+    {
+      "form_early": "capuc",
+      "form_late": "capæc",
+      "aligned_early": "capuc",
+      "aligned_late": "capæc",
+      "lingpy_score": 3.0,
+      "substitutions": [
+        "u->æ"
+      ],
+      "ore_1607_count": 3,
+      "carrera_1644_count": 10,
+      "ipa_similarity": 0.8
+    },
+    {
+      "form_early": "chum",
+      "form_late": "chæm",
+      "aligned_early": "chum",
+      "aligned_late": "chæm",
+      "lingpy_score": 2.0,
+      "substitutions": [
+        "u->æ"
+      ],
+      "ore_1607_count": 3,
+      "carrera_1644_count": 8,
+      "ipa_similarity": 0.75
+    },
+    {
+      "form_early": "puno",
+      "form_late": "muno",
+      "aligned_early": "puno",
+      "aligned_late": "muno",
+      "lingpy_score": 2.0,
+      "substitutions": [
+        "p->m"
+      ],
+      "ore_1607_count": 3,
+      "carrera_1644_count": 4,
+      "ipa_similarity": 0.75
+    },
+    {
+      "form_early": "lecho",
+      "form_late": "lecyo",
+      "aligned_early": "lecho",
+      "aligned_late": "lecyo",
+      "lingpy_score": 3.0,
+      "substitutions": [
+        "h->y"
+      ],
+      "ore_1607_count": 3,
+      "carrera_1644_count": 8,
+      "ipa_similarity": 1.0
+    },
+    {
+      "form_early": "onuco",
+      "form_late": "onæco",
+      "aligned_early": "onuco",
+      "aligned_late": "onæco",
+      "lingpy_score": 3.0,
+      "substitutions": [
+        "u->æ"
+      ],
+      "ore_1607_count": 3,
+      "carrera_1644_count": 4,
+      "ipa_similarity": 0.8
+    },
+    {
+      "form_early": "sanctos",
+      "form_late": "santos",
+      "aligned_early": "sanctos",
+      "aligned_late": "san-tos",
+      "lingpy_score": 5.0,
+      "substitutions": [
+        "c->-"
+      ],
+      "ore_1607_count": 3,
+      "carrera_1644_count": 4,
+      "ipa_similarity": 0.8571
+    },
+    {
+      "form_early": "muiñ",
+      "form_late": "moiñ",
+      "aligned_early": "muiñ",
+      "aligned_late": "moiñ",
+      "lingpy_score": 2.0,
+      "substitutions": [
+        "u->o"
+      ],
+      "ore_1607_count": 3,
+      "carrera_1644_count": 4,
+      "ipa_similarity": 0.75
+    },
+    {
+      "form_early": "ciorna",
+      "form_late": "çiornaio",
+      "aligned_early": "ciorna--",
+      "aligned_late": "çiornaio",
+      "lingpy_score": 2.5,
+      "substitutions": [
+        "c->ç",
+        "-->i",
+        "-->o"
+      ],
+      "ore_1607_count": 3,
+      "carrera_1644_count": 6,
+      "ipa_similarity": 0.75
+    },
+    {
+      "form_early": "communion",
+      "form_late": "comunion",
+      "aligned_early": "communion",
+      "aligned_late": "co-munion",
+      "lingpy_score": 7.0,
+      "substitutions": [
+        "m->-"
+      ],
+      "ore_1607_count": 2,
+      "carrera_1644_count": 3,
+      "ipa_similarity": 0.8889
+    },
+    {
+      "form_early": "cruçer",
+      "form_late": "cruzær",
+      "aligned_early": "cruçer",
+      "aligned_late": "cruzær",
+      "lingpy_score": 2.0,
+      "substitutions": [
+        "ç->z",
+        "e->æ"
+      ],
+      "ore_1607_count": 2,
+      "carrera_1644_count": 3,
+      "ipa_similarity": 0.8333
+    },
+    {
+      "form_early": "poleng",
+      "form_late": "polæng",
+      "aligned_early": "poleng",
+      "aligned_late": "polæng",
+      "lingpy_score": 4.0,
+      "substitutions": [
+        "e->æ"
+      ],
+      "ore_1607_count": 2,
+      "carrera_1644_count": 8,
+      "ipa_similarity": 0.8
+    },
+    {
+      "form_early": "luner",
+      "form_late": "lunær",
+      "aligned_early": "luner",
+      "aligned_late": "lunær",
+      "lingpy_score": 3.0,
+      "substitutions": [
+        "e->æ"
+      ],
+      "ore_1607_count": 2,
+      "carrera_1644_count": 1,
+      "ipa_similarity": 0.8
+    },
+    {
+      "form_early": "xllum",
+      "form_late": "llum",
+      "aligned_early": "xllum",
+      "aligned_late": "-llum",
+      "lingpy_score": 3.5,
+      "substitutions": [
+        "x->-"
+      ],
+      "ore_1607_count": 2,
+      "carrera_1644_count": 2,
+      "ipa_similarity": 0.75
+    },
+    {
+      "form_early": "chipquer",
+      "form_late": "chipcær",
+      "aligned_early": "chipquer",
+      "aligned_late": "chip-cær",
+      "lingpy_score": 2.0,
+      "substitutions": [
+        "q->-",
+        "u->c",
+        "e->æ"
+      ],
+      "ore_1607_count": 2,
+      "carrera_1644_count": 2,
+      "ipa_similarity": 0.8571
+    },
+    {
+      "form_early": "temud",
+      "form_late": "temæd",
+      "aligned_early": "temud",
+      "aligned_late": "temæd",
+      "lingpy_score": 3.0,
+      "substitutions": [
+        "u->æ"
+      ],
+      "ore_1607_count": 2,
+      "carrera_1644_count": 3,
+      "ipa_similarity": 0.8
+    },
+    {
+      "form_early": "emung",
+      "form_late": "emæng",
+      "aligned_early": "emung",
+      "aligned_late": "emæng",
+      "lingpy_score": 3.0,
+      "substitutions": [
+        "u->æ"
+      ],
+      "ore_1607_count": 2,
+      "carrera_1644_count": 3,
+      "ipa_similarity": 0.75
+    },
+    {
+      "form_early": "puco",
+      "form_late": "pæco",
+      "aligned_early": "puco",
+      "aligned_late": "pæco",
+      "lingpy_score": 2.0,
+      "substitutions": [
+        "u->æ"
+      ],
+      "ore_1607_count": 2,
+      "carrera_1644_count": 5,
+      "ipa_similarity": 0.75
+    },
+    {
+      "form_early": "coçec",
+      "form_late": "coçæc",
+      "aligned_early": "coçec",
+      "aligned_late": "coçæc",
+      "lingpy_score": 3.0,
+      "substitutions": [
+        "e->æ"
+      ],
+      "ore_1607_count": 2,
+      "carrera_1644_count": 1,
+      "ipa_similarity": 0.8
+    },
+    {
+      "form_early": "copuc",
+      "form_late": "copæc",
+      "aligned_early": "copuc",
+      "aligned_late": "copæc",
+      "lingpy_score": 3.0,
+      "substitutions": [
+        "u->æ"
+      ],
+      "ore_1607_count": 2,
+      "carrera_1644_count": 6,
+      "ipa_similarity": 0.8
+    },
+    {
+      "form_early": "chisec",
+      "form_late": "chiçæc",
+      "aligned_early": "chisec",
+      "aligned_late": "chiçæc",
+      "lingpy_score": 2.0,
+      "substitutions": [
+        "s->ç",
+        "e->æ"
+      ],
+      "ore_1607_count": 2,
+      "carrera_1644_count": 19,
+      "ipa_similarity": 0.8333
+    },
+    {
+      "form_early": "entazta",
+      "form_late": "æntazta",
+      "aligned_early": "entazta",
+      "aligned_late": "æntazta",
+      "lingpy_score": 5.0,
+      "substitutions": [
+        "e->æ"
+      ],
+      "ore_1607_count": 2,
+      "carrera_1644_count": 3,
+      "ipa_similarity": 0.8571
+    }
+  ],
+  "top_1607_to_1644_substitutions": [
+    [
+      "e->æ",
+      8
+    ],
+    [
+      "u->æ",
+      8
+    ],
+    [
+      "c->-",
+      5
+    ],
+    [
+      "h->ɥ",
+      2
+    ],
+    [
+      "c->ç",
+      2
+    ],
+    [
+      "-->i",
+      2
+    ],
+    [
+      "y->i",
+      2
+    ],
+    [
+      "u->a",
+      1
+    ],
+    [
+      "-->e",
+      1
+    ],
+    [
+      "-->a",
+      1
+    ],
+    [
+      "a->o",
+      1
+    ],
+    [
+      "v->æ",
+      1
+    ],
+    [
+      "o->æ",
+      1
+    ],
+    [
+      "h->-",
+      1
+    ],
+    [
+      "b->v",
+      1
+    ],
+    [
+      "-->t",
+      1
+    ],
+    [
+      "-->z",
+      1
+    ],
+    [
+      "ç->h",
+      1
+    ],
+    [
+      "p->m",
+      1
+    ],
+    [
+      "h->y",
+      1
+    ]
+  ]
+}

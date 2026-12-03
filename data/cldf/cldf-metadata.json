@@ -45,9 +45,9 @@
           { "name": "Language_ID", "required": true, "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#languageReference" },
           { "name": "Parameter_ID", "required": true, "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#parameterReference" },
           { "name": "Raw_Form", "required": true, "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#form" },
-          { "name": "IPA_Form", "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#segments" },
+          { "name": "IPA_Form", "separator": " ", "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#segments" },
           { "name": "Gloss_ES", "required": true },
-          { "name": "Source_ID", "required": true, "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#source" },
+          { "name": "Source_ID", "required": true, "separator": ";", "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#source" },
           { "name": "Folio_Page" }
         ],
         "primaryKey": ["ID"]
@@ -62,8 +62,8 @@
           { "name": "Prayer_Section", "required": true },
           { "name": "Language_ID", "required": true, "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#languageReference" },
           { "name": "Primary_Text", "required": true, "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#primaryText" },
-          { "name": "Analyzed_Word", "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#analyzedWord" },
-          { "name": "Gloss", "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#gloss" },
+          { "name": "Analyzed_Word", "separator": "\t", "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#analyzedWord" },
+          { "name": "Gloss", "separator": "\t", "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#gloss" },
           { "name": "Translated_Text_ES", "propertyUrl": "http://cldf.clld.org/v1.0/terms.rdf#translatedText" },
           { "name": "Parallel_Alignment_ID" },
           { "name": "Source_ID" },

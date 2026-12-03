@@ -304,14 +304,23 @@ def export_seed_to_cldf(
                 }
             )
         for ex in eloranta_igts:
+            is_aligned = bool(ex.get("exact_word_alignment", False))
             writer.writerow(
                 {
                     "ID": ex["source_id"],
                     "Prayer_Section": "Eloranta_2020_Grammar",
                     "Language_ID": "mochica",
                     "Primary_Text": ex["text_diplomatic"],
-                    "Analyzed_Word": "\t".join(str(ex["morpheme_segmentation"]).split()),
-                    "Gloss": "\t".join(str(ex["gloss_en"]).split()),
+                    "Analyzed_Word": (
+                        "\t".join(str(ex["morpheme_segmentation"]).split())
+                        if is_aligned
+                        else ""
+                    ),
+                    "Gloss": (
+                        "\t".join(str(ex["gloss_en"]).split())
+                        if is_aligned
+                        else ""
+                    ),
                     "Translated_Text_ES": ex["translation_en"],
                     "Parallel_Alignment_ID": "",
                     "Source_ID": ex["primary_source_id"],

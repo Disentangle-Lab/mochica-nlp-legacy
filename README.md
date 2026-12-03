@@ -12,6 +12,14 @@ Reproducible computational linguistics pipeline, multi-source historical orthogr
 
 Arquitectura migrada y extendida a partir de [`Disentangle-Lab/puquina-nlp-legacy`](https://github.com/Disentangle-Lab/puquina-nlp-legacy).
 
+## Estado del corpus (`v0.5.0`)
+
+- **Corpus diplomático Oré (1607):** `90` bloques diplomáticos (`2,135` tokens / `1,099` tipos) de `4000003618-Parte3.pdf` (pp. 122–128, fols. 402–408).
+- **Corpus diplomático Carrera (1644):** `359` bloques `P.`/`R.` (`4,640` tokens / `1,421` tipos, pp. 256–293) + `37` cláusulas de oraciones paralelas (pp. 201–210).
+- **CLDF + SQLite (`pycldf.Dataset.validate() == True`):** `590` atestaciones → `521` lexemas canónicos (`OMC-LEX-XXXX`), `463` parámetros y `576` entradas de corpus (`210` Leipzig IGT, `158` alineadas 1:1).
+- **Benchmark morfológico (`PRPE-Mochica` vs. `Morfessor 2.0`):** `61.77%` vs. `48.75%` `MorphAcc` (`0.5146` vs. `0.3792` boundary F1) sobre `361` palabras gold IGT.
+- **Análisis fonológico diacrónico (`LingPy`):** comparación `Oré 1607 → Carrera 1644 → Middendorf 1892`; descubre automáticamente `e→æ` (8×) y `u→æ` (8×) como sustituciones principales de `1607→1644`.
+
 ---
 
 ## Arquitectura del repositorio
