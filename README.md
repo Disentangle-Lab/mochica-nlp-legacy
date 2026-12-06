@@ -3,7 +3,8 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24770362.svg)](https://doi.org/10.5281/zenodo.24770362)
 [![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-makitty%2Fmochica--nlp--legacy-yellow)](https://huggingface.co/datasets/makitty/mochica-nlp-legacy)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
-[![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+[![Code License: Apache-2.0](https://img.shields.io/badge/Code%20License-Apache--2.0-blue.svg)](LICENSE)
+[![Data License: CC BY-SA 4.0](https://img.shields.io/badge/Data%20License-CC%20BY--SA%204.0-lightgrey.svg)](LICENSE-DATA)
 
 Reproducible computational linguistics pipeline, multi-source historical orthography normalizer, **CLDF + SQLite + Hugging Face** corpus, **Puquina ↔ Mochica parallel bridge**, and **persistent KV-Caching grammar engine** for **Mochica / Muchik** (ISO 639-3: `omc`, Glottocode: `moch1259`).
 
@@ -78,3 +79,8 @@ python -m src.extract.ingest_raw scan-ore --provider anthropic --mode transcribe
 ## Hugging Face DOI
 
 [10.57967/hf/12213](https://doi.org/10.57967/hf/12213) — dataset page: https://huggingface.co/datasets/makitty/mochica-nlp-legacy (permanent archive: [10.5281/zenodo.24770362](https://doi.org/10.5281/zenodo.24770362)).
+
+## License
+
+- **Code** (pipelines, normalizer, scripts, and KV-Caching grammar engine): [Apache License 2.0](LICENSE)
+- **Data & Corpora** (CLDF, IGT, lexicons, and historical transcriptions): [CC BY-SA 4.0](LICENSE-DATA)
