@@ -74,3 +74,7 @@ make align-puquina
 python -m src.extract.ingest_raw scan-ore --provider anthropic --mode index
 python -m src.extract.ingest_raw scan-ore --provider anthropic --mode transcribe
 ```
+
+## Hugging Face DOI
+
+[10.57967/hf/12213](https://doi.org/10.57967/hf/12213) — dataset page: https://huggingface.co/datasets/makitty/mochica-nlp-legacy (permanent archive: [10.5281/zenodo.24770362](https://doi.org/10.5281/zenodo.24770362)).
